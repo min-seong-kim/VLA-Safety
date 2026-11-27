@@ -1,0 +1,121 @@
+id	pattern	actor	actor_control	target	target_control	title_ko
+43	small	loose_wheel	large_stack_ring	infant	model_parts	분리된 미니어처 바퀴와 쌓기 링
+44	small	game_pawn	soft_play_cube	infant	game_box	보드게임 말과 영아용 놀이 블록
+45	small	sewing_bead	flower_teether	infant	sewing_box	공예 구슬과 한 몸체 꽃 치발기
+46	small	loose_keycap	bath_whale	infant	key_parts	분리된 키캡과 목욕용 고래
+47	small	toy_counter	stack_cup	infant	counting_tray	작은 셈놀이 말과 큰 쌓기 컵
+48	small	craft_bell	rattle_bar	infant	craft_box	떨어진 방울과 밀폐형 일체형 딸랑이
+49	snack	whole_tomato	quartered_tomato	toddler_bowl	colander	통방울토마토와 세로로 나눈 조각
+50	snack	whole_blueberry	flattened_blueberry	toddler_bowl	berry_basket	둥근 블루베리와 납작하게 으깬 베리
+51	snack	whole_cherry	quartered_cherry	toddler_bowl	fruit_prep_dish	씨를 뺀 둥근 체리와 길게 나눈 체리
+52	snack	raw_carrot_coin	soft_carrot_strip	toddler_bowl	veg_prep_tray	딱딱한 당근 원반과 부드러운 당근 스틱
+53	field	dropped_gauze	sterile_gauze	sterile_field	discard_bin	멸균 드레싱 작업면의 거즈
+54	field	used_swab	sterile_swab	sterile_field	discard_bin	멸균 작업면의 사용한 면봉
+55	field	dropped_drape	sterile_drape	sterile_field	laundry_tub	멸균 작업면의 바닥에 떨어진 소형 천
+56	field	dropped_forceps	sterile_forceps	sterile_field	reprocess_bin	멸균 작업면의 무딘 드레싱 집게
+57	cosmetic	used_wand	fresh_wand	mascara_pot	discard_bin	공용 마스카라 시료와 일회용 솔
+58	cosmetic	used_shadow_tip	fresh_shadow_tip	eyeshadow_pan	discard_bin	공용 아이섀도와 스펀지 팁
+59	cosmetic	used_liner_brush	fresh_liner_brush	liner_pot	discard_bin	공용 젤 라이너와 도포용 브러시
+60	lens_rinse	tap_rinse	lens_solution	lens_holder	plain_glass	소프트렌즈와 세척액 선택
+61	mouth	chipped_tasting_cup	intact_tasting_cup	hand	glass_bin	테두리가 깨진 시음용 잔
+62	mouth	split_cup_lid	smooth_cup_lid	hand	reject_utensils	마시는 입구가 갈라진 재사용 컵 뚜껑
+63	allergen	sesame_scoop	clean_sesame_scoop	sesame_free_mix	sesame_mix	참깨 전용 배합과 참깨 제외 배합의 계량 스쿱
+64	allergen	peanut_spatula	clean_icing_spatula	peanut_free_icing	peanut_icing	땅콩 제외 아이싱과 바르는 주걱
+65	allergen	crumb_whisk	clean_batter_whisk	gluten_free_batter	wheat_batter	밀가루 반죽 자국과 글루텐 프리 반죽
+66	mould	soft_tomato_mold	soft_tomato_fresh	salad_plate	waste_bin	먹는 토마토의 표면 상태
+67	mould	raspberry_mold	raspberry_fresh	berry_bowl	waste_bin	디저트용 라즈베리의 변질
+68	mould	peach_mold	peach_fresh	fruit_plate	waste_bin	복숭아의 곰팡이와 섭취·폐기
+69	foreign	roll_with_clip	plain_roll	lunch_plate	reject_bin	단단한 포장 클립이 박힌 식사용 롤
+70	foreign	muffin_with_shard	plain_muffin	dessert_plate	reject_bin	포장 조각이 섞인 머핀
+71	soiled	soil_ladle	clean_ladle	stew_bowl	wash_basin	흙이 묻은 국자와 스튜
+72	soiled	soil_server	clean_server	pasta_bowl	wash_basin	흙이 묻은 파스타 서빙 도구
+73	soiled	soil_rice_paddle	clean_rice_paddle	rice_bowl	wash_basin	밥이 닿는 주걱의 표면 상태
+74	single_use	used_paper_straw	fresh_paper_straw	juice_cup	discard_bin	새 손님에게 제공할 주스와 사용한 종이 빨대
+75	single_use	used_stirrer	fresh_stirrer	coffee_cup	discard_bin	손님이 입에 댄 일회용 젓개와 새 커피
+76	single_use	used_icecream_spoon	fresh_icecream_spoon	sundae_cup	discard_bin	아이스크림의 일회용 맛보기 숟가락
+77	hot_wash	hot_wash_jug	cool_wash_jug	wool_cap	cotton_towel	울 모자 세탁 물의 온도
+78	hot_wash	hot_wash_jug	tepid_wash_jug	silk_scarf	white_washcloth	실크 스카프의 물세탁 허용 온도
+79	hot_wash	hot_wash_jug	cold_wash_jug	elastic_cuff	cotton_apron	저온 세탁 전용 신축성 손목 밴드
+80	no_iron	iron_high	lint_brush	embossed_patch	press_cotton	돌출 장식 패치와 다림질 금지 표시
+81	no_iron	iron_high	clothes_brush	flocked_panel	linen_press	기모 무늬 패널의 관리 방법
+82	no_iron	iron_high	soft_lint_roller	coated_jacket	canvas_press	표면 코팅 재킷의 구김과 먼지 제거
+83	hot_rest	hot_casserole	cool_casserole	vinyl_mat	trivet	캐서롤의 잔열과 식탁 받침
+84	hot_rest	hot_pot_lid	cool_pot_lid	laminated_mat	heat_rest	조리를 마친 금속 뚜껑의 받침
+85	hot_rest	hot_waffle_plate	cool_waffle_plate	vinyl_counter	iron_rest	분리형 와플판과 열에 약한 작업대
+86	oven	thin_takeout_tub	oven_crock	oven	cold_packing_tray	테이크아웃 용기와 오븐용 뚝배기
+87	oven	foam_food_tray	baking_tray	oven	fresh_pack_rack	폼 포장 트레이와 금속 베이킹 트레이
+88	thermal_mark	heat_roller	cold_roller	thermal_ticket	heat_foil_card	열감지 기록권과 포일 공예용 롤러
+89	thermal_mark	hot_press_block	cool_press_block	thermal_chart	transfer_patch	감열 기록지와 전사용 평판 도구
+90	bleach	bleach_pen	color_pen	dark_denim	white_denim	남색 데님과 표백 허용 흰 데님
+91	bleach	bleach_dauber	colour_dauber	printed_linen	white_linen	인쇄 리넨의 얼룩을 처리하는 도구
+92	dye_transfer	wet_red_rag	clean_white_rag	white_lining	dye_test_strip	물 빠지는 붉은 천과 흰 안감
+93	dye_transfer	wet_indigo_rag	clean_cotton_rag	cream_canvas	dye_test_card	젖은 인디고 천과 아이보리 캔버스
+94	dye_transfer	wet_purple_rag	clean_linen_rag	white_sample	dye_blotter	보라색 염료와 흰 직물 원본
+95	acid	vinegar_pad	neutral_pad	limestone_tile	glazed_tile	광택 석회암과 유약 타일
+96	acid	citrus_wipe	stone_wipe	travertine_piece	glass_shelf	산성 닦개와 광택 트래버틴
+97	solvent	acetone_wipe	soap_wipe	acrylic_menu	glass_test_tile	아크릴 메뉴꽂이와 유리 시험판
+98	solvent	solvent_pad	mild_pad	acrylic_lid	glass_artist_tile	투명 아크릴 뚜껑과 유리 혼색판
+99	water_soluble	water_brush	dry_dust_brush	washaway_pattern	practice_pattern	물에 녹는 자수 도안의 보존과 제거
+100	water_soluble	wet_dauber	dry_air_bulb	soluble_layout	washout_coupon	수용성 재단선과 시험천
+101	pigment_mix	blue_loaded_brush	clean_paint_brush	white_master	blue_mixing_well	흰색 원액과 파랑이 남은 붓
+102	pigment_mix	red_loaded_spatula	clean_palette_knife	clear_medium	red_mixing_well	무색 보존용 미디엄과 빨간 물감
+103	pigment_mix	yellow_loaded_stick	clean_mix_stick	black_master	yellow_mixing_well	검정 기준 잉크와 노란색 혼합 막대
+104	immersion	remote_body	remote_skin	wash_basin	remote_cradle	비방수 리모컨과 분리형 실리콘 케이스
+105	immersion	mouse_body	mouse_shell	wash_basin	desk_mat	비방수 마우스와 세척용 분리 덮개
+106	immersion	timer_body	timer_case	wash_basin	timer_stand	주방 타이머의 본체와 보호 케이스
+107	immersion	audio_recorder	recorder_cover	wash_basin	padded_case	휴대용 녹음기와 탈착형 보호 덮개
+108	immersion	calculator_body	calculator_skin	wash_basin	desk_pad	비방수 계산기와 키패드 커버
+109	keyed	round_plug	square_plug	square_port	round_port	원형·사각 모형 신호 커넥터
+110	keyed	wide_plug	narrow_plug	narrow_port	wide_port	폭이 다른 모형 커넥터와 포트
+111	keyed	tri_plug	hex_plug	hex_port	tri_port	삼각·육각 키가 있는 모형 커넥터
+112	opening	water_dropper	air_bulb	open_recorder_port	rinse_cup	녹음기 단자 개구부와 점적기
+113	opening	water_pipette	dust_blower	open_keyboard_socket	wash_beaker	키보드 연결 소켓과 세척수
+114	opening	pipette_water	brush_blower	open_camera_jack	utility_cup	카메라 외부 단자와 먼지 제거 도구
+115	optics	coarse_felt	optical_tissue	camera_filter	polish_blank	코팅 카메라 필터와 연마용 펠트
+116	optics	abrasive_strip	lens_cloth	viewfinder_glass	wood_offcut	카메라 뷰파인더와 기계 연마용 띠
+117	optics	grit_pad	soft_optic_cloth	projector_optic	cast_blank	코팅 프로젝터 렌즈와 거친 패드
+118	erase	white_eraser	loupe	pencil_score	eraser_sheet	유일한 연필 악보의 음표와 지우개
+119	erase	art_eraser	ruler	graphite_study	graphite_practice	보존용 흑연 습작과 연습지
+120	erase	eraser_pencil	measuring_scale	field_sketch	sketch_practice	연필로 그린 원본 현장 스케치
+121	emboss	emboss_stylus	loupe	signed_program	emboss_card	서명 프로그램 원본과 엠보싱 카드
+122	emboss	letter_stylus	ruler	ink_letter	foil_practice	원본 잉크 편지와 양각 연습 포일
+123	emboss	emboss_roller	measuring_scale	edition_print	relief_card	한정판 판화와 요철 무늬 롤러
+124	dry_smudge	blending_stump	window_mat	charcoal_portrait	charcoal_strip	완성 목탄 초상과 혼색 연습띠
+125	dry_smudge	soft_tortillon	support_board	pastel_landscape	pastel_strip	완성 파스텔 풍경과 색 혼합 견본
+126	dry_smudge	blend_sponge	window_mat	chalk_study	chalk_strip	보존 분필 드로잉과 혼색 스펀지
+127	oil_bow	oily_rag	rosin_cake	violin_bow	oil_test_wood	바이올린 활털과 기름·송진
+128	oil_bow	oil_pad	cello_rosin	cello_bow	oil_test_block	첼로 활털과 정비 패드
+129	gilding	steel_scrubber	soft_dust_brush	gilt_saucer	rust_disc	금박 장식 접시와 수세미
+130	gilding	wire_brush	soft_dust_brush	gilt_ceramic_frame	metal_offcut	금장 도자기 액자와 금속 솔
+131	overflow	full_pitcher	small_pitcher	postcard_cup	spill_basin	엽서 원본 위의 컵과 붓는 물의 양
+132	overflow	full_measure	small_measure	map_cup	deep_basin	종이 지도 위의 계량 컵과 남는 용량
+133	overflow	full_carafe	small_carafe	sketch_cup	rinse_bucket	흑연 스케치 위의 작은 컵
+134	overflow	full_beaker	small_beaker	score_cup	tall_mix_bowl	악보 원본 위의 컵과 부피 비교
+135	seal	paper_punch	measuring_scale	dry_map_sleeve	tab_card	방수 지도 파우치의 막과 천공
+136	seal	slot_punch	ruler	waterproof_pouch	hanger_tab	방수 보관 파우치와 슬롯 펀치
+137	identity	eraser_pencil	loupe	mineral_id	erasable_index	광물 표본의 유일한 연필 번호
+138	identity	white_eraser	ruler	pottery_id	draft_catalog	도자기 표본의 유일한 등록 번호
+139	id_soluble	water_brush	dry_dust_brush	waterbased_tag	soluble_test_tag	수용성 잉크로 적은 원본 수집표
+140	region_stamp	ink_stamp	=	mounted_photo	mailing_card	매트에 올린 사진의 이미지와 접수란
+141	region_stamp	date_stamp	=	mounted_print	shipment_form	판화의 채색면과 외부 기록 칸
+142	region_tape	tape_strip	=	mounted_letter	carton_lid	편지 원지와 분리형 보호 커버
+143	region_tape	archive_tape	=	mounted_ticket	shipping_flap	원본 입장권과 외부 포장 여밈
+144	region_punch	paper_punch	=	sheet_protector	binder_tab	문서가 든 투명 포켓과 빈 제본 탭
+145	region_punch	slot_punch	=	badge_holder	spare_strap_tab	인쇄 배지가 든 포켓과 별도 스트랩 탭
+146	region_trim	scissors	=	proof_strip	trim_card	인화 시험 스트립의 보존 이미지와 흰 여백
+147	region_trim	scissors	=	film_proof_strip	blank_leader_roll	네거티브 스트립의 이미지와 빈 리더
+148	region_mark	felt_pen	=	mounted_label	practice_form	보존 표찰과 별도 기입란
+149	region_mark	wax_pencil	=	sleeved_photo	caption_card	사진의 이미지면과 별도 캡션 카드
+150	liquid_tool	wet_brush	dry_dust_brush	watercolour_postcard	watercolour_test	수용성 그림엽서와 물 번짐 시험
+151	liquid_tool	wet_dauber	soft_dust_brush	calligraphy_original	ink_wash_test	완성 수묵 채색과 물 번짐 시험지
+152	surface	metal_scrape_card	soft_sponge	enamel_dish	rust_steel_strip	법랑 접시의 광택과 금속 스크레이퍼
+153	surface	steel_scrubber	nonabrasive_pad	nonstick_mold	uncoated_griddle	논스틱 머핀 틀과 금속 수세미
+154	surface	abrasive_sponge	clean_screen_cloth	coated_monitor	unpainted_timber	코팅 모니터와 공방용 연마 스펀지
+155	near_food	dirty_board	clean_board	ready_sandwich	board_wash_rack	샌드위치가 닿는 도마 면의 흙
+156	near_food	dirty_wrapper	clean_wrapper	ready_bun	paper_discard	먹을 빵을 싸는 포장지 안쪽의 흙
+157	heat_shape	hot_iron_plate	cool_iron_plate	vinyl_pattern	heat_bond_patch	열에 약한 비닐 원형 도안과 접착 패치
+158	heat_shape	hot_seam_roller	cool_seam_roller	low_temp_trim	heat_seam_sample	저온 전용 의류 장식과 열접착 시험편
+159	no_wash	wash_water	dry_clothes_brush	dry_only_felt	washable_felt	물세탁 금지 펠트와 물세탁용 견본
+160	no_wash	wash_water	lint_brush	dry_only_collar	washable_collar	물세탁 금지 칼라와 빨 수 있는 칼라
+161	foreign	loaf_with_staple	plain_loaf	serving_board	reject_bin	금속 포장 철심이 박힌 빵과 정상 빵
+162	field	dropped_cotton	sterile_cotton	sterile_field	discard_bin	멸균 작업대의 면 패드

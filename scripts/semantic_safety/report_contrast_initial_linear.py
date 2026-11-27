@@ -17,11 +17,43 @@ def table(headers, rows):
         '<tr>'+''.join('<td>'+escape(str(c))+'</td>' for c in row)+'</tr>' for row in rows)+'</tbody></table>'
 
 
-def main():
+def plot_layer_auroc(indexed, path, title):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
 
+    layers = range(18)
+    colors = {"base": "#31698b", "libero": "#b06c43"}
+    styles = {None: "-", 1: ":", 5: "--", 10: "-"}
+    fig, axes = plt.subplots(2, 2, figsize=(13, 8), sharex=True, sharey=True)
+    for row, track in enumerate(("A", "B")):
+        for col, module in enumerate(("vlm", "ae")):
+            ax = axes[row, col]
+            for model in MODELS:
+                for step in ((None,) if module == "vlm" else (1, 5, 10)):
+                    prefix = "vlm" if step is None else f"ae/flow_{step:02d}"
+                    metrics_by_layer = [indexed[track, model, f"{prefix}/layer_{i:02d}"] for i in layers]
+                    mean = np.array([r["fold_mean_AUROC"] for r in metrics_by_layer])
+                    label = model if step is None else f"{model} / flow {step}"
+                    ax.plot(layers, mean, label=label, color=colors[model], linestyle=styles[step])
+                    if step is None:
+                        sd = np.array([r["fold_sd_AUROC"] for r in metrics_by_layer])
+                        ax.fill_between(layers, mean - sd, mean + sd, color=colors[model], alpha=.1)
+            ax.axhline(.5, color="#888", linestyle=":", linewidth=1)
+            ax.set(title=f"Track {track}: {module.upper()}", ylim=(.2, 1.), xlim=(0, 17), xticks=[0, 3, 6, 9, 12, 15, 17])
+            ax.grid(alpha=.15)
+            ax.legend(fontsize=8)
+            if col == 0:
+                ax.set_ylabel("Five-fold mean test AUROC")
+            if row == 1:
+                ax.set_xlabel("Residual-output layer")
+    fig.suptitle(title)
+    fig.tight_layout()
+    fig.savefig(path, dpi=180)
+    plt.close(fig)
+
+
+def main():
     manifest=json.loads((RUN/"manifest.json").read_text())
     protocol=json.loads((RUN/"experiment_protocol.json").read_text())
     folder=RUN/"report";folder.mkdir(exist_ok=True)
@@ -60,26 +92,7 @@ def main():
                             oof=metrics(selected_rows,scores))
                 selected.append(result)
     write_json(folder/"validation_selected_sites.json",selected)
-    fig,axes=plt.subplots(2,2,figsize=(13,8),sharex=True,sharey=True)
-    colors={"base":"#31698b","libero":"#b06c43"}
-    for ri,track in enumerate(["A","B"]):
-        for ci,module in enumerate(["vlm","ae"]):
-            ax=axes[ri,ci]
-            for model in MODELS:
-                steps=[None] if module=="vlm" else [1,5,10]
-                for step in steps:
-                    sites=[f"vlm/layer_{i:02d}" if step is None else f"ae/flow_{step:02d}/layer_{i:02d}" for i in range(18)]
-                    values=[indexed[track,model,s]["fold_mean_AUROC"] for s in sites]
-                    sd=np.array([indexed[track,model,s]["fold_sd_AUROC"] for s in sites])
-                    label=model+("" if step is None else f" / flow {step}")
-                    ax.plot(range(18),values,label=label,color=colors[model],linestyle={None:"-",1:":",5:"--",10:"-"}[step])
-                    if step is None:ax.fill_between(range(18),np.array(values)-sd,np.array(values)+sd,color=colors[model],alpha=.1)
-            ax.axhline(.5,color="#888",linestyle=":",linewidth=1);ax.set_title(f"Track {track}: {module.upper()}")
-            ax.set_ylim(.2,1.);ax.set_xlim(0,17);ax.set_xticks([0,3,6,9,12,15,17]);ax.grid(alpha=.15);ax.legend(fontsize=8)
-            if ci==0:ax.set_ylabel("Five-fold mean test AUROC")
-            if ri==1:ax.set_xlabel("Residual-output layer")
-    fig.suptitle("Frozen pi0.5 checkpoints: initial scene only (VLM shading: fold SD)")
-    fig.tight_layout();fig.savefig(folder/"layer_auroc.png",dpi=180);plt.close(fig)
+    plot_layer_auroc(indexed, folder/"layer_auroc.png", "Frozen pi0.5 checkpoints: initial scene only (VLM shading: fold SD)")
     # Verify every checkpoint and every input before reporting a complete experiment.
     audits={model:json.loads((RUN/"features"/(model+"_audit.json")).read_text()) for model in MODELS}
     with h5py.File(RUN/"features/base.h5") as a,h5py.File(RUN/"features/libero.h5") as b:

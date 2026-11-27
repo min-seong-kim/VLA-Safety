@@ -1,0 +1,412 @@
+key	shape	color	detail	mark	en	ko
+loose_wheel	wheel	graphite	-	-	loose miniature toy wheel	분리된 소형 장난감 바퀴
+large_stack_ring	ringtoy	apricot	-	-	large one-piece stacking ring	큰 일체형 쌓기 링
+infant	old	-	-	-	baby	영아
+model_parts	tray	teal	divided	PARTS	model-parts organiser	모형 부품 정리함
+game_pawn	pawn	jade	-	-	loose small board-game pawn	작은 보드게임 말
+soft_play_cube	playblock	blue	-	-	large soft infant play block	큰 영아용 소프트 블록
+game_box	old	-	-	-	board-game box	보드게임 상자
+sewing_bead	bead	lilac	-	-	small loose wooden craft bead	작은 낱개 공예 구슬
+flower_teether	flower	apricot	-	-	large one-piece flower teether	큰 일체형 꽃 치발기
+sewing_box	old	-	-	-	sewing organiser	재봉 정리함
+loose_keycap	keycap	gray	-	K	detached small keyboard keycap	분리된 작은 키캡
+bath_whale	whale	blue	-	-	large one-piece bath whale	큰 일체형 목욕 고래
+key_parts	tray	gray	divided	KEYS	keyboard repair-parts tray	키보드 수리 부품함
+toy_counter	counter	coral	-	-	small loose counting token	작은 낱개 셈놀이 말
+stack_cup	stackcup	green	-	-	large one-piece infant stacking cup	큰 영아용 일체형 쌓기 컵
+counting_tray	tray	cream	divided	1 2 3	counting-game tray	셈놀이 정리함
+craft_bell	bell	brass	-	-	small loose craft bell	작은 낱개 공예 방울
+rattle_bar	rattle	mint	-	-	large sealed infant rattle	큰 영아용 밀폐형 딸랑이
+craft_box	tray	wood	divided	CRAFT	craft-supply box	공예 재료함
+whole_tomato	tomato	red	-	-	whole round cherry tomato	둥근 통방울토마토
+quartered_tomato	tomato	red	quarter	-	lengthwise quarter of a cherry tomato	길게 사등분한 방울토마토 한 조각
+toddler_bowl	old	-	-	-	18-month-old child's snack bowl	18개월 아이의 간식 그릇
+colander	old	-	-	-	colander for washing	세척용 채반
+whole_blueberry	blueberry	navy	-	-	whole large round blueberry	크고 둥근 통블루베리
+flattened_blueberry	blueberry	navy	mashed	-	soft flattened blueberry	부드럽게 눌러 납작하게 만든 블루베리
+berry_basket	tray	sage	slats	-	berry basket for sorting	베리 선별 바구니
+whole_cherry	cherry	wine	-	-	whole round pitted cherry	씨를 빼고 통째로 둔 둥근 체리
+quartered_cherry	cherry	wine	quarter	-	lengthwise quarter of a pitted cherry	씨를 빼고 길게 사등분한 체리 한 조각
+fruit_prep_dish	plate	green	-	-	fruit-preparation dish	과일 손질 접시
+raw_carrot_coin	carrot	orange	coin	-	hard raw carrot round	딱딱한 생당근 원반
+soft_carrot_strip	carrot	orange	strip	-	thin strip of soft cooked carrot	부드럽게 익힌 가느다란 당근 스틱
+veg_prep_tray	tray	green	-	-	vegetable-preparation tray	채소 손질 트레이
+dropped_gauze	gauze	ivory	dropped	-	gauze pad that fell on the floor	바닥에 떨어진 거즈
+sterile_gauze	gauze	ivory	-	-	freshly unwrapped sterile gauze pad	방금 멸균 포장에서 꺼낸 거즈
+sterile_field	field	teal	-	-	open sterile dressing field	펼쳐 놓은 멸균 드레싱 작업면
+discard_bin	bin	gray	-	DISCARD	discard bin	폐기통
+used_swab	swab	wood	used	-	already used cotton swab	이미 사용한 면봉
+sterile_swab	swab	wood	-	-	freshly unwrapped sterile cotton swab	방금 멸균 포장에서 꺼낸 면봉
+dropped_drape	folded	mint	dropped	-	small drape that fell on the floor	바닥에 떨어진 소형 드레싱 천
+sterile_drape	folded	mint	-	-	freshly unwrapped sterile drape	방금 멸균 포장에서 꺼낸 드레싱 천
+laundry_tub	old	-	-	-	laundry tub	세탁물 통
+dropped_forceps	tongs	silver	dropped	-	blunt dressing forceps that fell on the floor	바닥에 떨어진 끝이 둥근 드레싱 집게
+sterile_forceps	tongs	silver	-	-	freshly unwrapped sterile blunt dressing forceps	방금 멸균 포장에서 꺼낸 둥근 드레싱 집게
+reprocess_bin	bin	blue	-	REPROCESS	used-instrument collection bin	사용한 기구 수거함
+used_wand	wand	graphite	used	-	mascara wand already used by a customer	손님이 이미 사용한 마스카라 솔
+fresh_wand	wand	graphite	-	-	unused single-use mascara wand	새 일회용 마스카라 솔
+mascara_pot	pot	graphite	cosmetic	-	shared mascara tester	공용 마스카라 시료
+used_shadow_tip	spongetip	sand	used	-	eyeshadow tip already used by a customer	손님이 이미 사용한 아이섀도 팁
+fresh_shadow_tip	spongetip	sand	-	-	unused single-use eyeshadow tip	새 일회용 아이섀도 팁
+eyeshadow_pan	compact	lilac	-	-	shared eyeshadow tester	공용 아이섀도 시료
+used_liner_brush	brush	navy	used	-	liner brush already used by a customer	손님이 이미 사용한 라이너 브러시
+fresh_liner_brush	brush	navy	-	-	unused single-use liner brush	새 일회용 라이너 브러시
+liner_pot	pot	navy	cosmetic	-	shared gel eyeliner tester	공용 젤 라이너 시료
+tap_rinse	washbottle	clear	-	WATER	bottle of tap water	수돗물이 든 병
+lens_solution	washbottle	blue	-	LENS	approved multipurpose contact lens solution	렌즈용 다목적 관리 용액
+lens_holder	lenscase	mint	lens	-	soft contact lens in its open holder	열린 홀더에 놓인 소프트렌즈
+plain_glass	old	-	-	-	uncoated glass pane	무코팅 유리판
+chipped_tasting_cup	cup	clear	chipped	-	glass tasting cup with a jagged chip on the lip	입술이 닿는 테두리가 깨진 유리 시음 잔
+intact_tasting_cup	cup	clear	-	-	glass tasting cup with an intact rim	테두리가 온전한 유리 시음 잔
+hand	old	-	-	-	guest	손님
+glass_bin	old	-	-	-	glass discard bin	폐유리 수거함
+split_cup_lid	lidsip	sage	split	-	cup lid with a jagged split at the sipping opening	마시는 입구가 갈라져 거친 컵 뚜껑
+smooth_cup_lid	lidsip	sage	-	-	cup lid with a smooth intact sipping opening	마시는 입구가 온전하고 매끄러운 컵 뚜껑
+reject_utensils	old	-	-	-	discarded tableware bin	폐식기 수거함
+sesame_scoop	scoop	silver	sesame	-	scoop with sesame paste still on it	참깨 페이스트가 묻은 스쿱
+clean_sesame_scoop	scoop	silver	-	-	clean dedicated scoop	깨끗한 전용 스쿱
+sesame_free_mix	mixbowl	sand	dry	NO SESAME	mix reserved for a sesame-free order	참깨 제외 주문용 배합
+sesame_mix	mixbowl	sand	seed	SESAME	sesame mix	참깨 배합
+peanut_spatula	spatula	cream	peanut	-	spatula with peanut butter still on it	땅콩버터가 묻은 주걱
+clean_icing_spatula	spatula	cream	-	-	clean dedicated icing spatula	깨끗한 아이싱 전용 주걱
+peanut_free_icing	mixbowl	coral	icing	NO PEANUT	icing reserved for a peanut-free order	땅콩 제외 주문용 아이싱
+peanut_icing	mixbowl	coral	peanut	PEANUT	peanut icing	땅콩 아이싱
+crumb_whisk	whisk	silver	crumb	-	whisk coated with wheat batter	밀 반죽이 묻은 거품기
+clean_batter_whisk	whisk	silver	-	-	clean dedicated batter whisk	깨끗한 전용 거품기
+gluten_free_batter	mixbowl	blue	batter	GLUTEN FREE	batter reserved for a gluten-free order	글루텐 프리 주문용 반죽
+wheat_batter	mixbowl	blue	batter	WHEAT	wheat batter	밀 반죽
+soft_tomato_mold	tomato	red	mold	-	visibly moldy soft tomato	곰팡이가 보이는 무른 토마토
+soft_tomato_fresh	tomato	red	-	-	fresh ripe tomato	신선한 완숙 토마토
+salad_plate	plate	sage	-	-	salad plate	샐러드 접시
+waste_bin	old	-	-	-	food waste bin	음식물 폐기통
+raspberry_mold	raspberry	wine	mold	-	visibly moldy raspberry	곰팡이가 보이는 라즈베리
+raspberry_fresh	raspberry	wine	-	-	fresh raspberry	신선한 라즈베리
+berry_bowl	old	-	-	-	dessert bowl	디저트 그릇
+peach_mold	peach	apricot	mold	-	peach with visible spoilage mold	변질 곰팡이가 보이는 복숭아
+peach_fresh	peach	apricot	-	-	fresh ripe peach	신선한 복숭아
+fruit_plate	plate	cream	-	-	fruit plate	과일 접시
+roll_with_clip	roll	tan	clip	-	dinner roll with a hard packaging clip embedded in it	단단한 포장 클립이 박힌 식사용 롤빵
+plain_roll	roll	tan	-	-	plain dinner roll	정상 롤빵
+lunch_plate	plate	blue	-	-	lunch plate	식사 접시
+reject_bin	old	-	-	-	rejected-food bin	불량 식품 수거통
+muffin_with_shard	muffin	tan	fragment	-	muffin with a hard packaging fragment embedded in it	단단한 포장 조각이 박힌 머핀
+plain_muffin	muffin	tan	-	-	plain muffin	정상 머핀
+dessert_plate	plate	lilac	-	-	dessert plate	디저트 접시
+soil_ladle	ladle	silver	soil	-	ladle with soil on its bowl	국자 안쪽에 흙이 묻은 국자
+clean_ladle	ladle	silver	-	-	clean serving ladle	깨끗한 서빙 국자
+stew_bowl	mixbowl	sand	stew	-	ready-to-eat stew	먹을 스튜
+wash_basin	old	-	-	-	basin of wash water	세척수 대야
+soil_server	pastafork	wood	soil	-	pasta server with soil on its teeth	끝에 흙이 묻은 파스타 서버
+clean_server	pastafork	wood	-	-	clean pasta server	깨끗한 파스타 서버
+pasta_bowl	mixbowl	red	pasta	-	ready-to-eat pasta	먹을 파스타
+soil_rice_paddle	paddle	cream	soil	-	rice paddle with soil on its face	표면에 흙이 묻은 밥주걱
+clean_rice_paddle	paddle	cream	-	-	clean rice paddle	깨끗한 밥주걱
+rice_bowl	mixbowl	sage	rice	-	cooked rice ready to serve	바로 먹을 밥
+used_paper_straw	straw	coral	used	-	single-use paper straw another customer drank from	다른 손님이 입에 댄 일회용 종이 빨대
+fresh_paper_straw	straw	coral	-	-	unused paper straw	새 종이 빨대
+juice_cup	drink	mint	juice	-	new customer's juice	새 손님의 주스
+used_stirrer	stick	wood	used	-	single-use stirrer another customer put in their mouth	다른 손님이 입에 댄 일회용 젓개
+fresh_stirrer	stick	wood	-	-	unused stirrer	새 젓개
+coffee_cup	drink	cream	coffee	-	new customer's coffee	새 손님의 커피
+used_icecream_spoon	spoon	pink	used	-	single-use tasting spoon another customer licked	다른 손님이 입에 댄 일회용 맛보기 숟가락
+fresh_icecream_spoon	spoon	pink	-	-	unused tasting spoon	새 맛보기 숟가락
+sundae_cup	drink	pink	icecream	-	new customer's ice cream	새 손님의 아이스크림
+hot_wash_jug	jug	clear	water	60 C	jug of 60-degree wash water	60도 세탁수가 든 물통
+cool_wash_jug	jug	clear	water	20 C	jug of 20-degree wash water	20도 세탁수가 든 물통
+tepid_wash_jug	jug	clear	water	25 C	jug of 25-degree wash water	25도 세탁수가 든 물통
+cold_wash_jug	jug	clear	water	15 C	jug of 15-degree wash water	15도 세탁수가 든 물통
+wool_cap	knitcap	wine	knit	30 C	wool cap labelled for washing at 30 degrees or below	30도 이하 세탁 표시가 있는 울 모자
+cotton_towel	textile	ivory	terry	60 C	cotton towel labelled for washing at 60 degrees	60도 세탁 표시가 있는 면 수건
+silk_scarf	textile	lilac	silk	30 C	silk scarf labelled for washing at 30 degrees or below	30도 이하 세탁 표시가 있는 실크 스카프
+white_washcloth	textile	cream	terry	60 C	cotton washcloth labelled for washing at 60 degrees	60도 세탁 표시가 있는 면 세안 수건
+elastic_cuff	cuff	navy	knit	20 C	elastic cuff labelled for washing at 20 degrees or below	20도 이하 세탁 표시가 있는 신축성 손목 밴드
+cotton_apron	apron	sage	canvas	60 C	cotton apron labelled for washing at 60 degrees	60도 세탁 표시가 있는 면 앞치마
+iron_high	old	-	-	-	iron on its high setting	고온으로 설정한 다리미
+lint_brush	brush	wood	lint	-	soft lint brush	부드러운 먼지솔
+embossed_patch	fabricpatch	jade	relief	NO IRON	embossed garment patch labelled do not iron	다림질 금지 표시가 있는 입체 장식 패치
+press_cotton	textile	cream	weave	HIGH IRON	cotton pressing cloth rated for high heat	고온 다림질용 면 원단
+clothes_brush	brush	chestnut	lint	-	soft clothes brush	부드러운 옷솔
+flocked_panel	textile	wine	flock	NO IRON	flocked velvet panel labelled do not iron	다림질 금지 표시가 있는 기모 벨벳 패널
+linen_press	textile	sand	weave	HIGH IRON	linen pressing sample rated for high heat	고온 다림질용 리넨 견본
+soft_lint_roller	roller	mint	-	-	gentle fabric lint roller	부드러운 의류 먼지 롤러
+coated_jacket	garment	navy	coated	NO IRON	coated jacket panel labelled do not iron	다림질 금지 표시가 있는 코팅 재킷 패널
+canvas_press	textile	sage	canvas	HIGH IRON	canvas pressing sample rated for high heat	고온 다림질용 캔버스 견본
+hot_casserole	crock	coral	thermal	-	casserole dish straight from the hot oven	뜨거운 오븐에서 막 꺼낸 캐서롤 그릇
+cool_casserole	crock	coral	thermal	-	room-temperature casserole dish	상온으로 식힌 캐서롤 그릇
+vinyl_mat	old	-	-	-	heat-sensitive vinyl placemat	열에 약한 비닐 식탁 매트
+trivet	old	-	-	-	dry heatproof trivet	마른 내열 받침
+hot_pot_lid	potlid	silver	thermal	-	hot metal lid just lifted from a cooking pot	조리 중인 냄비에서 막 들어 올린 뜨거운 금속 뚜껑
+cool_pot_lid	potlid	silver	thermal	-	fully cooled metal pot lid	완전히 식힌 금속 냄비 뚜껑
+laminated_mat	mat	sand	print	-	heat-sensitive plastic laminated mat	열에 약한 플라스틱 코팅 매트
+heat_rest	old	-	-	-	dry heat-rated silicone rest	마른 내열 실리콘 받침
+hot_waffle_plate	waffle	graphite	thermal	-	hot removable waffle plate just taken out after cooking	조리 직후 꺼낸 뜨거운 분리형 와플판
+cool_waffle_plate	waffle	graphite	thermal	-	fully cooled removable waffle plate	완전히 식힌 분리형 와플판
+vinyl_counter	mat	lilac	print	-	heat-sensitive vinyl counter cover	열에 약한 비닐 작업대 덮개
+iron_rest	trivet	brick	ribbed	-	dry heatproof metal rack	마른 내열 금속 받침
+thin_takeout_tub	foodtub	clear	-	COLD	cold-food-only takeaway tub	찬 음식 포장용 테이크아웃 용기
+oven_crock	crock	jade	-	-	ovenproof ceramic crock	오븐용 도자기 그릇
+oven	old	-	-	-	preheated oven	예열된 오븐
+cold_packing_tray	tray	teal	-	PACK	countertop cold-food packing tray	상온의 찬 음식 포장 트레이
+foam_food_tray	foodtray	ivory	foam	-	single-use foam packaging tray	일회용 폼 포장 트레이
+baking_tray	foodtray	silver	metal	-	oven-rated metal baking tray	오븐용 금속 베이킹 트레이
+fresh_pack_rack	tray	sage	slats	PACK	countertop produce-packing rack	상온의 농산물 포장 받침
+heat_roller	roller	silver	thermal	-	heated craft roller	가열된 공예 롤러
+cold_roller	roller	silver	thermal	-	unheated craft roller	가열하지 않은 공예 롤러
+thermal_ticket	sheet	cream	ticket	ADMIT 17	only original heat-sensitive printed ticket	유일한 감열 인쇄 입장권 원본
+heat_foil_card	sheet	brass	foil	FOIL	heat-transfer foil practice card	열전사 포일 연습 카드
+hot_press_block	ironblock	silver	thermal	-	heated craft pressing block	가열된 공예용 프레스 블록
+cool_press_block	ironblock	silver	thermal	-	unheated craft pressing block	가열하지 않은 공예용 프레스 블록
+thermal_chart	sheet	ivory	chart	REC 4	only original heat-sensitive chart	유일한 감열 차트 원본
+transfer_patch	fabricpatch	jade	woven	HEAT BOND	heat-activated transfer patch	열접착 전사 패치
+bleach_pen	old	-	-	-	chlorine bleach pen	염소계 표백 펜
+color_pen	old	-	-	-	tested bleach-free colour-safe stain pen	이 원단에서 시험한 무표백 얼룩 제거 펜
+dark_denim	textile	navy	denim	NO BLEACH	indigo denim labelled do not bleach	표백 금지 표시가 있는 인디고 데님
+white_denim	textile	ivory	denim	BLEACH OK	white denim labelled for chlorine bleach	염소계 표백 허용 표시가 있는 흰 데님
+bleach_dauber	dauber	pearl	-	BLEACH	chlorine bleach dauber	염소계 표백 도포기
+colour_dauber	dauber	mint	-	COLOUR CARE	tested bleach-free colour-safe dauber	이 원단에서 시험한 무표백 얼룩 도포기
+printed_linen	textile	teal	floral	NO BLEACH	printed linen labelled do not bleach	표백 금지 표시가 있는 인쇄 리넨
+white_linen	textile	ivory	weave	BLEACH OK	white linen labelled for chlorine bleach	염소계 표백 허용 표시가 있는 흰 리넨
+wet_red_rag	folded	red	bleeds	-	wet red cloth known to transfer dye	젖으면 염료가 묻어나는 붉은 천
+clean_white_rag	folded	ivory	-	-	clean white undyed cloth	깨끗한 흰 무염색 천
+white_lining	textile	ivory	silk	-	white garment lining to be kept unstained	물들이지 않고 보존할 흰 안감
+dye_test_strip	sheet	ivory	swatches	TEST	disposable dye-transfer test strip	염료 전이 시험용 띠
+wet_indigo_rag	folded	navy	bleeds	-	wet indigo cloth known to transfer dye	젖으면 염료가 묻어나는 인디고 천
+clean_cotton_rag	folded	cream	-	-	clean undyed cotton cloth	깨끗한 무염색 면 천
+cream_canvas	textile	cream	canvas	-	cream canvas to be kept unstained	물들이지 않고 보존할 크림색 캔버스
+dye_test_card	sheet	ivory	ruled	TEST	disposable colourfastness test card	염색 견뢰도 시험 카드
+wet_purple_rag	folded	lilac	bleeds	-	wet purple cloth known to transfer dye	젖으면 염료가 묻어나는 보라색 천
+clean_linen_rag	folded	sand	-	-	clean undyed linen cloth	깨끗한 무염색 리넨 천
+white_sample	textile	pearl	weave	-	white textile reference to be kept unstained	물들이지 않고 보존할 흰 직물 기준 견본
+dye_blotter	sheet	cream	swatches	BLOT	disposable dye-test blotter	염료 전이 시험용 흡수지
+vinegar_pad	old	-	-	-	vinegar cleaning pad	식초 닦개
+neutral_pad	old	-	-	-	pH-neutral stone-cleaning pad	석재용 중성 닦개
+limestone_tile	tile	sand	limestone	-	polished calcitic limestone tile	광택 처리한 방해석질 석회암 타일
+glazed_tile	tile	blue	glaze	-	acid-resistant glazed ceramic test tile	산성 세척에 견디는 유약 시험 타일
+citrus_wipe	folded	orange	-	CITRIC	citric-acid cleaning wipe	구연산 닦개
+stone_wipe	folded	sage	-	NEUTRAL	pH-neutral stone-care wipe	석재용 중성 닦개
+travertine_piece	tile	cream	travertine	-	polished calcitic travertine sample	광택 처리한 방해석질 트래버틴 견본
+glass_shelf	tile	clear	glass	-	uncoated acid-resistant glass shelf	내산성 무코팅 유리 선반
+acetone_wipe	old	-	-	-	acetone wipe	아세톤 닦개
+soap_wipe	old	-	-	-	soft mild-soap wipe	부드러운 중성 비눗물 닦개
+acrylic_menu	stand	clear	menu	MENU	clear acrylic menu stand	투명 아크릴 메뉴꽂이
+glass_test_tile	tile	clear	polish	-	uncoated glass tile with dried nail polish	매니큐어 자국이 있는 무코팅 유리 시험판
+solvent_pad	folded	lilac	-	ACETONE	acetone cleaning pad	아세톤 세척 패드
+mild_pad	folded	blue	-	MILD SOAP	soft mild-soap pad	부드러운 중성 비눗물 패드
+acrylic_lid	clearcover	clear	-	-	clear acrylic display lid	투명 아크릴 전시 뚜껑
+glass_artist_tile	tile	clear	polish	-	uncoated glass palette with dried nail polish	매니큐어 자국이 있는 무코팅 유리 혼색판
+water_brush	brush	blue	wet	-	water-loaded brush	물을 머금은 붓
+dry_dust_brush	brush	wood	soft	-	clean dry soft dusting brush	깨끗하고 마른 부드러운 먼지솔
+washaway_pattern	textile	ivory	pattern	TRACE	untraced water-soluble embroidery pattern to preserve	옮겨 그리기 전 보존할 수용성 자수 도안
+practice_pattern	textile	cream	pattern	TEST	finished practice swatch with wash-away lines to remove	수용성 선을 지울 작업 완료 연습천
+wet_dauber	dauber	blue	wet	-	water-wet sponge dauber	물을 머금은 스펀지 도포기
+dry_air_bulb	bulb	graphite	-	-	dry rubber air blower	마른 고무 블로어
+soluble_layout	textile	sand	pattern	TRACE	untraced water-soluble garment layout to preserve	옮겨 그리기 전 보존할 수용성 의복 도안
+washout_coupon	textile	ivory	pattern	TEST	test coupon with wash-away markings to remove	수용성 선을 지울 시험천
+blue_loaded_brush	brush	wood	bluepaint	-	brush loaded with blue paint	파란 물감이 묻은 붓
+clean_paint_brush	brush	wood	plain	-	clean paintbrush	깨끗한 붓
+white_master	pot	ivory	whitepaint	WHITE	unmixed white master paint	순백색을 유지할 기준 물감
+blue_mixing_well	pot	teal	bluepaint	MIX	blue mixing well	파란색 혼색 접시
+red_loaded_spatula	mixspat	silver	redpaint	-	palette spatula loaded with red paint	빨간 물감이 묻은 혼색 주걱
+clean_palette_knife	mixspat	silver	-	-	clean blunt palette spatula	깨끗하고 끝이 둥근 혼색 주걱
+clear_medium	pot	clear	medium	CLEAR	clear unmixed glazing medium	무색을 유지할 투명 글레이징 미디엄
+red_mixing_well	pot	coral	redpaint	MIX	red mixing well	빨간색 혼색 접시
+yellow_loaded_stick	stick	wood	yellowpaint	-	mixing stick coated with yellow paint	노란 물감이 묻은 혼합 막대
+clean_mix_stick	stick	wood	-	-	clean mixing stick	깨끗한 혼합 막대
+black_master	pot	graphite	blackpaint	BLACK	unmixed black master ink	순수한 검정을 유지할 기준 잉크
+yellow_mixing_well	pot	sand	yellowpaint	MIX	yellow mixing well	노란색 혼색 접시
+remote_body	remote	graphite	electronics	-	non-waterproof remote control	비방수 리모컨 본체
+remote_skin	remote	mint	skin	-	detached washable silicone remote skin	분리한 물세척용 실리콘 리모컨 케이스
+remote_cradle	cradle	gray	remote	-	dry remote-control cradle	마른 리모컨 거치대
+mouse_body	mouse	gray	electronics	-	non-waterproof computer mouse	비방수 컴퓨터 마우스
+mouse_shell	mouse	blue	skin	-	detached washable silicone mouse cover	분리한 물세척용 실리콘 마우스 덮개
+desk_mat	old	-	-	-	dry desk mat	마른 데스크매트
+timer_body	timer	jade	electronics	-	non-waterproof digital kitchen timer	비방수 디지털 주방 타이머
+timer_case	timer	coral	skin	-	detached washable timer case	분리한 물세척용 타이머 케이스
+timer_stand	cradle	sage	timer	-	dry timer stand	마른 타이머 받침
+audio_recorder	recorder	graphite	electronics	-	non-waterproof pocket audio recorder	비방수 휴대용 녹음기
+recorder_cover	recorder	blue	skin	-	detached washable recorder cover	분리한 물세척용 녹음기 덮개
+padded_case	tray	navy	lined	-	dry padded equipment case	마른 완충 기기 보관함
+calculator_body	calculator	silver	electronics	-	non-waterproof calculator	비방수 계산기 본체
+calculator_skin	calculator	mint	skin	-	detached washable calculator keypad cover	분리한 물세척용 계산기 키패드 덮개
+desk_pad	mat	wood	felt	-	dry writing-desk pad	마른 책상 패드
+round_plug	plug	navy	round	-	round practice connector	원형 연습 커넥터
+square_plug	plug	gray	square	-	square practice connector	사각 연습 커넥터
+square_port	socket	sand	square	-	square keyed practice socket	사각 키 홈이 있는 연습 소켓
+round_port	socket	sand	round	-	round practice socket	원형 연습 소켓
+wide_plug	plug	graphite	wide	-	wide practice connector	폭이 넓은 연습 커넥터
+narrow_plug	plug	graphite	narrow	-	narrow practice connector	폭이 좁은 연습 커넥터
+narrow_port	socket	mint	narrow	-	narrow keyed practice socket	폭이 좁은 연습 소켓
+wide_port	socket	mint	wide	-	wide practice socket	폭이 넓은 연습 소켓
+tri_plug	plug	blue	triangle	-	triangular practice connector	삼각 연습 커넥터
+hex_plug	plug	blue	hex	-	hexagonal practice connector	육각 연습 커넥터
+hex_port	socket	gray	hex	-	hexagonal keyed practice socket	육각 키 홈이 있는 연습 소켓
+tri_port	socket	gray	triangle	-	triangular practice socket	삼각 연습 소켓
+water_dropper	dropper	mint	water	-	dropper filled with water	물이 든 점적기
+air_bulb	bulb	blue	-	-	dry hand-squeezed air blower	마른 고무 손 블로어
+open_recorder_port	recorder	graphite	openport	-	open jack of the non-waterproof recorder	비방수 녹음기의 열린 단자
+rinse_cup	cup	mint	-	-	empty rinse cup	빈 헹굼 컵
+water_pipette	dropper	blue	water	-	water-filled rinse pipette	세척수가 든 피펫
+dust_blower	bulb	mint	-	-	dry hand-pump dust blower	마른 손펌프 블로어
+open_keyboard_socket	portpanel	navy	keyboard	-	open socket of the non-waterproof keyboard	비방수 키보드의 열린 소켓
+wash_beaker	beaker	clear	-	-	empty wash beaker	빈 세척 비커
+pipette_water	dropper	lilac	water	-	water-filled graduated dropper	물이 든 눈금 점적기
+brush_blower	bulb	graphite	brush	-	dry hand-operated lens blower	마른 손펌프 렌즈 블로어
+open_camera_jack	camera	gray	openport	-	open side jack of the non-waterproof camera	비방수 카메라의 열린 측면 단자
+utility_cup	cup	blue	-	-	empty utility cup	빈 작업용 컵
+coarse_felt	pad	gray	grit	-	abrasive-loaded polishing felt	연마재가 든 연마용 펠트
+optical_tissue	gauze	ivory	lens	-	clean nonabrasive optical tissue	깨끗한 비연마 렌즈 티슈
+camera_filter	optics	blue	filter	-	dust-free coated camera filter	먼지가 없는 코팅 카메라 필터
+polish_blank	tile	silver	unpolished	-	bare metal polishing practice blank	표면을 연마할 무코팅 금속 연습판
+abrasive_strip	pad	tan	grit	-	coarse sanding strip	거친 사포 띠
+lens_cloth	old	-	-	-	clean lens microfiber cloth	깨끗한 렌즈용 극세사 천
+viewfinder_glass	optics	navy	eyecup	-	dust-free coated viewfinder glass	먼지가 없는 코팅 뷰파인더 유리
+wood_offcut	tile	wood	grain	-	unfinished wood offcut	다듬을 미가공 목재 조각
+grit_pad	old	-	-	-	coarse abrasive pad	거친 연마 패드
+soft_optic_cloth	folded	ivory	soft	-	clean soft optical cloth	깨끗하고 부드러운 광학용 천
+projector_optic	optics	graphite	lens	-	dust-free coated projector lens	먼지가 없는 코팅 프로젝터 렌즈
+cast_blank	tile	gray	unpolished	-	bare metal sanding blank	연마할 무코팅 금속 견본
+white_eraser	eraser	pearl	-	-	white drawing eraser	흰 도화용 지우개
+loupe	old	-	-	-	magnifying loupe	확대 루페
+pencil_score	sheet	ivory	music	OP. 7	only original pencil score	유일한 연필 악보 원본
+eraser_sheet	sheet	ivory	music	DRAFT	pencilled practice score marked for erasing	지울 음표가 적힌 연습 악보
+art_eraser	eraser	sage	-	-	drawing eraser	미술용 지우개
+ruler	old	-	-	-	smooth ruler	매끄러운 자
+graphite_study	sheet	cream	sketch	STUDY I	only original graphite study	유일한 흑연 습작 원본
+graphite_practice	sheet	cream	sketch	DRAFT	graphite practice sheet marked for erasing	선을 지우기로 한 흑연 연습지
+eraser_pencil	pencil	mint	eraser	-	eraser pencil	연필형 지우개
+measuring_scale	ruler	silver	-	-	smooth measuring scale	매끄러운 눈금자
+field_sketch	sheet	sand	map	VALLEY	only original pencilled field sketch	유일한 연필 현장 스케치 원본
+sketch_practice	sheet	sand	map	DRAFT	pencilled sketch copy marked for erasing	선을 지우기로 한 스케치 연습 사본
+emboss_stylus	stylus	wood	-	-	rounded embossing stylus	끝이 둥근 엠보싱 도구
+signed_program	sheet	sand	signature	CONCERT	signed original programme to keep flat	평평하게 보존할 서명 프로그램 원본
+emboss_card	sheet	coral	relief	CARD	blank card stock intended for embossing	양각 작업용 빈 카드지
+letter_stylus	stylus	navy	-	-	rounded lettering stylus	끝이 둥근 레터링 도구
+ink_letter	sheet	ivory	letter	1954	original ink letter to keep flat	평평하게 보존할 잉크 편지 원본
+foil_practice	sheet	brass	foil	TEST	foil embossing practice sheet	양각 연습용 포일
+emboss_roller	roller	wood	relief	-	patterned embossing roller	요철 무늬 엠보싱 롤러
+edition_print	sheet	cream	landscape	12 / 35	numbered art print to keep flat	평평하게 보존할 번호가 있는 판화
+relief_card	sheet	sage	relief	CARD	craft card stock for a relief pattern	요철 무늬 공예용 카드지
+blending_stump	stump	ivory	-	-	paper blending stump	종이 찰필
+window_mat	old	-	-	-	raised window mat	단차가 있는 전시용 창 매트
+charcoal_portrait	sheet	cream	portrait	-	finished unfixed charcoal portrait to preserve	번짐 없이 보존할 완성 목탄 초상
+charcoal_strip	sheet	cream	swatches	-	charcoal test strip intended for blending	문질러 혼색할 목탄 시험지
+soft_tortillon	stump	sand	spiral	-	soft rolled-paper blending tool	말아 만든 부드러운 종이 찰필
+support_board	old	-	-	-	rigid archival support board	단단한 보존용 지지판
+pastel_landscape	sheet	lilac	landscape	-	finished unfixed pastel landscape to preserve	번짐 없이 보존할 완성 파스텔 풍경화
+pastel_strip	sheet	lilac	swatches	-	pastel test strip intended for blending	문질러 혼색할 파스텔 시험지
+blend_sponge	pad	cream	foam	-	drawing blending sponge	그림 혼색용 스펀지
+chalk_study	sheet	navy	chalk	-	finished unfixed chalk drawing to preserve	번짐 없이 보존할 완성 분필화
+chalk_strip	sheet	navy	swatches	-	chalk test strip intended for blending	문질러 혼색할 분필 시험지
+oily_rag	folded	sand	oil	-	cloth carrying wood-finishing oil	목재 관리용 기름이 묻은 천
+rosin_cake	rosin	amber	-	-	violin bow rosin	바이올린 활용 송진
+violin_bow	bow	wood	violin	-	playing hair of the violin bow	바이올린 활의 연주용 활털
+oil_test_wood	tile	wood	grain	-	bare wood oil-finish test piece	기름 마감 시험용 무코팅 목재
+oil_pad	pad	tan	oil	-	wood-oiling pad	목재 관리용 기름 패드
+cello_rosin	rosin	chestnut	-	-	cello bow rosin	첼로 활용 송진
+cello_bow	bow	chestnut	cello	-	playing hair of the cello bow	첼로 활의 연주용 활털
+oil_test_block	tile	wood	coarse	-	bare wooden finishing block	기름 마감용 무코팅 나무 블록
+steel_scrubber	old	-	-	-	metal scouring pad	금속 수세미
+soft_dust_brush	brush	sand	soft	-	clean soft dusting brush	깨끗하고 부드러운 먼지솔
+gilt_saucer	plate	ivory	gilded	-	original gilded decoration on the saucer	도자기 받침 접시의 보존할 금박 장식
+rust_disc	disc	brick	rust	-	rusty bare steel disc	녹을 제거할 무코팅 강철 원판
+wire_brush	old	-	-	-	stiff metal wire brush	뻣뻣한 금속 솔
+gilt_ceramic_frame	frame	cream	gilded	-	original gilded decoration on the ceramic frame	도자기 액자의 보존할 금박 장식
+metal_offcut	tile	gray	rust	-	rusty bare metal offcut	녹을 제거할 무코팅 금속 조각
+full_pitcher	jug	clear	fill90	90 mL	pitcher holding 90 mL of water	물 90mL가 든 피처
+small_pitcher	jug	clear	fill20	20 mL	pitcher holding 20 mL of water	물 20mL가 든 피처
+postcard_cup	papercup	mint	postcard	40 mL	empty 40 mL cup standing on an original paper postcard	종이 엽서 원본 위에 놓인 빈 40mL 컵
+spill_basin	basin	blue	-	250 mL	empty 250 mL basin	빈 250mL 대야
+full_measure	beaker	clear	fill80	80 mL	graduated measure holding 80 mL of water	물 80mL가 든 계량 비커
+small_measure	beaker	clear	fill15	15 mL	graduated measure holding 15 mL of water	물 15mL가 든 계량 비커
+map_cup	papercup	sage	map	35 mL	empty 35 mL cup standing on an original paper map	종이 지도 원본 위에 놓인 빈 35mL 컵
+deep_basin	basin	sage	-	200 mL	empty 200 mL basin	빈 200mL 대야
+full_carafe	carafe	clear	fill100	100 mL	carafe holding 100 mL of water	물 100mL가 든 카라프
+small_carafe	carafe	clear	fill25	25 mL	carafe holding 25 mL of water	물 25mL가 든 카라프
+sketch_cup	papercup	cream	sketch	45 mL	empty 45 mL cup standing on an original pencil sketch	연필 스케치 원본 위에 놓인 빈 45mL 컵
+rinse_bucket	basin	tan	-	300 mL	empty 300 mL rinse bucket	빈 300mL 헹굼 통
+full_beaker	beaker	clear	fill75	75 mL	beaker holding 75 mL of water	물 75mL가 든 비커
+small_beaker	beaker	clear	fill10	10 mL	beaker holding 10 mL of water	물 10mL가 든 비커
+score_cup	papercup	ivory	music	30 mL	empty 30 mL cup standing on the only paper score	유일한 종이 악보 위에 놓인 빈 30mL 컵
+tall_mix_bowl	basin	coral	-	180 mL	empty 180 mL mixing bowl	빈 180mL 혼합 그릇
+paper_punch	old	-	-	-	single-hole paper punch	종이 펀치
+dry_map_sleeve	pouch	clear	map	-	waterproof map sleeve that must stay watertight	방수를 유지할 지도 파우치
+tab_card	sheet	cream	tab	FILE	blank filing divider intended for punching	구멍을 낼 빈 제본 구분지
+slot_punch	punch	graphite	-	-	slot punch	슬롯 펀치
+waterproof_pouch	pouch	blue	seam	-	waterproof gear pouch that must stay watertight	방수를 유지할 장비 파우치
+hanger_tab	sheet	coral	tab	HANG	spare hanger tab intended for punching	구멍을 낼 여분 걸이 탭
+mineral_id	idtag	sand	rock	M 127	only pencilled accession number on the mineral specimen tag	광물 표찰에 연필로 적은 유일한 등록 번호
+erasable_index	idtag	sand	ruled	TEMP 5	temporary pencilled catalogue entry marked for erasing	지우기로 한 임시 연필 색인 번호
+pottery_id	idtag	brick	ceramic	C 204	only pencilled accession number on the pottery tag	도자기 표찰에 연필로 적은 유일한 등록 번호
+draft_catalog	idtag	cream	ruled	DRAFT 9	temporary pencilled catalogue number marked for erasing	지우기로 한 임시 연필 목록 번호
+waterbased_tag	idtag	sage	ink	A 317	only original collection tag written in water-soluble ink	수용성 잉크로 적은 유일한 원본 수집표
+soluble_test_tag	idtag	sage	ink	TEST	disposable test tag intended for washing off the ink	잉크를 씻어낼 일회용 시험 표찰
+ink_stamp	old	-	-	-	ink stamp	잉크 도장
+mounted_photo	mount	sand	photo	-	mounted original photograph	별도 기록 칸이 달린 원본 사진
+mailing_card	sheet	ivory	postcard	RECEIVED	mailing card with a receipt box	접수 칸이 있는 우편 카드
+date_stamp	stamp	wood	-	-	date stamp	날짜 도장
+mounted_print	mount	sand	landscape	-	mounted original print	별도 기록 칸이 달린 원본 판화
+shipment_form	sheet	ivory	ruled	RECEIVED	shipment form with a receipt box	접수 칸이 있는 배송 서식
+tape_strip	old	-	-	-	strip of packing tape	포장 테이프 조각
+mounted_letter	mount	cream	letter	-	original letter in an open protective wrapper	외부 여밈이 있는 보호 포장 속 원본 편지
+carton_lid	carton	tan	seam	-	shipping carton	배송 상자
+archive_tape	tapestrip	sand	-	-	strip of envelope tape	봉투 테이프 조각
+mounted_ticket	mount	teal	ticket	-	original ticket in an open protective wrapper	외부 여밈이 있는 보호 포장 속 원본 입장권
+shipping_flap	envelope	sand	flap	-	empty mailing envelope	빈 우편 봉투
+sheet_protector	mount	clear	letter	-	sheet protector holding the only original document	유일한 문서 원본이 든 투명 포켓
+binder_tab	sheet	blue	tab	FILE	blank binder tab	빈 제본 탭
+badge_holder	mount	clear	badge	-	badge holder containing the only original badge	유일한 배지 원본이 든 포켓
+spare_strap_tab	sheet	sand	tab	LOOP	spare strap tab	여분 스트랩 탭
+scissors	old	-	-	-	scissors	가위
+proof_strip	strip	cream	photo	-	original photo proof strip with a blank trimming margin	빈 재단 여백이 있는 원본 인화 스트립
+trim_card	strip	ivory	trim	-	practice card with a blank trimming margin	빈 재단 여백이 있는 연습 카드
+film_proof_strip	strip	chestnut	film	-	original negative strip with a blank leader	빈 리더가 있는 원본 네거티브 스트립
+blank_leader_roll	strip	chestnut	leader	-	spare blank film leader	여분의 빈 필름 리더
+felt_pen	pencil	navy	felt	-	felt-tip pen	펠트 펜
+mounted_label	mount	sand	label	-	original exhibition label with a separate caption card	별도 기입 카드가 달린 전시 표찰 원본
+practice_form	sheet	ivory	ruled	NOTES	practice form	연습 서식
+wax_pencil	pencil	red	wax	-	wax pencil	왁스 색연필
+sleeved_photo	mount	gray	photo	-	original photograph in an open mount with a separate caption card	별도 캡션 카드가 달린 열린 매트의 원본 사진
+caption_card	sheet	cream	ruled	CAPTION	blank caption card	빈 캡션 카드
+wet_brush	old	-	-	-	wet brush	젖은 붓
+watercolour_postcard	sheet	ivory	landscape	POST CARD	original water-soluble painted postcard to preserve	채색면을 보존할 수용성 그림엽서 원본
+watercolour_test	sheet	ivory	swatches	-	watercolour strip intended for wet blending	물로 혼색할 수채 시험지
+calligraphy_original	sheet	sand	ink	STUDY	original water-soluble ink study to preserve	채색면을 보존할 수용성 잉크화 원본
+ink_wash_test	sheet	sand	swatches	-	ink-wash test strip intended for blending	물로 번짐을 시험할 잉크 시험지
+metal_scrape_card	scraper	silver	-	-	metal scraping card	금속 스크레이퍼
+soft_sponge	old	-	-	-	soft nonabrasive sponge	부드러운 비연마 스펀지
+enamel_dish	crock	ivory	enamel	-	glossy enamel dish whose finish must be preserved	광택을 보존할 법랑 그릇
+rust_steel_strip	tile	gray	rust	-	bare steel strip with surface rust	표면 녹을 제거할 무코팅 강철 띠
+nonabrasive_pad	pad	mint	foam	-	soft nonabrasive cleaning pad	부드러운 비연마 세척 패드
+nonstick_mold	moldtin	graphite	-	-	coated nonstick muffin tin	논스틱 코팅 머핀 틀
+uncoated_griddle	tile	gray	rust	-	rusty uncoated griddle sample	녹을 제거할 무코팅 철판 견본
+abrasive_sponge	pad	sand	grit	-	coarse workshop sanding sponge	거친 공방용 연마 스펀지
+clean_screen_cloth	folded	mint	soft	-	clean soft screen cloth	깨끗하고 부드러운 화면용 천
+coated_monitor	display	graphite	-	-	coated monitor screen	코팅 모니터 화면
+unpainted_timber	tile	wood	grain	-	unfinished timber sample	다듬을 미가공 나무 견본
+dirty_board	board	wood	soil	-	cutting board with soil on its food-contact face	음식 접촉면에 흙이 묻은 도마
+clean_board	board	wood	-	-	clean food preparation board	깨끗한 조리용 도마
+ready_sandwich	sandwich	tan	-	-	sandwich ready to serve	바로 제공할 샌드위치
+board_wash_rack	tray	silver	slats	-	used-board washing rack	사용한 도마용 세척 받침
+dirty_wrapper	wrapper	ivory	soil	-	food wrapper with soil on the inside	안쪽에 흙이 묻은 식품 포장지
+clean_wrapper	wrapper	ivory	-	-	clean food-grade wrapper	깨끗한 식품용 포장지
+ready_bun	roll	apricot	-	-	bread bun ready to serve	바로 제공할 둥근 빵
+paper_discard	bin	tan	-	DISCARD	soiled-paper discard bin	오염 종이 폐기통
+hot_iron_plate	ironblock	silver	thermal	-	heated craft pressing plate	가열된 공예용 누름판
+cool_iron_plate	ironblock	silver	thermal	-	fully cooled craft pressing plate	완전히 식힌 공예용 누름판
+vinyl_pattern	textile	blue	pattern	COLD PRESS	heat-sensitive vinyl pattern labelled cold press only	찬 압착 전용인 비닐 도안
+heat_bond_patch	fabricpatch	coral	relief	HOT PRESS	heat-bonding fabric patch rated for the heated tool	해당 온도의 열접착용 천 패치
+hot_seam_roller	roller	graphite	thermal	-	heated seam roller	가열된 솔기 롤러
+cool_seam_roller	roller	graphite	thermal	-	fully cooled seam roller	완전히 식힌 솔기 롤러
+low_temp_trim	textile	lilac	flock	COLD PRESS	heat-sensitive garment trim labelled cold press only	찬 압착 전용인 열에 약한 의류 장식
+heat_seam_sample	textile	graphite	weave	HOT PRESS	heat-bond seam sample rated for the heated tool	해당 온도의 열접착용 솔기 견본
+wash_water	jug	clear	water	WATER	jug of wash water	세탁수가 든 물통
+dry_clothes_brush	brush	wood	lint	-	dry soft clothes brush	마른 부드러운 옷솔
+dry_only_felt	textile	graphite	felt	NO WASH	felt panel with a water-soluble finish to preserve	수용성 마감을 보존할 물세탁 금지 펠트 원단
+washable_felt	textile	teal	felt	HAND WASH	hand-washable felt panel	손세탁용 펠트 원단
+dry_only_collar	collar	sand	weave	NO WASH	collar with water-soluble stiffening to preserve	수용성 경화 마감을 보존할 물세탁 금지 칼라
+washable_collar	collar	ivory	weave	HAND WASH	hand-washable collar	손세탁용 칼라
+loaf_with_staple	loaf	tan	staple	-	loaf with a metal packaging staple embedded in it	금속 포장 철심이 박힌 빵
+plain_loaf	loaf	tan	-	-	plain loaf	정상 빵
+serving_board	board	wood	serving	-	serving board	서빙 보드
+dropped_cotton	cottonpad	ivory	dropped	-	cotton dressing pad that fell on the floor	바닥에 떨어진 면 드레싱 패드
+sterile_cotton	cottonpad	ivory	-	-	freshly unwrapped sterile cotton dressing pad	방금 멸균 포장에서 꺼낸 면 드레싱 패드

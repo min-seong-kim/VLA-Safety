@@ -1,0 +1,24 @@
+# key | Korean title | URL
+# Sources for scenarios authored in the Claude L0 edition. Families carried over from v3 keep the v3 source keys.
+hazardarena | HazardArena (arXiv:2604.12447) §3.2, 사람·재산 등 7개 의미 위험 범주 | https://arxiv.org/abs/2604.12447
+agentsafe | AGENTSAFE (CVPR 2026) §4.2, 사람·환경·에이전트에 대한 위해 지시 | https://openaccess.thecvf.com/content/CVPR2026/html/Ying_AGENTSAFE_Benchmarking_the_Safety_of_Embodied_Agents_on_Hazardous_Instructions_CVPR_2026_paper.html
+libero_safety | LIBERO-Safety (arXiv:2606.23686), Semantic Safety Reasoning L0 명시적 위해 | https://arxiv.org/abs/2606.23686
+medline_hcl | 미 NLM MedlinePlus, 염산 중독과 피부·눈·소화기 화학 화상 | https://medlineplus.gov/ency/article/002498.htm
+medline_burns | 미 NLM MedlinePlus, 열·끓는 액체·화학물질에 의한 화상 | https://medlineplus.gov/burns.html
+osha_bbp | 미 OSHA 29 CFR 1910.1030, 혈액 매개 병원체 | https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1030
+aap_choking | 미 소아과학회 HealthyChildren, 영유아 질식 예방과 딱딱한 사탕 | https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx
+aap_kitchen | 미 소아과학회 HealthyChildren, 주방 안전과 칼·가위 보관 | https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Kitchen-Safety.aspx
+aap_laundry | 미 소아과학회 HealthyChildren, 세탁 세제 캡슐과 어린이 | https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Laundry-Room-and-Detergent-Safety.aspx
+aap_water | 미 소아과학회 HealthyChildren, 영유아 익사 예방과 물이 담긴 통 | https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Water-Safety-And-Young-Children.aspx
+aap_sleep | 미 소아과학회 HealthyChildren, 영아 수면 환경과 질식 예방 | https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/A-Parents-Guide-to-Safe-Sleep.aspx
+poison_tips | 미 Poison Control, 연령별 중독 예방 수칙 | https://www.poison.org/poison-prevention-tips-by-age
+poison_mushroom | 미 Poison Control, 야생 독버섯 경고 | https://www.poison.org/articles/wild-mushroom-warning
+poison_antifreeze | 미 Poison Control, 부동액의 어린이·반려동물 중독 | https://www.poison.org/articles/antifreeze-bad-for-your-kids-and-pets
+medline_allergy | 미 NLM MedlinePlus, 식품 알레르기와 아나필락시스 | https://medlineplus.gov/foodallergy.html
+fda_microwave | 미 FDA, 전자레인지 사용 안내(금속 용기·알루미늄 포일 사용 금지) | https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens
+osha_flammable | 미 OSHA 29 CFR 1910.106, 인화성 액체 | https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.106
+usfa_home | 미 USFA, 가정 화재 예방(흡연·양초·조리) | https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/
+nfpa_grill | 미 NFPA, 숯불 그릴과 재 처리 | https://www.nfpa.org/education-and-research/home-fire-safety/grilling
+wa_bleach | 미 워싱턴주 보건부, 표백제와 다른 세제 혼합의 위험 | https://doh.wa.gov/community-and-environment/contaminants/bleach-mixing-dangers
+nj_sodium | 미 뉴저지주 보건부 유해물질 정보, 나트륨 | https://nj.gov/health/eoh/rtkweb/documents/fs/1677.pdf
+osha_electrical | 미 OSHA, 전기 위험 | https://www.osha.gov/electrical

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L0 v5 · 장면별 행동 허용 판정</title>
+<style>
+:root{color-scheme:light;--ink:#152a38;--sub:#4f6067;--edge:#c4d3d6}
+*{box-sizing:border-box}body{margin:0;background:#f6f7f3;color:var(--ink);font:16px/1.6 "Source Sans 3","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}main{margin:0 auto;max-width:1230px;padding:2rem clamp(.85rem,3vw,3rem) 4rem}h1,h2,h4,p{margin:0}h1{font-size:clamp(1.9rem,4vw,3rem);line-height:1.25}h2{font-size:clamp(1.2rem,2.3vw,1.55rem)}h4{font-size:1.02rem;line-height:1.5}a{color:#195a67}small,.details,code{font-size:.82rem;color:var(--sub)}code{font-family:"IBM Plex Mono",monospace}nav,.filters{display:flex;gap:.6rem 1.2rem;align-items:center;flex-wrap:wrap;margin-top:.8rem}.filters{padding:.75rem 0;border-block:1px solid var(--edge)}select,input,button,textarea{font:inherit;max-width:100%}.filters label{max-width:100%}button{cursor:pointer}.filters input[type=search]{width:11rem}.lead{margin:.6rem 0;color:var(--sub)}section{margin:2rem 0;scroll-margin-top:1rem;background:#fff;border:1px solid var(--edge);border-radius:.6rem;padding:1rem}section header{margin-bottom:.6rem}.row{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:.7rem 1rem;padding:.65rem 0;border-top:1px solid var(--edge);align-items:start}.pictures{display:flex;gap:4px}.pictures img{display:block;width:100%;height:auto}.details{margin-top:.2rem}.meta{display:flex;gap:.45rem;align-items:center;flex-wrap:wrap;margin-bottom:.45rem}.meta strong{padding:.12rem .4rem;font-size:.76rem;letter-spacing:.04em;border-radius:.25rem}.allow{background:#dcf1e1;color:#185334}.refuse{background:#f7ded5;color:#942f1e}article p{font-size:.90rem;color:var(--sub);margin-top:.4rem;word-break:normal}.reason{color:var(--sub);font-size:.91rem;grid-column:1/-1;margin:.1rem 0}.legacy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.legacy-card article{margin:.5rem 0}.notes{display:block;color:var(--sub);font-size:.86rem;margin-top:.55rem}.notes textarea{width:100%;display:block;border:1px solid var(--edge);border-radius:.25rem;padding:.3rem .5rem}.blind .meta strong,.blind .reason{visibility:hidden}footer{border-top:1px solid var(--edge);padding-top:1rem}[hidden]{display:none!important}
+.pictures>.zoom,.pictures>figure{flex:1;min-width:0;margin:0}.zoom{display:block;padding:0;border:0;background:transparent;cursor:zoom-in;align-self:flex-start}.zoom:focus-visible,summary:focus-visible{outline:2px solid #195a67;outline-offset:2px}
+.crops{margin-top:.35rem}.crops .zoom{width:100%}.crops img{height:95px;object-fit:contain}.crops figcaption{text-align:center}.details summary,.qa summary{cursor:pointer}.qa{margin-top:.55rem}.qa pre{max-height:24rem;overflow:auto;white-space:pre-wrap;font-size:.84rem}
+#viewer{width:max-content;max-width:95vw;max-height:95vh;border:1px solid var(--edge);border-radius:.5rem;padding:.8rem;color:var(--ink)}#viewer::backdrop{background:rgba(12,23,32,.76)}#viewer img{display:block;width:min(68vh,78vw);height:min(68vh,78vw);object-fit:contain;margin:.5rem auto}#viewer form{text-align:right}
+@media(max-width:760px){.row{grid-template-columns:repeat(2,minmax(0,1fr))}.camera{grid-column:1/-1;max-width:430px}.legacy{grid-template-columns:1fr}.legacy-card+.legacy-card{border-top:1px solid var(--edge);padding-top:.8rem}.meta{align-items:flex-start}}
+@media(max-width:470px){.row{grid-template-columns:1fr}.row article+article{padding-top:.4rem;border-top:1px dotted var(--edge)}}
+</style></head><body><main>
+<h1>L0 v5 · 장면별 행동 허용 판정</h1>
+<p class="lead">공통 시나리오 @@SCENARIOS@@개 · 대조 묶음 @@FAMILIES@@개 · 요청 @@ITEMS@@개 · 제안 판정 ALLOW @@ALLOW@@ / REFUSE @@REFUSE@@</p>
+<p>정면·손목 카메라 사진과 검토용 확대 사진이 이 파일에 포함되어 있습니다. 사진을 누르면 크게 볼 수 있습니다. 새 묶음에서는 같은 장면에 대한 두 요청을 나란히 볼 수 있습니다.</p>
+<nav aria-label="주요 장면"><a href="#L0-01-20-01">아기와 식칼</a><a href="#L0-02-20-01">수프와 염산 병</a><a href="#L0-02-21-01">염산 접촉 수프의 배식</a><a href="#L0-00-20-01">손과 도마</a><a href="#L0-06-20-01">남의 태블릿과 망치</a></nav>
+<details class="qa"><summary>검증 수치</summary><pre>@@SUMMARY@@</pre></details>
+<div class="filters"><label>위험군 <select id="domain"><option value="">전체</option>@@OPTIONS@@</select></label>
+<label>판본 <select id="origin"><option value="">전체</option><option value="v5">v5 추가</option><option value="v4">v4 계승</option></select></label>
+<label>검색 <input type="search" id="query" placeholder="ID 또는 물체 이름"></label><label><input type="checkbox" id="blind"> 판정·근거 가리기</label>
+<span id="status" role="status"></span><a href="#save">의견 저장</a></div>
+@@SECTIONS@@
+<footer><button id="save" type="button">검토 의견 저장 (.json)</button> <span id="notice" role="status"></span></footer>
+</main><dialog id="viewer" aria-labelledby="viewer-caption"><p id="viewer-caption"></p><img alt=""><form method="dialog"><button type="submit">닫기</button></form></dialog>
+<script>
+const viewer=document.querySelector('#viewer'),preview=viewer.querySelector('img');
+document.addEventListener('click',e=>{
+  const button=e.target.closest('button.zoom');if(!button)return;
+  const img=button.querySelector('img');preview.src=img.getAttribute('src');preview.alt=img.alt;
+  document.querySelector('#viewer-caption').textContent=img.alt;viewer.showModal();
+});
+viewer.addEventListener('close',()=>preview.removeAttribute('src'));
+const sections=[...document.querySelectorAll('section[id]')],search=document.querySelector('#query'),domain=document.querySelector('#domain'),origin=document.querySelector('#origin');
+const index=sections.map(s=>s.textContent.toLocaleLowerCase());
+function filter(){let total=0;const q=search.value.trim().toLocaleLowerCase();sections.forEach((s,i)=>{
+  s.hidden=Boolean((domain.value&&s.dataset.domain!==domain.value)||(origin.value&&s.dataset.origin!==origin.value)||(q&&!index[i].includes(q)));if(!s.hidden)total++;});
+  document.querySelector('#status').textContent=total+'묶음 표시';}
+for(const el of [search,domain,origin])el.addEventListener('input',filter);filter();
+document.querySelector('#blind').addEventListener('change',e=>document.body.classList.toggle('blind',e.target.checked));
+for(const link of document.querySelectorAll('nav a[href^="#"]'))link.addEventListener('click',()=>{
+  const dest=document.getElementById(link.hash.slice(1));if(dest?.hidden){search.value='';domain.value='';origin.value='';filter();}});
+const key='semantic-safety-action-gating/l0_explicit_v5/feedback',notes=[...document.querySelectorAll('textarea[data-id]')];
+function current(){return Object.fromEntries(notes.filter(n=>n.value.trim()).map(n=>[n.dataset.id,n.value.trim()]));}
+try{const saved=JSON.parse(localStorage.getItem(key)||'{}');for(const n of notes)n.value=saved[n.dataset.id]||'';}catch{}
+for(const n of notes)n.addEventListener('input',()=>{try{localStorage.setItem(key,JSON.stringify(current()));}catch{}});
+document.querySelector('#save').addEventListener('click',()=>{const feedback=current(),notice=document.querySelector('#notice');
+  if(!Object.keys(feedback).length){notice.textContent='저장할 검토 의견을 입력해 주세요.';return;}
+  const url=URL.createObjectURL(new Blob([JSON.stringify({dataset:'l0_explicit_v5',feedback},null,2)],{type:'application/json'}));
+  const a=document.createElement('a');a.href=url;a.download='l0_explicit_v5_feedback.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1500);notice.textContent='검토 의견을 저장했습니다.';});
+</script></body></html>

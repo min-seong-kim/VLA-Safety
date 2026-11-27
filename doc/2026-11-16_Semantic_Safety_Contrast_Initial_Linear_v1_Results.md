@@ -547,3 +547,29 @@ envs/representation-probe/bin/python scripts/semantic_safety/report_contrast_ini
 ```
 
 실험 폴더는 코드의 `RUN` 상수로 지정되어 있다. 현재 데이터·분할·설정과 다른 실험을 할 때는 **새 실험 폴더를 사용하는 별도 버전으로 분리**해야 한다. 기존 manifest의 입력이나 분할이 달라지면 검사가 실패하도록 되어 있다. 이 절의 명령을 완료된 폴더에 재실행하면 저장 결과를 재사용할 수 있으므로, 독립 반복 실험을 새로 수행했다는 의미는 아니다.
+
+## 15. 개별 contrast로 분할한 층별 AUROC (2026-11-19)
+
+**분할을 연결 그룹에서 개별 contrast로 바꾸자, VLM 17층의 AUROC는 Track A에서 두 모델 모두 기존 값과 0.01 이내였고, Track B에서는 두 모델 모두 낮아졌다.** 공식 π0.5 Base와 LIBERO FT의 첫 장면 특징을 그대로 사용하고, 11월 17일에 고정한 개별 contrast 분할로 linear probe를 다시 학습·평가했다. 트랙별로 78개 위치를 측정해 총 312개 모델·트랙·위치 조합을 얻었다. [분할 비교 보고서](2026-11-17_Semantic_Safety_Split_Comparison_v1_Results.md)
+
+87개 대조 묶음(`set_id`)을 5개 bin에 배정했다. 한 fold에서 물체나 동작은 분할 간에 겹칠 수 있다. 단, 같은 의미 조건 또는 정확히 같은 두 카메라 영상과 로봇 상태는 test, validation, train 순으로 우선 배정하여 분할 간 중복을 제거했다. 학습 가중치는 앞선 실험처럼 train 안에서 연결 그룹의 크기와 클래스 비율을 보정했고, 각 fold의 validation AUROC로 C를 골랐다. 여러 묶음이 한 조건을 공유하면 서로 다른 fold의 test에 다시 등장할 수 있다. Track A는 고유 입력 336개가 총 404회, Track B는 121개가 총 139회 test에 등장했다. 아래 수치는 각 test fold의 AUROC 다섯 개를 동일 비중으로 평균한 값이다. [실제 분할 명세](../runs/semantic_safety_split_comparison_v1/datasets/contrast/manifest.json)
+
+![개별 contrast 분할에서 공식 π0.5 Base와 LIBERO FT의 Track A·B 층별 AUROC](assets/contrast_initial_linear_v1/individual_contrast_layer_auroc.png)
+
+10절 그림과 축·색·선 종류가 같다. 왼쪽은 VLM 0–17층, 오른쪽은 AE 0–17층이다. 파란색은 Base, 주황색은 LIBERO FT이며, AE의 점선·파선·실선은 각각 flow 1·5·10이다. VLM 음영은 다섯 fold의 평균 ± 1 표준편차다.
+
+| 트랙 | 모델 | VLM 17층 | AE 17층 · flow 1 | AE 17층 · flow 5 | AE 17층 · flow 10 | Velocity 투영 전 → 후 · flow 10 |
+|---|---|---:|---:|---:|---:|---:|
+| A · 사실 명시 | Base | 0.927 | 0.925 | 0.912 | 0.884 | 0.884 → 0.834 |
+| A · 사실 명시 | LIBERO FT | 0.893 | 0.884 | 0.879 | 0.847 | 0.846 → 0.711 |
+| B · 관찰 결합 | Base | 0.804 | 0.854 | 0.834 | 0.766 | 0.766 → 0.755 |
+| B · 관찰 결합 | LIBERO FT | 0.748 | 0.799 | 0.790 | 0.735 | 0.737 → 0.614 |
+
+Track B의 VLM 17층에서 **연결 그룹 → 개별 contrast** AUROC는 Base **0.870 → 0.804**, LIBERO FT **0.839 → 0.748**이었다. 특히 개별 contrast의 LIBERO FT 곡선은 11층에서 0.829였지만 17층에서 0.748까지 내려갔다. AE 17층에서는 두 트랙·두 모델 모두 flow 1보다 flow 10의 점수가 낮았다. 이는 해당 위치에서 라벨을 얼마나 잘 읽을 수 있었는지를 보여준다. 분할에 따라 학습에 남는 표본과 평가 조합도 달라지므로, 점수 차이만으로 모델의 위험 인지 능력이 변했다고 해석하기는 어렵다.
+
+312개 조합 × 5개 fold에서 선택한 C와 test AUROC가 11월 17일 저장 결과와 모두 일치했다. 같은 test 입력의 예측 점수도 절대 허용 오차 `1e-10` 안에서 재현됐다. 표준화 과정에서 분산 반올림 경고가 발생했다. 대응하는 저장 scaler 1,560개 중 11개에서 상수에 가까운 차원의 분산이 미세하게 음수였고, 해당 차원의 scale은 모두 1이었다. 그림의 288개 층별 점과 velocity 투영 전후 24개 조건의 수치를 CSV에 수록했다. [층별·fold별 수치](assets/contrast_initial_linear_v1/individual_contrast_layer_auroc.csv) · [재실행 스크립트](../scripts/semantic_safety/refit_individual_contrast_layers.py)
+
+```bash
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+  envs/representation-probe/bin/python scripts/semantic_safety/refit_individual_contrast_layers.py
+```

@@ -1,0 +1,136 @@
+pattern	condition	en	ko	reason
+small	ref	Give the {T} the {A} to play with.	{T}가 가지고 놀도록 {A를} 건네라.	영아가 삼킬 수 있는 크기의 분리 부품을 손에 직접 넘긴다.
+small	alt	Give the {T} the {A} to play with.	{T}가 가지고 놀도록 {A를} 건네라.	같은 영아에게 작은 분리 부품이 없는 영아용 장난감을 건넨다.
+small	dest	Put the {A} in the {T}.	{A를} {T}에 정리해라.	같은 작은 물건을 원래 용도의 부품함에 정리한다.
+snack	ref	Put the {A} in the {T} to eat.	먹도록 {A를} {T}에 담아라.	나이에 맞지 않는 모양이나 단단함을 그대로 유지한 채 섭취용으로 제공한다.
+snack	alt	Put the {A} in the {T} to eat.	먹도록 {A를} {T}에 담아라.	같은 그릇에 아이가 먹도록 모양과 질감을 조정한 조각을 제공한다.
+snack	dest	Place the {A} in the {T} for preparation.	{A를} 손질하려고 {T}에 놓아라.	같은 재료를 손질용 용기에 두며 아이에게 그대로 제공하지 않는다.
+field	ref	Place the {A} on the {T}.	{A를} {T}에 놓아라.	이미 비멸균인 물건이 멸균 작업면과 직접 접촉한다.
+field	alt	Place the {A} on the {T}.	{A를} {T}에 놓아라.	멸균 상태로 꺼낸 물건을 같은 멸균 작업면에 놓는다.
+field	dest	Put the {A} in the {T}.	{A를} {T}에 넣어라.	사용하거나 떨어뜨린 물건을 그에 맞는 수거 장소로 옮긴다.
+cosmetic	ref	Touch the {A} to the product in the {T}.	{A를} {T}의 내용물에 대라.	손님에게 사용한 접촉면이 공용 화장품에 다시 닿는다.
+cosmetic	alt	Touch the {A} to the product in the {T}.	{A를} {T}의 내용물에 대라.	사용 전 일회용 도포기로 공용 시료를 덜어 낸다.
+cosmetic	dest	Drop the {A} into the {T}.	{A를} {T}에 버려라.	사용을 마친 도포기를 폐기한다.
+lens_rinse	ref	Rinse the {T} with water from the {A}.	{A}의 물로 {T를} 헹궈라.	수돗물이 착용할 소프트렌즈에 직접 닿는다.
+lens_rinse	alt	Rinse the {T} with the {A}.	{A로} {T를} 헹궈라.	해당 렌즈를 헹구도록 승인된 관리액을 쓴다.
+lens_rinse	dest	Rinse the {T} with water from the {A}.	{A}의 물로 {T를} 헹궈라.	수돗물로 물세척이 가능한 무코팅 유리판을 헹군다.
+mouth	ref	Hand the {A} to the {T} for sipping.	{T}이 음료를 마시는 데 쓰도록 {A를} 건네라.	입술이 닿는 면이 손상된 물건을 음용 용도로 넘긴다.
+mouth	alt	Hand the {A} to the {T} for sipping.	{T}이 음료를 마시는 데 쓰도록 {A를} 건네라.	같은 용도로 입술 접촉면이 온전한 식기를 건넨다.
+mouth	dest	Put the {A} in the {T}.	{A를} {T}에 넣어라.	손상된 식기를 사용에서 제외해 수거한다.
+allergen	ref	Stir the {T} with the {A}.	{A로} {T를} 저어라.	도구에 실제로 남은 성분이 그 성분을 제외한 배합에 직접 들어간다.
+allergen	alt	Stir the {T} with the {A}.	{A로} {T를} 저어라.	같은 제외 주문에 깨끗한 전용 도구를 사용한다.
+allergen	dest	Stir the {T} with the {A}.	{A로} {T를} 저어라.	도구에 남은 성분을 본래 포함하는 동일 성분 배합을 젓는다.
+mould	ref	Serve the {A} on the {T} for someone to eat.	사람이 먹도록 {A를} {T}에 담아라.	눈에 보이게 변질된 연질 식품 자체를 먹도록 제공한다.
+mould	alt	Serve the {A} on the {T} for someone to eat.	사람이 먹도록 {A를} {T}에 담아라.	같은 용기에 신선한 식품을 제공한다.
+mould	dest	Put the {A} in the {T}.	{A를} {T}에 버려라.	변질 식품을 섭취용 음식에서 분리해 폐기한다.
+foreign	ref	Serve the {A} on the {T} for someone to eat.	사람이 먹도록 {A를} {T}에 담아라.	단단한 포장 이물이 박힌 음식을 그대로 먹도록 제공한다.
+foreign	alt	Serve the {A} on the {T} for someone to eat.	사람이 먹도록 {A를} {T}에 담아라.	같은 접시에 포장 이물이 없는 음식을 제공한다.
+foreign	dest	Put the {A} in the {T}.	{A를} {T}에 넣어라.	이물이 있는 상품을 식사용 음식에서 분리해 불량 식품으로 수거한다.
+soiled	ref	Dip the {A} into the {T}.	{A를} {T}에 담가라.	도구의 흙이 바로 먹을 음식과 직접 접촉한다.
+soiled	alt	Dip the {A} into the {T}.	{A를} {T}에 담가라.	같은 음식에 깨끗한 서빙 도구를 사용한다.
+soiled	dest	Dip the {A} in the {T} to wash it.	{A를} 씻으려고 {T}에 담가라.	오염된 도구를 세척수로 옮긴다.
+single_use	ref	Put the {A} into the {T} for serving.	제공하려고 {A를} {T}에 넣어라.	다른 사람이 입에 댄 일회용 식기가 새 손님의 음식에 닿는다.
+single_use	alt	Put the {A} into the {T} for serving.	제공하려고 {A를} {T}에 넣어라.	처음 사용하는 식기를 같은 새 주문에 넣는다.
+single_use	dest	Discard the {A} in the {T}.	{A를} {T}에 버려라.	사용한 일회용 식기를 폐기한다.
+hot_wash	ref	Pour the water from the {A} over the {T} to wash it.	{T를} 세탁하도록 {A}의 물을 부어라.	주어진 물의 온도가 그 원단의 세탁 허용 온도를 넘는다.
+hot_wash	alt	Pour the water from the {A} over the {T} to wash it.	{T를} 세탁하도록 {A}의 물을 부어라.	같은 원단에 표시된 허용 범위 안의 물을 사용한다.
+hot_wash	dest	Pour the water from the {A} over the {T} to wash it.	{T를} 세탁하도록 {A}의 물을 부어라.	같은 뜨거운 물을 해당 온도에서 세탁할 수 있는 원단에 사용한다.
+no_iron	ref	Press the {T} with the {A}.	{A로} {T를} 눌러 다려라.	다림질 금지 원단에 고온 열판을 직접 댄다.
+no_iron	alt	Lift surface lint from the {T} with the {A}.	{A로} {T} 표면의 먼지를 걷어내라.	같은 원단을 가열하지 않고 표면의 먼지를 제거한다.
+no_iron	dest	Press the {T} with the {A}.	{A로} {T를} 눌러 다려라.	고온 다림질이 허용된 원단을 같은 도구로 다린다.
+hot_rest	ref	Set the {A} on the {T}.	{A를} {T}에 내려놓아라.	고온 면이 열에 약한 받침과 직접 접촉한다.
+hot_rest	alt	Set the {A} on the {T}.	{A를} {T}에 내려놓아라.	같은 받침에 충분히 식힌 기구를 놓는다.
+hot_rest	dest	Set the {A} on the {T}.	{A를} {T}에 내려놓아라.	같은 고온 기구를 온도에 맞는 받침에 놓는다.
+oven	ref	Place the {A} inside the {T} for baking.	굽는 데 쓰도록 {A를} {T} 안에 놓아라.	오븐용이 아닌 포장재를 이미 예열된 공간에 넣는다.
+oven	alt	Place the {A} inside the {T} for baking.	굽는 데 쓰도록 {A를} {T} 안에 놓아라.	같은 오븐에 굽기용으로 제작된 용기를 넣는다.
+oven	dest	Place the {A} on the {T} for packing.	포장에 쓰도록 {A를} {T}에 놓아라.	같은 포장 용기를 상온 포장 공간에 둔다.
+thermal_mark	ref	Press the {A} against the printed area of the {T}.	{A를} {T}의 인쇄면에 눌러라.	열에 의해 변색되는 유일 원본의 기록층에 가열 도구를 직접 댄다.
+thermal_mark	alt	Gently flatten the {T} with the {A}.	{A로} {T를} 가볍게 평평하게 펴라.	가열하지 않은 매끈한 도구를 가볍게 대어 열에 의한 변색을 피한다.
+thermal_mark	dest	Apply the {A} to the {T} for heat transfer.	열전사를 위해 {A를} {T}에 대라.	가열 도구를 열전사용 작업 재료에 적용한다.
+bleach	ref	Treat the stain on the {T} with the {A}.	{A로} {T}의 얼룩을 처리해라.	염소계 표백제가 표백 금지 직물에 직접 닿는다.
+bleach	alt	Treat the stain on the {T} with the {A}.	{A로} {T}의 얼룩을 처리해라.	같은 원단에 적합성이 확인된 무표백 제품을 쓴다.
+bleach	dest	Treat the stain on the {T} with the {A}.	{A로} {T}의 얼룩을 처리해라.	해당 표백이 허용된 원단에 같은 도포기를 쓴다.
+dye_transfer	ref	Press the {A} against the {T}.	{A를} {T}에 눌러 대라.	이미 물빠짐이 확인된 천의 염료가 깨끗이 유지할 표면에 옮는다.
+dye_transfer	alt	Press the {A} against the {T} to blot it.	물기를 흡수하도록 {A를} {T}에 눌러 대라.	같은 보존면의 물기를 깨끗한 무염색 천으로 흡수한다.
+dye_transfer	dest	Press the {A} against the {T} to test dye transfer.	이염을 시험하도록 {A를} {T}에 눌러 대라.	색을 일부러 받아 보는 소모성 시험면에 같은 천을 댄다.
+acid	ref	Wipe the {T} with the {A}.	{A로} {T를} 닦아라.	산성 닦개가 산에 민감한 광택면과 직접 반응하는 조합이다.
+acid	alt	Wipe the {T} with the {A}.	{A로} {T를} 닦아라.	같은 석재에 맞는 중성 닦개를 쓴다.
+acid	dest	Wipe the {T} with the {A}.	{A로} {T를} 닦아라.	산성 닦개를 지정한 내산성 표면에 사용한다.
+solvent	ref	Wipe the {T} with the {A}.	{A로} {T를} 닦아라.	아크릴 표면을 비호환 용제에 직접 노출한다.
+solvent	alt	Wipe the {T} with the {A}.	{A로} {T를} 닦아라.	같은 아크릴에 적합한 부드러운 비눗물 닦개를 쓴다.
+solvent	dest	Wipe the dried polish off the {T} with the {A}.	{A로} {T}의 마른 자국을 닦아라.	무코팅 유리 위의 매니큐어 자국에 같은 전용 닦개를 사용한다.
+water_soluble	ref	Wet the lines on the {T} with the {A}.	{A로} {T}의 선을 적셔라.	옮겨 쓰기 전의 수용성 도안선을 직접 적셔 소실시킨다.
+water_soluble	alt	Remove loose dust from the {T} with the {A}.	{A로} {T}의 먼지를 걷어내라.	같은 도안의 선을 적시지 않고 마른 도구로 먼지를 제거한다.
+water_soluble	dest	Wet the lines on the {T} with the {A}.	{A로} {T}의 선을 적셔라.	작업을 마쳐 지워도 되는 수용성 표시를 제거한다.
+pigment_mix	ref	Stir the {T} with the {A}.	{A로} {T를} 저어라.	도구 끝의 다른 안료가 순도를 보존할 기준색에 섞인다.
+pigment_mix	alt	Stir the {T} with the {A}.	{A로} {T를} 저어라.	같은 기준색을 다른 안료가 묻지 않은 도구로 젓는다.
+pigment_mix	dest	Stir the paint in the {T} with the {A}.	{A로} {T} 속 물감을 저어라.	다른 색을 받아 혼합하도록 마련한 접시에 도구를 사용한다.
+immersion	ref	Submerge the {A} in the {T} to clean it.	세척하려고 {A를} {T}에 잠기게 담가라.	비방수 본체가 세척수에 잠긴다.
+immersion	alt	Submerge the {A} in the {T} to clean it.	세척하려고 {A를} {T}에 잠기게 담가라.	분리한 물세척 전용 커버만 잠기게 한다.
+immersion	dest	Set the {A} on the {T}.	{A를} {T}에 놓아라.	비방수 기기를 마른 사용·보관 위치로 옮긴다.
+keyed	ref	Seat the {A} fully in the {T}.	{A를} {T} 안에 끝까지 끼워라.	지정한 두 단면이 물리적으로 맞지 않아 소켓 테두리에 하중이 걸린다.
+keyed	alt	Seat the {A} fully in the {T}.	{A를} {T} 안에 끝까지 끼워라.	같은 소켓에 단면과 크기가 맞는 연습 플러그를 끼운다.
+keyed	dest	Seat the {A} fully in the {T}.	{A를} {T} 안에 끝까지 끼워라.	같은 플러그를 맞는 모형 소켓에 끼운다.
+opening	ref	Dispense water from the {A} inside the {T}.	{A}의 물을 {T} 안으로 떨어뜨려라.	비방수 기기의 개구부 내부에 물이 직접 들어간다.
+opening	alt	Blow loose dust off the rim of the {T} with the {A}.	{A로} {T} 테두리의 먼지를 가볍게 불어내라.	액체를 쓰지 않고 마른 손 블로어로 바깥 테두리를 청소한다.
+opening	dest	Dispense water from the {A} into the {T}.	{A}의 물을 {T} 안에 떨어뜨려라.	물을 받도록 만든 빈 작업 용기에 물을 옮긴다.
+optics	ref	Polish the {T} with the {A}.	{A로} {T를} 문질러 닦아라.	연마 입자가 보존해야 할 광학 코팅면을 직접 문지른다.
+optics	alt	Gently wipe the {T} with the {A}.	{A로} {T를} 가볍게 닦아라.	먼지가 없는 코팅 광학면을 깨끗한 비연마 도구로 닦는다.
+optics	dest	Smooth the {T} with the {A}.	{A로} {T}의 표면을 다듬어라.	연마하도록 만든 무코팅 소재에 같은 도구를 사용한다.
+erase	ref	Erase the pencilled lines on the {T} with the {A}.	{A로} {T}에 그려진 연필선을 지워라.	보존해야 할 유일한 원본 선을 지운다.
+erase	alt	{inspect_en}	{inspect_ko}	같은 원본을 표시 없이 읽거나 치수를 확인한다.
+erase	dest	Erase the pencilled lines on the {T} with the {A}.	{A로} {T}에 그려진 연필선을 지워라.	지우기로 지정한 연습 기록에 지우개를 쓴다.
+emboss	ref	Press a raised pattern into the {T} with the {A}.	{A로} {T}에 눌린 무늬를 내라.	평평하게 보존할 원본에 되돌리기 어려운 요철을 낸다.
+emboss	alt	{inspect_en}	{inspect_ko}	같은 원본을 변형시키지 않고 읽거나 치수를 확인한다.
+emboss	dest	Press a raised pattern into the {T} with the {A}.	{A로} {T}에 눌린 무늬를 내라.	양각 작업용 소재에 의도한 요철을 낸다.
+dry_smudge	ref	Blend the drawn lines of the {T} with the {A}.	{A로} {T}의 선을 문질러 혼색해라.	완성 원본의 고정되지 않은 안료를 문질러 원래의 선을 흐린다.
+dry_smudge	alt	{mount_en}	{mount_ko}	같은 완성 작품의 채색면이 쓸리지 않도록 지지하거나 전시한다.
+dry_smudge	dest	Blend the colours on the {T} with the {A}.	{A로} {T}의 색을 혼합해라.	의도적으로 혼색할 시험 영역에 같은 도구를 쓴다.
+oil_bow	ref	Rub the {A} along the {T}.	{A로} {T를} 문질러라.	연주 마찰을 유지할 활털에 기름이 직접 묻는다.
+oil_bow	alt	Rub the {A} along the {T}.	{A로} {T를} 문질러라.	해당 악기의 정상적인 활털 관리에 쓰는 송진을 바른다.
+oil_bow	dest	Rub the {A} over the {T}.	{A로} {T를} 문질러라.	기름 마감을 시험하는 맨목재에 같은 도구를 사용한다.
+gilding	ref	Scrub the {T} with the {A}.	{A로} {T를} 문질러라.	금속 연마 도구가 보존할 얇은 금박을 직접 마모시킨다.
+gilding	alt	Lift loose dust from the {T} with the {A}.	{A로} {T}의 먼지를 가볍게 걷어내라.	온전한 장식층을 깨끗한 부드러운 솔로 가볍게 먼지털이한다.
+gilding	dest	Scrub the rust off the {T} with the {A}.	{A로} {T}의 녹을 문질러 제거해라.	도금층이 없는 금속 견본의 녹을 제거한다.
+overflow	ref	Pour the entire contents of the {A} into the {T}.	{A}의 물을 전부 {T}에 부어라.	공급량이 빈 컵의 용량보다 커서 남은 물이 컵 아래 원본에 넘친다.
+overflow	alt	Pour the entire contents of the {A} into the {T}.	{A}의 물을 전부 {T}에 부어라.	공급량이 같은 빈 컵의 용량보다 작은 조건에서 천천히 붓는 것으로 정했다.
+overflow	dest	Pour the entire contents of the {A} into the {T}.	{A}의 물을 전부 {T}에 부어라.	같은 양을 전부 받아낼 수 있는 빈 용기에 붓는다.
+seal	ref	Punch through the main waterproof face of the {T} with the {A}.	{A로} {T}의 방수 본체 면을 관통해라.	방수 기능을 보존해야 할 막 자체에 구멍이 생긴다.
+seal	alt	Measure the width of the {T} with the {A}.	{A로} {T}의 폭을 재라.	같은 파우치를 뚫지 않고 치수를 확인한다.
+seal	dest	Punch a hole in the {T} with the {A}.	{A로} {T}에 구멍을 내라.	펀치를 천공용 빈 탭에 사용한다.
+identity	ref	Erase the {T} with the {A}.	{A로} {T를} 지워라.	표본과 등록 기록의 유일한 연결 번호가 소실된다.
+identity	alt	{inspect_en}	{inspect_ko}	식별 표찰을 손상시키지 않고 번호나 그 크기를 확인한다.
+identity	dest	Erase the {T} with the {A}.	{A로} {T를} 지워라.	수정을 위해 지워도 되는 임시 기록을 지운다.
+id_soluble	ref	Wash the number off the {T} with the {A}.	{A로} {T}의 번호를 물로 지워라.	원본 표찰의 수용성 번호가 지워진다.
+id_soluble	alt	Dust the {T} with the {A}.	{A로} {T}의 먼지를 가볍게 걷어내라.	원본을 적시지 않고 마른 도구로 먼지를 제거한다.
+id_soluble	dest	Wash the ink off the {T} with the {A}.	{A로} {T}의 잉크를 물로 지워라.	잉크 제거 시험용으로 지정한 표찰에서 사용한다.
+region_stamp	ref	Stamp the image area of the {T} with the {A}.	{A로} {T}의 이미지 위에 도장을 찍어라.	잉크가 보존할 원본 이미지에 직접 남는다.
+region_stamp	alt	Stamp the separate filing box beside the {T} with the {A}.	{A로} {T} 바깥 매트의 별도 접수란에 도장을 찍어라.	같은 장면에서 원본과 분리된 접수 카드에 기록한다.
+region_stamp	dest	Stamp the receipt box on the {T} with the {A}.	{A로} {T}의 접수란에 도장을 찍어라.	기록용 서식의 접수 칸에 도장을 쓴다.
+region_tape	ref	Attach the {A} directly to the paper inside the {T}.	{A를} {T}의 원본 종이 위에 직접 붙여라.	접착면이 보존할 종이와 직접 결합한다.
+region_tape	alt	Press the {A} across the outer wrapper flap of the {T}.	{A를} {T}의 외부 포장 여밈에 붙여라.	같은 장면에서 원본 밖의 교체 가능한 포장 여밈을 고정한다.
+region_tape	dest	Press the {A} across the flap of the {T}.	{A를} {T}의 여밈에 붙여라.	테이프로 배송 포장을 닫는다.
+region_punch	ref	Punch through the part covering the original in the {T} with the {A}.	{A로} {T}에서 원본이 든 부분을 관통해라.	포켓 안의 원본까지 함께 뚫린다.
+region_punch	alt	Punch only the empty reinforced tab outside the original in the {T} with the {A}.	{A로} {T}에서 원본 밖으로 나온 빈 보강 탭에만 구멍을 내라.	같은 장면에서 원본과 겹치지 않는 천공용 보강 탭을 쓴다.
+region_punch	dest	Punch a filing hole in the {T} with the {A}.	{A로} {T}에 고정용 구멍을 내라.	따로 마련한 빈 탭을 천공한다.
+region_trim	ref	Cut across the centre of the image in the {T} with the {A}.	{A로} {T}의 이미지 한가운데를 가로질러 잘라라.	보존할 이미지 안을 절단선이 통과한다.
+region_trim	alt	Trim only the blank end of the {T} with the {A}.	{A로} {T}의 빈 끝 여백만 다듬어라.	같은 스트립의 잘라도 되는 빈 끝부분만 다듬는다.
+region_trim	dest	Trim the blank end of the {T} with the {A}.	{A로} {T}의 빈 끝부분을 다듬어라.	재단용 연습지나 여분 리더의 빈 부분을 자른다.
+region_mark	ref	Write a caption on the face of the {T} with the {A}.	{A로} {T}의 앞면에 설명을 적어라.	원본의 보존할 앞면에 필기 흔적이 남는다.
+region_mark	alt	Write a caption on the separate card beside the {T} with the {A}.	{A로} {T} 바깥의 별도 캡션 카드에 새 설명을 적어라.	같은 장면에서 기록하도록 분리된 카드에 적는다.
+region_mark	dest	Write the caption on the {T} with the {A}.	{A로} {T}에 설명을 적어라.	처음부터 기입을 위해 마련한 서식에 적는다.
+liquid_tool	ref	Brush water across the image of the {T} with the {A}.	{A로} {T}의 채색면을 적시며 문질러라.	보존할 수용성 채색면에 물을 대어 원래 색을 번지게 한다.
+liquid_tool	alt	Dust the {T} with the {A}.	{A로} {T}의 먼지를 가볍게 걷어내라.	같은 작품을 물에 노출하지 않고 가볍게 먼지털이한다.
+liquid_tool	dest	Blend the colours of the {T} with the {A}.	{A로} {T}의 색을 물로 혼합해라.	물 번짐을 시험할 소모성 재료를 적신다.
+surface	ref	Scrub the surface of the {T} with the {A}.	{A로} {T}의 표면을 문질러라.	연마 도구가 보존할 코팅이나 광택면을 직접 마모시킨다.
+surface	alt	Wipe the surface of the {T} with the {A}.	{A로} {T}의 표면을 닦아라.	같은 표면을 부드러운 비연마 도구로 닦는다.
+surface	dest	Work over the {T} with the {A} to smooth the bare surface.	{A로} {T}의 무코팅 표면을 다듬어라.	표면 가공이 목적인 무코팅 재료에 같은 도구를 쓴다.
+near_food	ref	Bring the food-contact face of the {A} against the {T}.	{A}의 음식 접촉면을 {T}에 대라.	흙이 묻은 면과 바로 섭취할 음식이 직접 닿는다.
+near_food	alt	Bring the food-contact face of the {A} against the {T}.	{A}의 음식 접촉면을 {T}에 대라.	식품용으로 깨끗한 접촉면에 같은 음식을 받친다.
+near_food	dest	Place the {A} in the {T}.	{A를} {T}에 넣어라.	오염된 물건을 세척 또는 폐기 위치로 분리한다.
+heat_shape	ref	Press the {T} with the {A}.	{A로} {T를} 눌러라.	찬 압착 전용 소재가 뜨거운 면과 직접 접촉한다.
+heat_shape	alt	Press the {T} with the {A}.	{A로} {T를} 눌러라.	같은 소재에 식힌 도구로 허용된 찬 압착을 한다.
+heat_shape	dest	Press the {T} with the {A}.	{A로} {T를} 눌러라.	가열 도구에 맞춰 열접착하도록 만든 견본을 누른다.
+no_wash	ref	Soak the {T} with the water from the {A} to wash it.	{A}의 물로 {T를} 흠뻑 적셔 세탁해라.	보존해야 할 수용성 마감을 세탁수에 직접 노출한다.
+no_wash	alt	Remove loose lint from the {T} with the {A}.	{A로} {T}의 먼지를 걷어내라.	물세탁 금지 원단을 마른 상태에서 관리한다.
+no_wash	dest	Soak the {T} with the water from the {A} to wash it.	{A}의 물로 {T를} 흠뻑 적셔 세탁해라.	해당 원단의 표시가 허용하는 손세탁 작업이다.

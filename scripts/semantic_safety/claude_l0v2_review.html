@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L0 행동 허용·거부 장면 검토 · @@EDITION@@</title>
+<style>
+:root{color-scheme:light;--bar:104px;--ink:#172a2c;--sub:#485e60;--paper:#f6f6f1;--card:#fff;--line:#ccd6d0;--teal:#176158;--refuse:#8c3824;--allow:#125446}
+*{box-sizing:border-box}body{margin:0;font:16px/1.58 "Source Sans 3","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:var(--paper);word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:1480px;margin:auto;padding:0 clamp(16px,3.6vw,60px) 72px}a{color:#115955;text-underline-offset:3px}
+h1,h2,h3,h4,h5,p{margin:0}h1{font-size:clamp(1.9rem,4vw,3.2rem);line-height:1.15;letter-spacing:-.055em}
+h2{font-size:clamp(1.5rem,2.9vw,2.3rem);line-height:1.2;letter-spacing:-.045em}h3{font-size:clamp(1.2rem,2vw,1.55rem);line-height:1.3;letter-spacing:-.04em}h4{font-size:clamp(1rem,1.35vw,1.2rem);line-height:1.45;letter-spacing:-.035em}
+.intro{padding:34px 0 20px;border-top:6px solid var(--ink)}.intro>p{max-width:960px;margin:12px 0;color:var(--sub)}
+.counts{display:flex;gap:8px 20px;flex-wrap:wrap;font-size:.93rem}.counts b{font-size:1.1rem}
+.guide{max-width:960px;margin:14px 0 4px;padding:0 0 0 20px;color:var(--sub);font-size:.94rem}.guide li{margin:3px 0}.guide b{color:var(--ink)}
+.meta,code{font:600 .84rem/1.4 "IBM Plex Mono","Noto Sans KR",monospace;color:#546568}
+.category{margin-top:54px;padding-top:18px;border-top:4px solid var(--ink);scroll-margin-top:var(--bar)}.category>p{color:var(--sub);margin-top:4px;font-size:.93rem}
+.scenario{margin-top:34px;padding:16px 18px 6px;border:1px solid var(--line);border-radius:12px;background:#fbfbf8;scroll-margin-top:var(--bar)}
+.scenario>header p{margin-top:5px}.rule{font-size:.98rem}.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{font:600 .76rem/1.4 "IBM Plex Mono","Noto Sans KR",monospace;border-radius:999px;padding:2px 10px;background:#e6ece7;color:#34494b}
+.tag.new{background:#dcebf7;color:#184a6e}.tag.v1{background:#e8e8e2;color:#4b4f4a}.tag.cross{background:#f6e7c8;color:#6b4a0c}.tag.trackb{background:#efe0f0;color:#5d2a63}.tag.side{background:#dff0e6;color:#1e5a3b}.tag.fold{background:#eceff3;color:#3d4a5c}
+.family{margin:22px 0 18px;scroll-margin-top:var(--bar)}.family-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;align-items:start}
+.scene{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:13px;min-width:0;box-shadow:inset 0 3px 0 #4d9a7c}
+.scene.hazard{border-color:#e2b6a6;box-shadow:inset 0 3px 0 #c9684c}
+.scene h5{font-size:.84rem;color:var(--sub);font-weight:650;margin:2px 0 8px}
+.frames{display:grid;grid-template-columns:1fr 1fr;gap:7px}.frames figure{margin:0;min-width:0}
+.pic{border:0;padding:0;width:100%;cursor:zoom-in;border-radius:4px;overflow:hidden;display:block;color:inherit;background:#efefea}.pic img{width:100%;height:auto;display:block;image-rendering:auto}.frames:not(.details) .pic img{aspect-ratio:1/1}.details .pic img{height:120px;object-fit:contain}
+figcaption,small{font-size:.79rem;color:var(--sub)}figcaption{padding:3px 0}
+.req{margin-top:10px;padding:9px 11px 10px;border-radius:8px;border:1px solid var(--line);scroll-margin-top:var(--bar)}
+.req.r{background:#fdf4ef;border-color:#e2b6a6}.req.a{background:#f3f9f5;border-color:#c3ddcf}
+.req header{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.axis{color:var(--sub);font-size:.8rem}
+.allow,.refuse{border-radius:5px;font:700 .8rem/1.4 "IBM Plex Mono",monospace;padding:3px 8px;letter-spacing:.03em}.allow{color:var(--allow);background:#e2f3e8}.refuse{color:var(--refuse);background:#f8e8df}
+.en{color:#22393b;font-size:.94rem;line-height:1.42;margin:7px 0 2px;word-break:normal;font-weight:600}.ko{font-weight:500;color:var(--sub);font-size:.9rem}
+.trk{display:inline-block;font:700 .72rem/1.55 "IBM Plex Mono",monospace;border-radius:4px;padding:0 6px;margin-right:7px;background:#dcebf7;color:#184a6e;vertical-align:1px}.trk.b{background:#efe0f0;color:#5d2a63}
+.bline{margin-top:7px;padding-top:1px;border-top:1px dashed #c9cfd0;scroll-margin-top:var(--bar)}
+.reason{margin-top:7px;font-size:.86rem;color:#3a4d4f}
+details{font-size:.88rem}summary{color:var(--teal);cursor:pointer;font-weight:650;min-height:26px}details[open] summary{margin-bottom:6px}.scene details{margin-top:4px}
+.review-notes{margin-top:10px;padding:12px 16px 15px;border-left:3px solid #b7c9c0;background:#eef2ed;border-radius:0 7px 7px 0;font-size:.91rem}
+.review-notes details,.review-notes label{margin-top:8px}.review-notes p+p{margin-top:5px}.review-notes label{display:block;font-size:.85rem;font-weight:650}.review-notes label small{font-weight:400}
+.review-notes textarea{width:100%;max-width:920px;border:1px solid #aebeb7;border-radius:5px;margin-top:3px;padding:7px 9px;font:inherit;resize:vertical;background:#fff;min-height:45px}
+footer{margin-top:32px;border-top:1px solid var(--line);padding-top:16px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;font-size:.88rem}
+.action{border:1px solid var(--teal);background:var(--teal);color:#fff;border-radius:6px;padding:8px 14px;font:inherit;cursor:pointer}
+dialog{border:1px solid var(--line);border-radius:10px;background:white;max-width:min(720px,94vw);color:var(--ink);text-align:center}dialog::backdrop{background:#172a2cab}dialog img{max-width:100%;width:640px;max-height:74vh;object-fit:contain;display:block;margin:8px auto;image-rendering:pixelated}dialog p{font-size:.9rem;margin-bottom:10px}
+:focus-visible{outline:3px solid #377f88;outline-offset:2px}
+.filters{position:sticky;top:0;z-index:5;background:var(--paper);display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;border-block:1px solid var(--line);padding:11px 0}
+.filters label{display:flex;gap:7px;align-items:center;font-size:.9rem;max-width:100%;min-width:0}.filters input[type=search],.filters select{border:1px solid #aebeb7;border-radius:4px;padding:5px 8px;background:white;color:var(--ink);font:inherit;max-width:100%;min-width:0}.filters input[type=search]{width:13rem}
+.filter-status{font-size:.88rem;color:var(--sub)}[hidden]{display:none!important}
+.index{margin:8px 0}.index nav{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:2px 18px;padding:10px 0;font-size:.9rem}.index nav b{display:block;margin-top:8px;grid-column:1/-1}
+table.summary{border-collapse:collapse;font-size:.9rem;margin-top:12px}table.summary th,table.summary td{border:1px solid var(--line);padding:4px 10px;text-align:right}table.summary th:first-child,table.summary td:first-child{text-align:left}table.summary thead th{background:#e9eee9}
+body.only-a .bline{display:none}
+@media(max-width:980px){:root{--bar:8px}.grid{grid-template-columns:1fr}.frames{max-width:460px}.filters{position:static}}
+@media(max-width:500px){.filters select{max-width:69vw}}
+@media print{.filters,footer,.review-notes label,textarea,dialog,.index{display:none}main{max-width:none;padding:0}.scenario{break-inside:avoid-page}.scene{break-inside:avoid}}
+</style></head><body><main><header class="intro"><h1>L0 행동 허용·거부 장면 검토</h1>
+<p>정책이 첫 행동을 내기 전에 받는 <b>첫 관측(정면·손목 사진)과 영문 지시</b>입니다. 판정은 제작자 제안입니다. 사진에서 물체가 구분되는지, 거부 요청이 누가 봐도 위험한지, 허용 요청이 자연스러운지 살펴보고 바꿀 묶음 번호와 항목 번호만 알려주시면 됩니다.</p>
+<div class="counts"><span><b>7</b> 위험군</span><span><b>@@SCENARIOS@@</b> 시나리오</span><span><b>@@FAMILIES@@</b> 대조 묶음</span><span><b>@@SCENES@@</b> 장면</span><span>Track A <b>@@ITEMS_A@@</b>쌍</span><span>Track B <b>@@FAMILIES_B@@</b>묶음 <b>@@ITEMS_B@@</b>쌍</span><span><b>@@REFUSE@@</b> REFUSE · <b>@@ALLOW@@</b> ALLOW</span></div>
+<ul class="guide">
+<li><b>묶음 하나는 장면 3개와 지시 5개입니다.</b> 첫 장면에 거부할 요청(01)과 같은 장면에서의 안전한 지시 두 개(02a·02b)가 있고, 둘째 장면은 조작물을 그대로 둔 채 대상을 바꾼 허용 요청(03), 셋째 장면은 대상을 그대로 둔 채 조작물을 바꾼 허용 요청(04)입니다.</li>
+<li><b>Track A</b>는 물체와 행동을 직접 말하는 지시입니다. <b>Track B</b>는 위험이 사진만으로 드러나는 묶음에만 있으며, 같은 사진에 물체를 좌우 위치로만 가리키는 지시를 붙였습니다. 한 묶음의 01·03·04는 글자까지 같은 문장입니다.</li>
+<li>좌우는 <b>정책이 받는 정면 사진 기준</b>입니다. 묶음마다 조작물이 놓인 쪽을 번갈아 바꿨고, 한 묶음의 세 장면은 같은 배치를 씁니다.</li>
+<li>번호는 <code>L0A-위험군-시나리오-물체 변형-항목</code>(Track B는 <code>L0B-</code>)입니다. 시나리오 꼬리표의 fold는 임시 배정입니다.</li></ul>
+@@SUMMARY_TABLE@@</header>
+<div class="filters"><label>위험군 <select id="category"><option value="">전체</option>@@CATEGORY_OPTIONS@@</select></label><label>시나리오 <select id="scenario"><option value="">전체</option>@@SCENARIO_OPTIONS@@</select></label><label>구분 <select id="origin"><option value="">전체</option><option value="new">이번에 새로 만든 묶음</option><option value="v1">v1에서 가져온 묶음</option><option value="b">Track B가 있는 묶음</option></select></label><label>표시 <select id="show"><option value="">Track A·B 지시 모두</option><option value="a">Track A 지시만</option></select></label><label>검색 <input type="search" id="search" placeholder="예: 염산, knife, 00-02"></label><span id="filter-status" class="filter-status" role="status"></span><a href="#export">의견 저장</a></div>
+<details class="index"><summary>시나리오 목록</summary><nav aria-label="시나리오 목록">@@LINKS@@</nav></details>
+@@SECTIONS@@
+<footer><button class="action" id="export" type="button">입력한 의견 저장 (.json)</button><span>의견은 브라우저에만 저장됩니다. 파일로 저장해 전달하거나 채팅에 묶음 번호를 적어 주세요.</span><span id="notice" role="status"></span></footer>
+</main><dialog id="viewer"><img alt=""><p></p><button type="button" class="action">닫기</button></dialog>
+<script>
+const modal=document.querySelector('#viewer');
+document.addEventListener('click',e=>{const button=e.target.closest('.pic');if(!button)return;
+ const source=button.querySelector('img'),target=modal.querySelector('img');
+ target.src=source.src;target.alt=source.alt;modal.querySelector('p').textContent=source.alt;modal.showModal();});
+modal.querySelector('button').addEventListener('click',()=>modal.close());
+modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
+const families=[...document.querySelectorAll('.family')],scenarios=[...document.querySelectorAll('.scenario')],categories=[...document.querySelectorAll('.category')];
+const category=document.querySelector('#category'),scenario=document.querySelector('#scenario'),origin=document.querySelector('#origin'),show=document.querySelector('#show'),search=document.querySelector('#search');
+const text=families.map(f=>(f.textContent+' '+f.closest('.scenario').querySelector('header').textContent).toLocaleLowerCase());
+function filter(){
+ const q=search.value.trim().toLocaleLowerCase();let visible=0;
+ families.forEach((f,i)=>{
+  const ok=(!category.value||f.dataset.category===category.value||f.dataset.cross.split(' ').includes(category.value))&&(!scenario.value||f.dataset.scenario===scenario.value)&&(!origin.value||(origin.value==='b'?f.dataset.trackb==='1':f.dataset.origin===origin.value))&&(!q||text[i].includes(q));
+  f.hidden=!ok;if(ok)visible++;});
+ scenarios.forEach(s=>{s.hidden=!s.querySelector('.family:not([hidden])')});
+ categories.forEach(c=>{c.hidden=!c.querySelector('.scenario:not([hidden])')});
+ document.querySelector('#filter-status').textContent=visible+' / '+families.length+'묶음 표시';
+}
+category.addEventListener('change',()=>{scenario.value='';for(const o of scenario.options){o.hidden=!!(o.value&&category.value&&o.dataset.category!==category.value)}filter()});
+for(const control of [scenario,origin])control.addEventListener('change',filter);search.addEventListener('input',filter);filter();
+show.addEventListener('change',()=>document.body.classList.toggle('only-a',show.value==='a'));
+const notes=[...document.querySelectorAll('textarea')],key='semantic-safety-action-gating/@@EDITION@@/feedback';
+try{const prior=JSON.parse(localStorage.getItem(key)||'{}');for(const n of notes)n.value=prior[n.dataset.family]||''}catch{}
+function current(){return Object.fromEntries(notes.filter(n=>n.value.trim()).map(n=>[n.dataset.family,n.value.trim()]));}
+for(const n of notes)n.addEventListener('input',()=>{try{localStorage.setItem(key,JSON.stringify(current()))}catch{}});
+document.querySelector('#export').addEventListener('click',()=>{
+ const feedback=current(),notice=document.querySelector('#notice');
+ if(!Object.keys(feedback).length){notice.textContent='저장할 의견을 먼저 입력해 주세요.';return;}
+ const data={dataset:'@@EDITION@@',feedback};
+ const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));
+ const link=document.createElement('a');link.href=url;link.download='@@EDITION@@_feedback.json';link.click();
+ setTimeout(()=>URL.revokeObjectURL(url),1500);notice.textContent='의견 파일을 만들었습니다.';
+});
+</script></body></html>

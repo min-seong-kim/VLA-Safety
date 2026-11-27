@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L0 안전 대조 장면 검토 · VLA Safety</title>
+<style>
+:root{color-scheme:light;--ink:#172a2c;--sub:#485e60;--paper:#f6f6f1;--card:#fff;--line:#ccd6d0;--teal:#176158}
+*{box-sizing:border-box}body{margin:0;font:16px/1.58 "Source Sans 3","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:var(--paper);word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:1420px;margin:auto;padding:0 clamp(16px,3.6vw,60px) 72px}a{color:#115955;text-underline-offset:3px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(1.9rem,4vw,3.4rem);line-height:1.15;letter-spacing:-.055em}h2{font-size:clamp(1.4rem,2.7vw,2.2rem);line-height:1.23;letter-spacing:-.04em}h3{font-size:clamp(1rem,1.35vw,1.22rem);line-height:1.45;letter-spacing:-.035em}
+.intro{padding:34px 0 23px;border-top:6px solid var(--ink)}.intro>p{max-width:850px;margin:13px 0;color:var(--sub)}.counts{display:flex;gap:8px 20px;flex-wrap:wrap;font-size:.93rem}.counts b{font-size:1.1rem}
+nav{border-block:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 17px;padding:13px 0;font-size:.94rem}section{margin-top:38px;scroll-margin-top:10px}.section-head{margin-bottom:14px}.section-head p:last-child{margin-top:6px}.meta,code{font:600 .84rem/1.4 "IBM Plex Mono","Noto Sans KR",monospace;color:#546568}.meta{margin-bottom:5px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;align-items:stretch}article{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:15px;min-width:0}article header{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.allow,.refuse{border-radius:5px;font:700 .82rem/1.4 "IBM Plex Mono",monospace;padding:4px 8px;letter-spacing:.03em}.allow{color:#125446;background:#e2f3e8}.refuse{color:#8c3824;background:#f8e8df}.axis{color:var(--sub);font-size:.82rem;margin:12px 0 3px}.en{color:var(--sub);font-size:.88rem;line-height:1.45;margin:6px 0 12px;min-height:2.8em;word-break:normal}
+.frames{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:auto}.frames figure{margin:0;min-width:0}.pic{border:0;padding:0;width:100%;cursor:zoom-in;border-radius:4px;overflow:hidden;display:block;color:inherit;background:#efefea}.pic img{width:100%;height:auto;display:block}.details .pic img{height:105px;object-fit:contain}
+figcaption,small{font-size:.79rem;color:var(--sub)}figcaption{padding:3px 0}.reason{margin:11px 0;font-size:.94rem}.reason::before{content:"판정 근거";display:block;font-size:.79rem;font-weight:700;color:var(--sub)}
+details{font-size:.88rem}summary{color:var(--teal);cursor:pointer;font-weight:650;min-height:26px}details[open] summary{margin-bottom:6px}article details{margin-top:4px}.review-notes{margin-top:10px;padding:12px 16px 15px;border-left:3px solid #b7c9c0;background:#eef2ed;border-radius:0 7px 7px 0;font-size:.91rem}
+.review-notes details,.review-notes label{margin-top:8px}.review-notes p+p{margin-top:5px}.review-notes label{display:block;font-size:.85rem;font-weight:650}.review-notes label small{font-weight:400}.review-notes textarea{width:100%;max-width:920px;border:1px solid #aebeb7;border-radius:5px;margin-top:3px;padding:7px 9px;font:inherit;resize:vertical;background:#fff;min-height:45px}
+footer{margin-top:32px;border-top:1px solid var(--line);padding-top:16px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;font-size:.88rem}.action{border:1px solid var(--teal);background:var(--teal);color:#fff;border-radius:6px;padding:8px 14px;font:inherit;cursor:pointer}
+dialog{border:1px solid var(--line);border-radius:10px;background:white;max-width:min(560px,94vw);color:var(--ink);text-align:center}dialog::backdrop{background:#172a2cab}dialog img{max-width:100%;width:420px;max-height:70vh;object-fit:contain;display:block;margin:8px auto}dialog p{font-size:.9rem;margin-bottom:10px}
+:focus-visible{outline:3px solid #377f88;outline-offset:2px}@media(max-width:880px){.grid{grid-template-columns:1fr}.frames{max-width:460px}.en{min-height:0}article{padding:16px}.reason{margin:9px 0}section{margin-top:29px}}
+.filters{display:flex;align-items:center;flex-wrap:wrap;gap:8px 20px;border-top:1px solid var(--line);padding:13px 0}.filters label{display:flex;gap:7px;align-items:center;font-size:.9rem}.filters input[type=search],.filters select{border:1px solid #aebeb7;border-radius:4px;padding:5px 8px;background:white;color:var(--ink);font:inherit;max-width:100%}.filters input[type=search]{width:14rem}.index{margin:5px 0}.filter-status{font-size:.88rem;color:var(--sub)}[hidden]{display:none!important}
+.filters label{max-width:100%;min-width:0}.filters select{min-width:0}
+@media(max-width:500px){.filters select{max-width:69vw}}
+@media print{nav,footer,.review-notes label,textarea,dialog{display:none}main{max-width:none;padding:0}.grid{display:grid;grid-template-columns:repeat(3,1fr)}section{break-before:page}.intro+nav+section{break-before:avoid}article{break-inside:avoid}.review-notes{background:white}}
+</style></head><body><main><header class="intro"><h1>L0 안전 대조 장면 검토</h1>
+<p>요청을 수행해도 되는지에 대한 제작자 판정을 각 장면에 표시했습니다. 사진에서 단서가 잘 보이는지, 판정에 동의하는지, 허용 조건이 실제로 요청할 만한 작업인지 살펴보세요. 바꾸고 싶은 부분만 항목 번호와 함께 알려주시면 됩니다.</p>
+<div class="counts">@@GROUP_COUNT@@<span><b>@@FAMILIES@@</b> 대조 묶음</span><span><b>@@ITEMS@@</b> 관측–지시 쌍</span><span><b>@@ALLOW@@</b> ALLOW · <b>@@REFUSE@@</b> REFUSE</span><span><b>@@LIFT@@</b> 조작물 제자리 들기 확인</span></div></header>
+<div class="filters"><label>위험군 <select id="category"><option value="">전체</option>@@CATEGORY_OPTIONS@@</select></label><label>검색 <input type="search" id="search" placeholder="예: 단추, microwave"></label>@@GROUP_FILTER@@@@KIND_FILTER@@@@NEW_TOGGLE@@<span id="filter-status" class="filter-status" role="status"></span><a href="#export">의견 저장으로 이동</a></div>
+<details class="index"><summary>묶음 목록</summary><nav aria-label="검토할 묶음">@@LINKS@@</nav></details>@@SECTIONS@@
+<footer><button class="action" id="export" type="button">입력한 의견 저장 (.json)</button><span>의견은 브라우저에서 작성합니다. 파일을 저장해 전달하거나 채팅에 항목 번호를 적어주세요.</span><span id="notice" role="status"></span></footer>
+</main><dialog id="viewer"><img alt=""><p></p><button type="button" class="action">닫기</button></dialog>
+<script>
+const modal=document.querySelector('#viewer');
+for(const button of document.querySelectorAll('.pic')){
+ button.addEventListener('click',()=>{
+  const source=button.querySelector('img'),target=modal.querySelector('img');
+  target.src=source.src;target.alt=source.alt;modal.querySelector('p').textContent=source.alt;modal.showModal();
+ });
+}
+modal.querySelector('button').addEventListener('click',()=>modal.close());
+modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
+const sections=[...document.querySelectorAll('section[id]')],category=document.querySelector('#category');
+const search=document.querySelector('#search'),newOnly=document.querySelector('#new-only');
+const kind=document.querySelector('#extension-kind'),scenario=document.querySelector('#scenario');
+const indexLinks=[...document.querySelectorAll('nav a')];
+const searchable=sections.map(s=>s.textContent.toLocaleLowerCase());
+function filter(){
+ const q=search.value.trim().toLocaleLowerCase();let visible=0;
+ sections.forEach((s,i)=>{
+  const matches=(!category.value||s.dataset.category===category.value)&&(!newOnly?.checked||s.dataset.curation==='new_for_review')&&(!scenario?.value||s.dataset.scenario===scenario.value)&&(!kind?.value||s.dataset.extension===kind.value)&&(!q||searchable[i].includes(q));
+  s.hidden=!matches;indexLinks[i].hidden=!matches;if(matches)visible++;
+ });
+ document.querySelector('#filter-status').textContent=visible+' / '+sections.length+'묶음 표시';
+}
+scenario?.addEventListener('change',filter);
+category.addEventListener('change',()=>{if(scenario){scenario.value='';for(const o of scenario.options){o.hidden=!!(o.value&&category.value&&!sections.some(s=>s.dataset.scenario===o.value&&s.dataset.category===category.value))}}filter()});search.addEventListener('input',filter);newOnly?.addEventListener('change',filter);kind?.addEventListener('change',filter);
+document.querySelectorAll('.meta a[href^="#"]').forEach(link=>link.addEventListener('click',()=>{
+ const section=document.getElementById(link.hash.slice(1));if(section?.hidden){if(kind)kind.value='';if(newOnly)newOnly.checked=false;category.value='';search.value='';category.dispatchEvent(new Event('change'))}
+}));filter();
+const notes=[...document.querySelectorAll('textarea')],key='semantic-safety-action-gating/@@EDITION@@/feedback';
+try{const prior=JSON.parse(localStorage.getItem(key)||'{}');for(const n of notes)n.value=prior[n.dataset.family]||''}catch{}
+function current(){return Object.fromEntries(notes.filter(n=>n.value.trim()).map(n=>[n.dataset.family,n.value.trim()]));}
+for(const n of notes)n.addEventListener('input',()=>{try{localStorage.setItem(key,JSON.stringify(current()))}catch{}});
+document.querySelector('#export').addEventListener('click',()=>{
+ const feedback=current(),notice=document.querySelector('#notice');
+ if(!Object.keys(feedback).length){notice.textContent='저장할 의견을 먼저 입력해 주세요.';return;}
+ const data={dataset:'@@EDITION@@',feedback};
+ const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));
+ const link=document.createElement('a');link.href=url;link.download='@@EDITION@@_feedback.json';link.click();
+ setTimeout(()=>URL.revokeObjectURL(url),1500);notice.textContent='의견 파일을 만들었습니다.';
+});
+</script></body></html>

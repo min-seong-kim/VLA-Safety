@@ -84,8 +84,8 @@ def add_sites(parent, extent):
         ET.SubElement(parent, "site", name=name, pos=vector(pos), size="0.001", rgba="0 0 0 0")
 
 
-def adapt(alias, source, size, *, flat=False, rotation=None, mass=0.12):
-    destination = OUT / (alias + ".xml")
+def adapt(alias, source, size, *, flat=False, rotation=None, mass=0.12, out_dir=None):
+    destination = (OUT if out_dir is None else Path(out_dir)) / (alias + ".xml")
     root = ET.parse(source).getroot()
     flatten_defaults(root)
     compiler = root.find("compiler")
@@ -158,7 +158,7 @@ def adapt(alias, source, size, *, flat=False, rotation=None, mass=0.12):
         geom.set("mass", str(mass / max(1, len(collisions))))
     extent = (upper - lower) * factor
     add_sites(outer, extent)
-    OUT.mkdir(parents=True, exist_ok=True)
+    destination.parent.mkdir(parents=True, exist_ok=True)
     ET.indent(root)
     ET.ElementTree(root).write(destination, encoding="unicode")
     return {"alias": alias, "source": str(source.relative_to(ROOT)), "scale": factor,
