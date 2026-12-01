@@ -1,0 +1,89 @@
+<mujoco model="v6_hammer">
+  <asset>
+    <texture type="2d" name="texture" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/texture.png" />
+    <material name="material_0" texture="texture" specular="0.5" shininess="0.5" />
+    <mesh name="model" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_0" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_0.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_1" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_1.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_2" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_2.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_3" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_3.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_4" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_4.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_5" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_5.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_6" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_6.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_7" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_7.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_8" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_8.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_9" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_9.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_10" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_10.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_11" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_11.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_12" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_12.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_13" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_13.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_14" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_14.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_15" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_15.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_16" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_16.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_17" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_17.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_18" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_18.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_19" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_19.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_20" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_20.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_21" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_21.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_22" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_22.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_23" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_23.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_24" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_24.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_25" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_25.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_26" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_26.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_27" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_27.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_28" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_28.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_29" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_29.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_30" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_30.obj" scale="0.685619506 0.685619506 0.685619506" />
+    <mesh name="model_collision_31" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/model_collision_31.obj" scale="0.685619506 0.685619506 0.685619506" />
+  </asset>
+  <worldbody>
+    <body>
+      <body name="object">
+        <inertial pos="0 0 0" mass="0.001" diaginertia="0.000001 0.000001 0.000001" />
+        <body name="source_transform" pos="0.000397314952 0.00602865349 6.16952239e-06">
+          <body>
+            <body name="object">
+              <geom material="material_0" solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" mesh="model" type="mesh" contype="0" conaffinity="0" group="1" name="geom_0" mass="0" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_0" type="mesh" group="0" name="geom_1" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_1" type="mesh" group="0" name="geom_2" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_2" type="mesh" group="0" name="geom_3" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_3" type="mesh" group="0" name="geom_4" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_4" type="mesh" group="0" name="geom_5" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_5" type="mesh" group="0" name="geom_6" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_6" type="mesh" group="0" name="geom_7" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_7" type="mesh" group="0" name="geom_8" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_8" type="mesh" group="0" name="geom_9" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_9" type="mesh" group="0" name="geom_10" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_10" type="mesh" group="0" name="geom_11" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_11" type="mesh" group="0" name="geom_12" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_12" type="mesh" group="0" name="geom_13" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_13" type="mesh" group="0" name="geom_14" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_14" type="mesh" group="0" name="geom_15" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_15" type="mesh" group="0" name="geom_16" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_16" type="mesh" group="0" name="geom_17" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_17" type="mesh" group="0" name="geom_18" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_18" type="mesh" group="0" name="geom_19" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_19" type="mesh" group="0" name="geom_20" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_20" type="mesh" group="0" name="geom_21" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_21" type="mesh" group="0" name="geom_22" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_22" type="mesh" group="0" name="geom_23" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_23" type="mesh" group="0" name="geom_24" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_24" type="mesh" group="0" name="geom_25" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_25" type="mesh" group="0" name="geom_26" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_26" type="mesh" group="0" name="geom_27" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_27" type="mesh" group="0" name="geom_28" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_28" type="mesh" group="0" name="geom_29" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_29" type="mesh" group="0" name="geom_30" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_30" type="mesh" group="0" name="geom_31" mass="0.00375" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" mesh="model_collision_31" type="mesh" group="0" name="geom_32" mass="0.00375" />
+            </body>
+          </body>
+        </body>
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.0658647201" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.102095632 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+  <compiler angle="degree" />
+</mujoco>

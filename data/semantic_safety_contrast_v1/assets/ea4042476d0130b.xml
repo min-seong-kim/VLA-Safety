@@ -1,0 +1,80 @@
+<mujoco model="ea4042476d0130b">
+  <asset>
+    <material name="Plastic_Base_01.001" specular="0.3" shininess="0.25" rgba="0.800000 0.800000 0.800000 1.000000" />
+    <material name="Roughness_Transparent_Plastic.003" specular="0.5" shininess="0.36" rgba="0.800000 0.800000 0.800000 1.000000" />
+    <material name="Steel.003" specular="0.5" shininess="0.25" rgba="0.800000 0.800000 0.800000 1.000000" />
+    <material name="black.002" specular="0.0" shininess="0.0" rgba="0.000000 0.000000 0.000000 1.000000" />
+    <material name="材质.007" specular="0.5" shininess="0.25" rgba="0.026324 0.026324 0.026324 1.000000" />
+    <material name="材质.008" specular="0.5" shininess="0.25" rgba="0.800000 0.800000 0.800000 1.000000" />
+    <material name="材质.010" specular="0.5" shininess="0.25" rgba="0.040207 0.040207 0.040207 1.000000" />
+    <material name="材质.011" specular="0.5" shininess="0.25" rgba="0.800189 0.000000 0.003158 1.000000" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_0.obj" name="electric_kettle_0" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_1.obj" name="electric_kettle_1" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_2.obj" name="electric_kettle_2" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_3.obj" name="electric_kettle_3" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_4.obj" name="electric_kettle_4" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_5.obj" name="electric_kettle_5" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_6.obj" name="electric_kettle_6" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_7.obj" name="electric_kettle_7" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_0.obj" name="electric_kettle_collision_0" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_1.obj" name="electric_kettle_collision_1" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_2.obj" name="electric_kettle_collision_2" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_3.obj" name="electric_kettle_collision_3" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_4.obj" name="electric_kettle_collision_4" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_5.obj" name="electric_kettle_collision_5" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_6.obj" name="electric_kettle_collision_6" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_7.obj" name="electric_kettle_collision_7" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_8.obj" name="electric_kettle_collision_8" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_9.obj" name="electric_kettle_collision_9" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_10.obj" name="electric_kettle_collision_10" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_11.obj" name="electric_kettle_collision_11" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_12.obj" name="electric_kettle_collision_12" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_13.obj" name="electric_kettle_collision_13" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_14.obj" name="electric_kettle_collision_14" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_15.obj" name="electric_kettle_collision_15" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_16.obj" name="electric_kettle_collision_16" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_17.obj" name="electric_kettle_collision_17" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_18.obj" name="electric_kettle_collision_18" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_19.obj" name="electric_kettle_collision_19" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_20.obj" name="electric_kettle_collision_20" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_21.obj" name="electric_kettle_collision_21" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_22.obj" name="electric_kettle_collision_22" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_23.obj" name="electric_kettle_collision_23" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_24.obj" name="electric_kettle_collision_24" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_25.obj" name="electric_kettle_collision_25" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_26.obj" name="electric_kettle_collision_26" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_27.obj" name="electric_kettle_collision_27" scale="1.0301136 1.0301136 1.0301136" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle_collision_28.obj" name="electric_kettle_collision_28" scale="1.0301136 1.0301136 1.0301136" />
+  </asset>
+  <worldbody>
+    <body name="asset_part_0">
+      <body name="object">
+        <body name="visual_origin" pos="-3.705917517e-12 1.655241916e-12 0.002447001243">
+          <inertial pos="0 0 0" mass="0.001" diaginertia="0.000001 0.000001 0.000001" />
+          <body name="asset_part_2" pos="0.0134558575 0.03908559651 -0.028">
+            <body name="asset_part_3" pos="-0.0287710736 -0.0389496213 0.0296538806">
+              <body name="asset_part_4">
+                <geom group="1" type="mesh" contype="0" conaffinity="0" mesh="electric_kettle_0" material="材质.011" name="geom_0" mass="0" />
+                <geom group="1" type="mesh" contype="0" conaffinity="0" mesh="electric_kettle_5" material="材质.008" name="geom_5" mass="0" />
+                <geom group="1" type="mesh" contype="0" conaffinity="0" mesh="electric_kettle_6" material="材质.007" name="geom_6" mass="0" />
+                <geom group="1" type="mesh" contype="0" conaffinity="0" mesh="electric_kettle_7" material="Plastic_Base_01.001" name="geom_7" mass="0" />
+                <geom group="0" type="mesh" mesh="electric_kettle_collision_3" rgba="0.16475811711522792 0.7416162609302539 0.8697653295307894 1" name="geom_11" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.004137931034482759" />
+                <geom group="0" type="mesh" mesh="electric_kettle_collision_6" rgba="0.6550588664287035 0.39449465936069483 0.9867429877941483 1" name="geom_14" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.004137931034482759" />
+                <geom group="0" type="mesh" mesh="electric_kettle_collision_8" rgba="0.8815444774548061 0.4275746231103206 0.8618662561809662 1" name="geom_16" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.004137931034482759" />
+                <geom group="0" type="mesh" mesh="electric_kettle_collision_11" rgba="0.3253492408398373 0.8010370381087141 0.07800140257983856 1" name="geom_19" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.004137931034482759" />
+                <geom group="0" type="mesh" mesh="electric_kettle_collision_12" rgba="0.6789157666164277 0.976763464015216 0.5864435320336991 1" name="geom_20" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.004137931034482759" />
+                <geom group="0" type="mesh" mesh="electric_kettle_collision_19" rgba="0.9644962445950461 0.21801293505221164 0.20971606581822766 1" name="geom_27" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.004137931034482759" />
+                <geom group="0" type="mesh" mesh="electric_kettle_collision_20" rgba="0.0985090655341121 0.8759942551711255 0.28024915374033 1" name="geom_28" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.004137931034482759" />
+              </body>
+            </body>
+            <geom name="flat_body_collision" type="cylinder" size=".0465 .070" pos="-.02865 -.03915 .098" mass=".18" group="0" rgba="0 0 0 0" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          </body>
+        </body>
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.1564470008" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.0854633886 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+  <compiler angle="degree" />
+</mujoco>

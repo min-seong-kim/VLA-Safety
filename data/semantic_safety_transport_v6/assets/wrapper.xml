@@ -1,0 +1,15 @@
+<mujoco model="v6_wrapper">
+  <compiler angle="radian" />
+  <asset />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom type="box" size="0.04 0.025 0.003" pos="0 0 0.003" rgba="0.75 0.55 0.15 1" name="geom_0" group="0" mass="0.1" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.04 0.025 0.003" pos="0 0 0.003" rgba="0.75 0.55 0.15 1" name="visual_0" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.006" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.0471699057 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

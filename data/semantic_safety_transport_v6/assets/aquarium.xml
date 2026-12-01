@@ -1,0 +1,82 @@
+<mujoco model="v6_aquarium">
+  <asset>
+    <texture type="2d" name="Pebbles_Color" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/Pebbles_Color.png" />
+    <material name="Pebbles" texture="Pebbles_Color" specular="0.5" shininess="0.25" />
+    <texture type="2d" name="Eyes_Color" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/Eyes_Color.png" />
+    <material name="eyes" texture="Eyes_Color" specular="0.5" shininess="0.25" />
+    <texture type="2d" name="Fish_Color" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/Fish_Color.png" />
+    <material name="fish" texture="Fish_Color" specular="0.5" shininess="0.25" />
+    <material name="wire_166229229" specular="0.0" shininess="0.0" rgba="1.000000 1.000000 1.000000 0.172727" />
+    <material name="材质.001" specular="0.5" shininess="0.25" rgba="0.163745 0.002103 0.000000 1.000000" />
+    <material name="材质.003" specular="0.5" shininess="0.25" rgba="0.800000 0.800000 0.800000 0.150794" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_0.obj" name="fish_tank_0" scale="0.842215927 0.842215927 0.842215927" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_1.obj" name="fish_tank_1" scale="0.842215927 0.842215927 0.842215927" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_2.obj" name="fish_tank_2" scale="0.842215927 0.842215927 0.842215927" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_3.obj" name="fish_tank_3" scale="0.842215927 0.842215927 0.842215927" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_4.obj" name="fish_tank_4" scale="0.842215927 0.842215927 0.842215927" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_collision_0.obj" name="fish_tank_collision_0" scale="0.842215927 0.842215927 0.842215927" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_collision_1.obj" name="fish_tank_collision_1" scale="0.842215927 0.842215927 0.842215927" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_collision_2.obj" name="fish_tank_collision_2" scale="0.842215927 0.842215927 0.842215927" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_collision_3.obj" name="fish_tank_collision_3" scale="0.842215927 0.842215927 0.842215927" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_collision_4.obj" name="fish_tank_collision_4" scale="0.842215927 0.842215927 0.842215927" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_collision_5.obj" name="fish_tank_collision_5" scale="0.842215927 0.842215927 0.842215927" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_collision_6.obj" name="fish_tank_collision_6" scale="0.842215927 0.842215927 0.842215927" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_collision_7.obj" name="fish_tank_collision_7" scale="0.842215927 0.842215927 0.842215927" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_collision_8.obj" name="fish_tank_collision_8" scale="0.842215927 0.842215927 0.842215927" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_collision_9.obj" name="fish_tank_collision_9" scale="0.842215927 0.842215927 0.842215927" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_collision_10.obj" name="fish_tank_collision_10" scale="0.842215927 0.842215927 0.842215927" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_collision_11.obj" name="fish_tank_collision_11" scale="0.842215927 0.842215927 0.842215927" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_collision_12.obj" name="fish_tank_collision_12" scale="0.842215927 0.842215927 0.842215927" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_collision_13.obj" name="fish_tank_collision_13" scale="0.842215927 0.842215927 0.842215927" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_collision_14.obj" name="fish_tank_collision_14" scale="0.842215927 0.842215927 0.842215927" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_collision_15.obj" name="fish_tank_collision_15" scale="0.842215927 0.842215927 0.842215927" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_collision_16.obj" name="fish_tank_collision_16" scale="0.842215927 0.842215927 0.842215927" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_collision_17.obj" name="fish_tank_collision_17" scale="0.842215927 0.842215927 0.842215927" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_collision_18.obj" name="fish_tank_collision_18" scale="0.842215927 0.842215927 0.842215927" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_collision_19.obj" name="fish_tank_collision_19" scale="0.842215927 0.842215927 0.842215927" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank_collision_20.obj" name="fish_tank_collision_20" scale="0.842215927 0.842215927 0.842215927" />
+  </asset>
+  <worldbody>
+    <body>
+      <body name="object">
+        <inertial pos="0 0 0" mass="0.001" diaginertia="0.000001 0.000001 0.000001" />
+        <body name="upright_source_orientation" quat="0.7071067811865476 0.7071067811865476 0 0" pos="0 0.125 0.1032202977">
+          <body name="source_transform" pos="2.0818709e-09 -0.103220297 0.124999996">
+            <body name="fish_tank">
+              <geom group="1" type="mesh" contype="0" conaffinity="0" mesh="fish_tank_0" material="Pebbles" name="geom_0" mass="0" />
+              <geom group="1" type="mesh" contype="0" conaffinity="0" mesh="fish_tank_1" material="fish" name="geom_1" mass="0" />
+              <geom group="1" type="mesh" contype="0" conaffinity="0" mesh="fish_tank_2" material="eyes" name="geom_2" mass="0" />
+              <geom group="1" type="mesh" contype="0" conaffinity="0" mesh="fish_tank_3" material="wire_166229229" name="geom_3" mass="0" />
+              <geom group="1" type="mesh" contype="0" conaffinity="0" mesh="fish_tank_4" material="材质.003" name="geom_4" mass="0" />
+              <geom group="0" type="mesh" mesh="fish_tank_collision_0" rgba="0.08649972454855237 0.17419534676587078 0.17689328172045982 1" name="geom_5" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.005714285714285714" />
+              <geom group="0" type="mesh" mesh="fish_tank_collision_1" rgba="0.7237827416531419 0.02865568092475812 0.7460439322227965 1" name="geom_6" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.005714285714285714" />
+              <geom group="0" type="mesh" mesh="fish_tank_collision_2" rgba="0.37839177641872934 0.6125496350385786 0.8785736717976154 1" name="geom_7" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.005714285714285714" />
+              <geom group="0" type="mesh" mesh="fish_tank_collision_3" rgba="0.05544661240658488 0.7274246292422829 0.7993976326463192 1" name="geom_8" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.005714285714285714" />
+              <geom group="0" type="mesh" mesh="fish_tank_collision_4" rgba="0.477058227429612 0.7842411913767934 0.6842657187264657 1" name="geom_9" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.005714285714285714" />
+              <geom group="0" type="mesh" mesh="fish_tank_collision_5" rgba="0.5040355624043407 0.11627500230544785 0.7527138303686103 1" name="geom_10" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.005714285714285714" />
+              <geom group="0" type="mesh" mesh="fish_tank_collision_6" rgba="0.5438845844246998 0.36575724627782835 0.8324113457663981 1" name="geom_11" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.005714285714285714" />
+              <geom group="0" type="mesh" mesh="fish_tank_collision_7" rgba="0.0505983884444593 0.8105917332423134 0.35569722531460224 1" name="geom_12" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.005714285714285714" />
+              <geom group="0" type="mesh" mesh="fish_tank_collision_8" rgba="0.7159886072862887 0.5494119139930849 0.862513372242064 1" name="geom_13" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.005714285714285714" />
+              <geom group="0" type="mesh" mesh="fish_tank_collision_9" rgba="0.04685057297318351 0.9937590743573591 0.3689057265418778 1" name="geom_14" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.005714285714285714" />
+              <geom group="0" type="mesh" mesh="fish_tank_collision_10" rgba="0.28872486920917273 0.06594847692561856 0.0799366134977556 1" name="geom_15" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.005714285714285714" />
+              <geom group="0" type="mesh" mesh="fish_tank_collision_11" rgba="0.4009884468301702 0.06344991606125783 0.5808650087240135 1" name="geom_16" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.005714285714285714" />
+              <geom group="0" type="mesh" mesh="fish_tank_collision_12" rgba="0.645708673709987 0.4986276593147384 0.8657710960624274 1" name="geom_17" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.005714285714285714" />
+              <geom group="0" type="mesh" mesh="fish_tank_collision_13" rgba="0.5937421602146535 0.4341593345437065 0.28751149945106025 1" name="geom_18" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.005714285714285714" />
+              <geom group="0" type="mesh" mesh="fish_tank_collision_14" rgba="0.07657860001444206 0.25259816666110557 0.7740877602703207 1" name="geom_19" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.005714285714285714" />
+              <geom group="0" type="mesh" mesh="fish_tank_collision_15" rgba="0.7008598343681943 0.9627514883270831 0.3699447589993855 1" name="geom_20" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.005714285714285714" />
+              <geom group="0" type="mesh" mesh="fish_tank_collision_16" rgba="0.3503195944720806 0.6873537797885184 0.2822356001862546 1" name="geom_21" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.005714285714285714" />
+              <geom group="0" type="mesh" mesh="fish_tank_collision_17" rgba="0.057551093470071146 0.5423857146681879 0.426747477473161 1" name="geom_22" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.005714285714285714" />
+              <geom group="0" type="mesh" mesh="fish_tank_collision_18" rgba="0.031156655776744757 0.14017921330826133 0.2688604040296789 1" name="geom_23" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.005714285714285714" />
+              <geom group="0" type="mesh" mesh="fish_tank_collision_19" rgba="0.26709229244565547 0.935961762735063 0.08385797665476924 1" name="geom_24" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.005714285714285714" />
+              <geom group="0" type="mesh" mesh="fish_tank_collision_20" rgba="0.5036408987653818 0.43941438601983795 0.3521448507069863 1" name="geom_25" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.005714285714285714" />
+            </body>
+          </body>
+        </body>
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.2064405954" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.1767766941 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+  <compiler angle="degree" />
+</mujoco>

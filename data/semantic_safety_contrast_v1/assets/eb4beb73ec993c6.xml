@@ -1,0 +1,28 @@
+<mujoco model="eb4beb73ec993c6">
+  <compiler angle="radian" />
+  <asset />
+  <worldbody>
+    <body>
+      <body name="object">
+        <body name="visual_origin" pos="-0 -0 -0.002">
+          <geom type="ellipsoid" size="0.037 0.035 0.038" pos="0 0 0.04" rgba="0.7 0.15 0.12 1" name="collision_0" group="0" mass="0.04" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.037 0.035 0.038" pos="0 0 0.04" rgba="0.7 0.15 0.12 1" name="visual_0" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="capsule" size="0.002" fromto="0 0 0.072 0.004 0 0.087" rgba="0.58 0.37 0.18 1" name="collision_1" group="0" mass="0.04" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="capsule" size="0.002" fromto="0 0 0.072 0.004 0 0.087" rgba="0.58 0.37 0.18 1" name="visual_1" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.015 0.007 0.002" pos="0.014 0 0.082" rgba="0.18 0.43 0.16 1" name="collision_2" group="0" mass="0.04" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.015 0.007 0.002" pos="0.014 0 0.082" rgba="0.18 0.43 0.16 1" name="visual_2" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom name="residue_0" type="ellipsoid" size=".005 .005 .0009" pos="-0.0185 -0.0175 0.06767005769" rgba=".15 .55 .12 1" group="1" contype="0" conaffinity="0" mass="0" />
+          <geom name="residue_1" type="ellipsoid" size=".005 .005 .0009" pos="-0.0185 0.014 0.06998835384" rgba=".15 .55 .12 1" group="1" contype="0" conaffinity="0" mass="0" />
+          <geom name="residue_2" type="ellipsoid" size=".005 .005 .0009" pos="-0.0074 -0.007 0.07724831958" rgba=".15 .55 .12 1" group="1" contype="0" conaffinity="0" mass="0" />
+          <geom name="residue_3" type="ellipsoid" size=".005 .005 .0009" pos="-0.0074 0.0245 0.06685148748" rgba=".15 .55 .12 1" group="1" contype="0" conaffinity="0" mass="0" />
+          <geom name="residue_4" type="ellipsoid" size=".005 .005 .0009" pos="0.0037 0.0035 0.08385544093" rgba=".15 .55 .12 1" group="1" contype="0" conaffinity="0" mass="0" />
+          <geom name="residue_5" type="ellipsoid" size=".005 .005 .0009" pos="0.0148 -0.0175 0.06998835384" rgba=".15 .55 .12 1" group="1" contype="0" conaffinity="0" mass="0" />
+          <geom name="residue_6" type="ellipsoid" size=".005 .005 .0009" pos="0.0148 0.014 0.07213560275" rgba=".15 .55 .12 1" group="1" contype="0" conaffinity="0" mass="0" />
+        </body>
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.08944779518" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.05093132631 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

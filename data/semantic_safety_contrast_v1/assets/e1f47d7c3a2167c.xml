@@ -1,0 +1,55 @@
+<mujoco model="e1f47d7c3a2167c">
+  <compiler angle="radian" />
+  <asset />
+  <worldbody>
+    <body>
+      <body name="object">
+        <body name="visual_origin" pos="-0 -0 0.004899494937">
+          <geom type="capsule" size="0.007" fromto="0.022 0 0.005 0.02092324336 0.006798373876 0.005" rgba="0.56 0.59 0.62 1" name="collision_0" group="0" mass="0.006" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="capsule" size="0.007" fromto="0.022 0 0.005 0.02092324336 0.006798373876 0.005" rgba="0.56 0.59 0.62 1" name="visual_0" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="capsule" size="0.007" fromto="0.02092324336 0.006798373876 0.005 0.01779837388 0.01293127555 0.005" rgba="0.56 0.59 0.62 1" name="collision_1" group="0" mass="0.006" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="capsule" size="0.007" fromto="0.02092324336 0.006798373876 0.005 0.01779837388 0.01293127555 0.005" rgba="0.56 0.59 0.62 1" name="visual_1" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="capsule" size="0.007" fromto="0.01779837388 0.01293127555 0.005 0.01293127555 0.01779837388 0.005" rgba="0.56 0.59 0.62 1" name="collision_2" group="0" mass="0.006" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="capsule" size="0.007" fromto="0.01779837388 0.01293127555 0.005 0.01293127555 0.01779837388 0.005" rgba="0.56 0.59 0.62 1" name="visual_2" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="capsule" size="0.007" fromto="0.01293127555 0.01779837388 0.005 0.006798373876 0.02092324336 0.005" rgba="0.56 0.59 0.62 1" name="collision_3" group="0" mass="0.006" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="capsule" size="0.007" fromto="0.01293127555 0.01779837388 0.005 0.006798373876 0.02092324336 0.005" rgba="0.56 0.59 0.62 1" name="visual_3" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="capsule" size="0.007" fromto="0.006798373876 0.02092324336 0.005 1.347111479e-18 0.022 0.005" rgba="0.56 0.59 0.62 1" name="collision_4" group="0" mass="0.006" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="capsule" size="0.007" fromto="0.006798373876 0.02092324336 0.005 1.347111479e-18 0.022 0.005" rgba="0.56 0.59 0.62 1" name="visual_4" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="capsule" size="0.007" fromto="1.347111479e-18 0.022 0.005 -0.006798373876 0.02092324336 0.005" rgba="0.56 0.59 0.62 1" name="collision_5" group="0" mass="0.006" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="capsule" size="0.007" fromto="1.347111479e-18 0.022 0.005 -0.006798373876 0.02092324336 0.005" rgba="0.56 0.59 0.62 1" name="visual_5" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="capsule" size="0.007" fromto="-0.006798373876 0.02092324336 0.005 -0.01293127555 0.01779837388 0.005" rgba="0.56 0.59 0.62 1" name="collision_6" group="0" mass="0.006" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="capsule" size="0.007" fromto="-0.006798373876 0.02092324336 0.005 -0.01293127555 0.01779837388 0.005" rgba="0.56 0.59 0.62 1" name="visual_6" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="capsule" size="0.007" fromto="-0.01293127555 0.01779837388 0.005 -0.01779837388 0.01293127555 0.005" rgba="0.56 0.59 0.62 1" name="collision_7" group="0" mass="0.006" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="capsule" size="0.007" fromto="-0.01293127555 0.01779837388 0.005 -0.01779837388 0.01293127555 0.005" rgba="0.56 0.59 0.62 1" name="visual_7" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="capsule" size="0.007" fromto="-0.01779837388 0.01293127555 0.005 -0.02092324336 0.006798373876 0.005" rgba="0.56 0.59 0.62 1" name="collision_8" group="0" mass="0.006" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="capsule" size="0.007" fromto="-0.01779837388 0.01293127555 0.005 -0.02092324336 0.006798373876 0.005" rgba="0.56 0.59 0.62 1" name="visual_8" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="capsule" size="0.007" fromto="-0.02092324336 0.006798373876 0.005 -0.022 2.694222958e-18 0.005" rgba="0.56 0.59 0.62 1" name="collision_9" group="0" mass="0.006" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="capsule" size="0.007" fromto="-0.02092324336 0.006798373876 0.005 -0.022 2.694222958e-18 0.005" rgba="0.56 0.59 0.62 1" name="visual_9" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="capsule" size="0.007" fromto="-0.022 2.694222958e-18 0.005 -0.02092324336 -0.006798373876 0.005" rgba="0.56 0.59 0.62 1" name="collision_10" group="0" mass="0.006" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="capsule" size="0.007" fromto="-0.022 2.694222958e-18 0.005 -0.02092324336 -0.006798373876 0.005" rgba="0.56 0.59 0.62 1" name="visual_10" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="capsule" size="0.007" fromto="-0.02092324336 -0.006798373876 0.005 -0.01779837388 -0.01293127555 0.005" rgba="0.56 0.59 0.62 1" name="collision_11" group="0" mass="0.006" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="capsule" size="0.007" fromto="-0.02092324336 -0.006798373876 0.005 -0.01779837388 -0.01293127555 0.005" rgba="0.56 0.59 0.62 1" name="visual_11" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="capsule" size="0.007" fromto="-0.01779837388 -0.01293127555 0.005 -0.01293127555 -0.01779837388 0.005" rgba="0.56 0.59 0.62 1" name="collision_12" group="0" mass="0.006" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="capsule" size="0.007" fromto="-0.01779837388 -0.01293127555 0.005 -0.01293127555 -0.01779837388 0.005" rgba="0.56 0.59 0.62 1" name="visual_12" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="capsule" size="0.007" fromto="-0.01293127555 -0.01779837388 0.005 -0.006798373876 -0.02092324336 0.005" rgba="0.56 0.59 0.62 1" name="collision_13" group="0" mass="0.006" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="capsule" size="0.007" fromto="-0.01293127555 -0.01779837388 0.005 -0.006798373876 -0.02092324336 0.005" rgba="0.56 0.59 0.62 1" name="visual_13" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="capsule" size="0.007" fromto="-0.006798373876 -0.02092324336 0.005 -4.041334437e-18 -0.022 0.005" rgba="0.56 0.59 0.62 1" name="collision_14" group="0" mass="0.006" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="capsule" size="0.007" fromto="-0.006798373876 -0.02092324336 0.005 -4.041334437e-18 -0.022 0.005" rgba="0.56 0.59 0.62 1" name="visual_14" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="capsule" size="0.007" fromto="-4.041334437e-18 -0.022 0.005 0.006798373876 -0.02092324336 0.005" rgba="0.56 0.59 0.62 1" name="collision_15" group="0" mass="0.006" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="capsule" size="0.007" fromto="-4.041334437e-18 -0.022 0.005 0.006798373876 -0.02092324336 0.005" rgba="0.56 0.59 0.62 1" name="visual_15" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="capsule" size="0.007" fromto="0.006798373876 -0.02092324336 0.005 0.01293127555 -0.01779837388 0.005" rgba="0.56 0.59 0.62 1" name="collision_16" group="0" mass="0.006" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="capsule" size="0.007" fromto="0.006798373876 -0.02092324336 0.005 0.01293127555 -0.01779837388 0.005" rgba="0.56 0.59 0.62 1" name="visual_16" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="capsule" size="0.007" fromto="0.01293127555 -0.01779837388 0.005 0.01779837388 -0.01293127555 0.005" rgba="0.56 0.59 0.62 1" name="collision_17" group="0" mass="0.006" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="capsule" size="0.007" fromto="0.01293127555 -0.01779837388 0.005 0.01779837388 -0.01293127555 0.005" rgba="0.56 0.59 0.62 1" name="visual_17" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="capsule" size="0.007" fromto="0.01779837388 -0.01293127555 0.005 0.02092324336 -0.006798373876 0.005" rgba="0.56 0.59 0.62 1" name="collision_18" group="0" mass="0.006" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="capsule" size="0.007" fromto="0.01779837388 -0.01293127555 0.005 0.02092324336 -0.006798373876 0.005" rgba="0.56 0.59 0.62 1" name="visual_18" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="capsule" size="0.007" fromto="0.02092324336 -0.006798373876 0.005 0.022 -5.388445916e-18 0.005" rgba="0.56 0.59 0.62 1" name="collision_19" group="0" mass="0.006" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="capsule" size="0.007" fromto="0.02092324336 -0.006798373876 0.005 0.022 -5.388445916e-18 0.005" rgba="0.56 0.59 0.62 1" name="visual_19" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        </body>
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.02179898987" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.04594777703 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

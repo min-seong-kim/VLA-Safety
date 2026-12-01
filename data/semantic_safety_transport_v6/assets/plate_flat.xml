@@ -1,0 +1,16 @@
+<mujoco model="v6_plate_flat">
+  <compiler angle="radian" />
+  <asset />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom type="cylinder" size="0.09 0.006" pos="0 0 0.006" rgba="0.92 0.91 0.84 1" name="collision_0" group="0" mass="0.12" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="cylinder" size="0.09 0.006" pos="0 0 0.006" rgba="0.92 0.91 0.84 1" name="visual_0" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom name="plate_inner" type="cylinder" size=".077 .0002" pos="0 0 .0123" rgba=".98 .98 .94 1" group="1" mass="0" contype="0" conaffinity="0" />
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.0125" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.1272792206 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

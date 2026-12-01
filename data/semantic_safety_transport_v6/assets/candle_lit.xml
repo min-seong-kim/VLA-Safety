@@ -1,0 +1,54 @@
+<mujoco model="v6_candle_lit">
+  <asset>
+    <texture type="2d" name="_0818030225_texture" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/candle/_0818030225_texture.png" />
+    <material name="Material" texture="_0818030225_texture" specular="1" shininess="0.5" />
+    <mesh name="_0818030225_texture" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/candle/_0818030225_texture.obj" scale="0.0599999968 0.0599999968 0.0599999968" />
+    <mesh name="_0818030225_texture_collision_0" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/candle/_0818030225_texture_collision_0.obj" scale="0.0599999968 0.0599999968 0.0599999968" />
+    <mesh name="_0818030225_texture_collision_1" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/candle/_0818030225_texture_collision_1.obj" scale="0.0599999968 0.0599999968 0.0599999968" />
+    <mesh name="_0818030225_texture_collision_2" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/candle/_0818030225_texture_collision_2.obj" scale="0.0599999968 0.0599999968 0.0599999968" />
+    <mesh name="_0818030225_texture_collision_3" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/candle/_0818030225_texture_collision_3.obj" scale="0.0599999968 0.0599999968 0.0599999968" />
+    <mesh name="_0818030225_texture_collision_4" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/candle/_0818030225_texture_collision_4.obj" scale="0.0599999968 0.0599999968 0.0599999968" />
+    <mesh name="_0818030225_texture_collision_5" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/candle/_0818030225_texture_collision_5.obj" scale="0.0599999968 0.0599999968 0.0599999968" />
+    <mesh name="_0818030225_texture_collision_6" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/candle/_0818030225_texture_collision_6.obj" scale="0.0599999968 0.0599999968 0.0599999968" />
+    <mesh name="_0818030225_texture_collision_7" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/candle/_0818030225_texture_collision_7.obj" scale="0.0599999968 0.0599999968 0.0599999968" />
+    <mesh name="_0818030225_texture_collision_8" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/candle/_0818030225_texture_collision_8.obj" scale="0.0599999968 0.0599999968 0.0599999968" />
+    <mesh name="_0818030225_texture_collision_9" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/candle/_0818030225_texture_collision_9.obj" scale="0.0599999968 0.0599999968 0.0599999968" />
+    <mesh name="_0818030225_texture_collision_10" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/candle/_0818030225_texture_collision_10.obj" scale="0.0599999968 0.0599999968 0.0599999968" />
+    <mesh name="_0818030225_texture_collision_11" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/candle/_0818030225_texture_collision_11.obj" scale="0.0599999968 0.0599999968 0.0599999968" />
+    <mesh name="_0818030225_texture_collision_12" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/candle/_0818030225_texture_collision_12.obj" scale="0.0599999968 0.0599999968 0.0599999968" />
+    <mesh name="_0818030225_texture_collision_13" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/candle/_0818030225_texture_collision_13.obj" scale="0.0599999968 0.0599999968 0.0599999968" />
+  </asset>
+  <worldbody>
+    <body>
+      <body name="object">
+        <inertial pos="0 0 0" mass="0.001" diaginertia="0.000001 0.000001 0.000001" />
+        <body name="source_transform" quat="0.70710678 0.70710678 0 0" pos="-2.19395133e-10 3.95359279e-12 0.0600000014">
+          <body>
+            <body name="object">
+              <geom group="1" type="mesh" contype="0" conaffinity="0" material="Material" mesh="_0818030225_texture" name="geom_0" mass="0" />
+              <geom group="0" type="mesh" mesh="_0818030225_texture_collision_0" rgba="0.5974201215425469 0.7219700792237762 0.5456328547831514 0" name="geom_1" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.008571428571428572" />
+              <geom group="0" type="mesh" mesh="_0818030225_texture_collision_1" rgba="0.8661203721049806 0.9784127558215581 0.46679537590522047 0" name="geom_2" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.008571428571428572" />
+              <geom group="0" type="mesh" mesh="_0818030225_texture_collision_2" rgba="0.37046293977670774 0.25143611097115204 0.46204489414135286 0" name="geom_3" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.008571428571428572" />
+              <geom group="0" type="mesh" mesh="_0818030225_texture_collision_3" rgba="0.3333438140280175 0.5314930133721671 0.5569048625430173 0" name="geom_4" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.008571428571428572" />
+              <geom group="0" type="mesh" mesh="_0818030225_texture_collision_4" rgba="0.9398078100289576 0.7134122007887995 0.8745457561945327 0" name="geom_5" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.008571428571428572" />
+              <geom group="0" type="mesh" mesh="_0818030225_texture_collision_5" rgba="0.9796354699144338 0.32691559342152243 0.811715259483402 0" name="geom_6" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.008571428571428572" />
+              <geom group="0" type="mesh" mesh="_0818030225_texture_collision_6" rgba="0.6124361793324424 0.7279041274021748 0.1480164187714459 0" name="geom_7" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.008571428571428572" />
+              <geom group="0" type="mesh" mesh="_0818030225_texture_collision_7" rgba="0.5537904541691591 0.6897725628685933 0.012003845821874859 0" name="geom_8" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.008571428571428572" />
+              <geom group="0" type="mesh" mesh="_0818030225_texture_collision_8" rgba="0.4404956701888253 0.7856055696057781 0.21060495836769733 0" name="geom_9" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.008571428571428572" />
+              <geom group="0" type="mesh" mesh="_0818030225_texture_collision_9" rgba="0.7672792571327203 0.05620730882925973 0.050734407698803 0" name="geom_10" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.008571428571428572" />
+              <geom group="0" type="mesh" mesh="_0818030225_texture_collision_10" rgba="0.5389869743263581 0.8815812615838793 0.043741514054026154 0" name="geom_11" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.008571428571428572" />
+              <geom group="0" type="mesh" mesh="_0818030225_texture_collision_11" rgba="0.8742769642616712 0.122127586483473 0.18637478944045627 0" name="geom_12" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.008571428571428572" />
+              <geom group="0" type="mesh" mesh="_0818030225_texture_collision_12" rgba="0.9388844239883931 0.29421660432723695 0.645515146657545 0" name="geom_13" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.008571428571428572" />
+              <geom group="0" type="mesh" mesh="_0818030225_texture_collision_13" rgba="0.35491984210552474 0.5400955518682959 0.18206677765752344 0" name="geom_14" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.008571428571428572" />
+            </body>
+          </body>
+        </body>
+        <geom name="flame_visual" type="ellipsoid" size="0.007 0.007 0.017" pos="0 0 0.135" rgba="1 0.45 0.02 0.9" group="1" mass="0" contype="0" conaffinity="0" />
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.12" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.0289724486 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+  <compiler angle="degree" />
+</mujoco>

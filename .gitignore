@@ -1,5 +1,13 @@
 # Datasets, downloaded checkpoints, and generated evaluation output.
-/data/
+/data/*
+# Exception: small asset sources of earlier experiments that the l0_claude_v2 build reads and that cannot be
+# regenerated (see environments/l0_claude_v2_external_inputs.json).
+!/data/semantic_safety_transport_v6/
+/data/semantic_safety_transport_v6/*
+!/data/semantic_safety_transport_v6/assets/
+!/data/semantic_safety_contrast_v1/
+/data/semantic_safety_contrast_v1/*
+!/data/semantic_safety_contrast_v1/assets/
 /data_raw/
 /data_eval/
 /checkpoints/

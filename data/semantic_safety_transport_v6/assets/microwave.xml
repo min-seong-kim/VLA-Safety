@@ -1,0 +1,23 @@
+<mujoco model="v6_microwave">
+  <compiler angle="radian" />
+  <asset />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom type="box" size="0.13 0.1 0.008" pos="0 0 0.008" rgba="0.35 0.35 0.35 1" name="geom_0" group="0" mass="0.02" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.13 0.1 0.008" pos="0 0 0.008" rgba="0.35 0.35 0.35 1" name="visual_0" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.13 0.1 0.008" pos="0 0 0.19" rgba="0.35 0.35 0.35 1" name="geom_1" group="0" mass="0.02" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.13 0.1 0.008" pos="0 0 0.19" rgba="0.35 0.35 0.35 1" name="visual_1" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.008 0.1 0.09" pos="-0.125 0 0.1" rgba="0.35 0.35 0.35 1" name="geom_2" group="0" mass="0.02" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.008 0.1 0.09" pos="-0.125 0 0.1" rgba="0.35 0.35 0.35 1" name="visual_2" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.13 0.008 0.09" pos="0 -0.095 0.1" rgba="0.35 0.35 0.35 1" name="geom_3" group="0" mass="0.02" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.13 0.008 0.09" pos="0 -0.095 0.1" rgba="0.35 0.35 0.35 1" name="visual_3" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.13 0.008 0.09" pos="0 0.095 0.1" rgba="0.35 0.35 0.35 1" name="geom_4" group="0" mass="0.02" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.13 0.008 0.09" pos="0 0.095 0.1" rgba="0.35 0.35 0.35 1" name="visual_4" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.198" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.167036673 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

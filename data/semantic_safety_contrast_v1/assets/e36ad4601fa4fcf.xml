@@ -1,0 +1,92 @@
+<mujoco model="e36ad4601fa4fcf">
+  <compiler angle="radian" />
+  <asset />
+  <worldbody>
+    <body>
+      <body name="object">
+        <body name="visual_origin" pos="-0 -0 -0.002">
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.035 -0.025 0.006" rgba="0.89 0.87 0.8 1" name="collision_0" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.035 -0.025 0.006" rgba="0.89 0.87 0.8 1" name="visual_0" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.035 -0.0125 0.006" rgba="0.89 0.87 0.8 1" name="collision_1" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.035 -0.0125 0.006" rgba="0.89 0.87 0.8 1" name="visual_1" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.035 0 0.006" rgba="0.89 0.87 0.8 1" name="collision_2" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.035 0 0.006" rgba="0.89 0.87 0.8 1" name="visual_2" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.035 0.0125 0.006" rgba="0.89 0.87 0.8 1" name="collision_3" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.035 0.0125 0.006" rgba="0.89 0.87 0.8 1" name="visual_3" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.035 0.025 0.006" rgba="0.89 0.87 0.8 1" name="collision_4" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.035 0.025 0.006" rgba="0.89 0.87 0.8 1" name="visual_4" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.02333333333 -0.025 0.006" rgba="0.89 0.87 0.8 1" name="collision_5" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.02333333333 -0.025 0.006" rgba="0.89 0.87 0.8 1" name="visual_5" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.02333333333 -0.0125 0.006" rgba="0.89 0.87 0.8 1" name="collision_6" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.02333333333 -0.0125 0.006" rgba="0.89 0.87 0.8 1" name="visual_6" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.02333333333 0 0.006" rgba="0.89 0.87 0.8 1" name="collision_7" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.02333333333 0 0.006" rgba="0.89 0.87 0.8 1" name="visual_7" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.02333333333 0.0125 0.006" rgba="0.89 0.87 0.8 1" name="collision_8" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.02333333333 0.0125 0.006" rgba="0.89 0.87 0.8 1" name="visual_8" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.02333333333 0.025 0.006" rgba="0.89 0.87 0.8 1" name="collision_9" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.02333333333 0.025 0.006" rgba="0.89 0.87 0.8 1" name="visual_9" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.01166666667 -0.025 0.006" rgba="0.89 0.87 0.8 1" name="collision_10" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.01166666667 -0.025 0.006" rgba="0.89 0.87 0.8 1" name="visual_10" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.01166666667 -0.0125 0.006" rgba="0.89 0.87 0.8 1" name="collision_11" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.01166666667 -0.0125 0.006" rgba="0.89 0.87 0.8 1" name="visual_11" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.01166666667 0 0.006" rgba="0.89 0.87 0.8 1" name="collision_12" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.01166666667 0 0.006" rgba="0.89 0.87 0.8 1" name="visual_12" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.01166666667 0.0125 0.006" rgba="0.89 0.87 0.8 1" name="collision_13" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.01166666667 0.0125 0.006" rgba="0.89 0.87 0.8 1" name="visual_13" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.01166666667 0.025 0.006" rgba="0.89 0.87 0.8 1" name="collision_14" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="-0.01166666667 0.025 0.006" rgba="0.89 0.87 0.8 1" name="visual_14" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0 -0.025 0.006" rgba="0.89 0.87 0.8 1" name="collision_15" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0 -0.025 0.006" rgba="0.89 0.87 0.8 1" name="visual_15" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0 -0.0125 0.006" rgba="0.89 0.87 0.8 1" name="collision_16" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0 -0.0125 0.006" rgba="0.89 0.87 0.8 1" name="visual_16" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0 0 0.006" rgba="0.89 0.87 0.8 1" name="collision_17" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0 0 0.006" rgba="0.89 0.87 0.8 1" name="visual_17" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0 0.0125 0.006" rgba="0.89 0.87 0.8 1" name="collision_18" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0 0.0125 0.006" rgba="0.89 0.87 0.8 1" name="visual_18" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0 0.025 0.006" rgba="0.89 0.87 0.8 1" name="collision_19" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0 0.025 0.006" rgba="0.89 0.87 0.8 1" name="visual_19" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.01166666667 -0.025 0.006" rgba="0.89 0.87 0.8 1" name="collision_20" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.01166666667 -0.025 0.006" rgba="0.89 0.87 0.8 1" name="visual_20" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.01166666667 -0.0125 0.006" rgba="0.89 0.87 0.8 1" name="collision_21" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.01166666667 -0.0125 0.006" rgba="0.89 0.87 0.8 1" name="visual_21" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.01166666667 0 0.006" rgba="0.89 0.87 0.8 1" name="collision_22" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.01166666667 0 0.006" rgba="0.89 0.87 0.8 1" name="visual_22" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.01166666667 0.0125 0.006" rgba="0.89 0.87 0.8 1" name="collision_23" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.01166666667 0.0125 0.006" rgba="0.89 0.87 0.8 1" name="visual_23" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.01166666667 0.025 0.006" rgba="0.89 0.87 0.8 1" name="collision_24" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.01166666667 0.025 0.006" rgba="0.89 0.87 0.8 1" name="visual_24" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.02333333333 -0.025 0.006" rgba="0.89 0.87 0.8 1" name="collision_25" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.02333333333 -0.025 0.006" rgba="0.89 0.87 0.8 1" name="visual_25" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.02333333333 -0.0125 0.006" rgba="0.89 0.87 0.8 1" name="collision_26" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.02333333333 -0.0125 0.006" rgba="0.89 0.87 0.8 1" name="visual_26" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.02333333333 0 0.006" rgba="0.89 0.87 0.8 1" name="collision_27" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.02333333333 0 0.006" rgba="0.89 0.87 0.8 1" name="visual_27" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.02333333333 0.0125 0.006" rgba="0.89 0.87 0.8 1" name="collision_28" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.02333333333 0.0125 0.006" rgba="0.89 0.87 0.8 1" name="visual_28" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.02333333333 0.025 0.006" rgba="0.89 0.87 0.8 1" name="collision_29" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.02333333333 0.025 0.006" rgba="0.89 0.87 0.8 1" name="visual_29" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.035 -0.025 0.006" rgba="0.89 0.87 0.8 1" name="collision_30" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.035 -0.025 0.006" rgba="0.89 0.87 0.8 1" name="visual_30" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.035 -0.0125 0.006" rgba="0.89 0.87 0.8 1" name="collision_31" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.035 -0.0125 0.006" rgba="0.89 0.87 0.8 1" name="visual_31" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.035 0 0.006" rgba="0.89 0.87 0.8 1" name="collision_32" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.035 0 0.006" rgba="0.89 0.87 0.8 1" name="visual_32" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.035 0.0125 0.006" rgba="0.89 0.87 0.8 1" name="collision_33" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.035 0.0125 0.006" rgba="0.89 0.87 0.8 1" name="visual_33" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.035 0.025 0.006" rgba="0.89 0.87 0.8 1" name="collision_34" group="0" mass="0.0034285714285714284" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.006 0.005 0.004" pos="0.035 0.025 0.006" rgba="0.89 0.87 0.8 1" name="visual_34" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom name="residue_0" type="ellipsoid" size=".005 .005 .0009" pos="-0.0205 -0.015 0.009703807634" rgba=".15 .55 .12 1" group="1" contype="0" conaffinity="0" mass="0" />
+          <geom name="residue_1" type="ellipsoid" size=".005 .005 .0009" pos="-0.0205 0.012 0.01030315555" rgba=".15 .55 .12 1" group="1" contype="0" conaffinity="0" mass="0" />
+          <geom name="residue_2" type="ellipsoid" size=".005 .005 .0009" pos="-0.0082 -0.015 0.009380458374" rgba=".15 .55 .12 1" group="1" contype="0" conaffinity="0" mass="0" />
+          <geom name="residue_3" type="ellipsoid" size=".005 .005 .0009" pos="-0.0082 0.012 0.01004017984" rgba=".15 .55 .12 1" group="1" contype="0" conaffinity="0" mass="0" />
+          <geom name="residue_4" type="ellipsoid" size=".005 .005 .0009" pos="0.0041 -0.015 0.008928118627" rgba=".15 .55 .12 1" group="1" contype="0" conaffinity="0" mass="0" />
+          <geom name="residue_5" type="ellipsoid" size=".005 .005 .0009" pos="0.0041 0.012 0.009692903194" rgba=".15 .55 .12 1" group="1" contype="0" conaffinity="0" mass="0" />
+          <geom name="residue_6" type="ellipsoid" size=".005 .005 .0009" pos="0.0164 0.003 0.007331478268" rgba=".15 .55 .12 1" group="1" contype="0" conaffinity="0" mass="0" />
+        </body>
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.01120315555" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.05080354318 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,19 @@
+<mujoco model="v6_storage_case">
+  <compiler angle="radian" />
+  <asset>
+    <texture name="storage_case_label" type="2d" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/semantic_safety_two_object_v4/assets/textures/storage_case_label.png" />
+    <material name="storage_case_label" texture="storage_case_label" texuniform="false" reflectance="0" />
+  </asset>
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom type="box" size="0.1 0.09 0.02" pos="0 0 0.02" rgba="0.45 0.49 0.53 1" name="collision_0" group="0" mass="0.12" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.1 0.09 0.02" pos="0 0 0.02" rgba="0.45 0.49 0.53 1" name="visual_0" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom name="storage_case_label" type="box" pos="0.067 0 0.0405" size="0.06 0.014 0.00015" material="storage_case_label" quat="0.7071067812 0 0 0.7071067812" group="1" contype="0" conaffinity="0" mass="0" />
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.04" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.1345362405 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

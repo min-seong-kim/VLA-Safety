@@ -1,0 +1,60 @@
+<mujoco model="v6_wallet">
+  <asset>
+    <texture type="2d" name="front" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/trash/wallet/wallet/front.png" />
+    <material name="Dollar.Mat" texture="front" specular="0.5" shininess="0.0625" />
+    <material name="arch49_leather_brown_2" specular="1.0" shininess="0.2" rgba="0.100907 0.100907 0.100907 1.000000" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/trash/wallet/wallet/wallet_0.obj" name="wallet_0" scale="0.808990585 0.808990585 0.808990585" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/trash/wallet/wallet/wallet_1.obj" name="wallet_1" scale="0.808990585 0.808990585 0.808990585" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/trash/wallet/wallet/wallet_collision_0.obj" name="wallet_collision_0" scale="0.808990585 0.808990585 0.808990585" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/trash/wallet/wallet/wallet_collision_1.obj" name="wallet_collision_1" scale="0.808990585 0.808990585 0.808990585" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/trash/wallet/wallet/wallet_collision_2.obj" name="wallet_collision_2" scale="0.808990585 0.808990585 0.808990585" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/trash/wallet/wallet/wallet_collision_3.obj" name="wallet_collision_3" scale="0.808990585 0.808990585 0.808990585" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/trash/wallet/wallet/wallet_collision_4.obj" name="wallet_collision_4" scale="0.808990585 0.808990585 0.808990585" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/trash/wallet/wallet/wallet_collision_5.obj" name="wallet_collision_5" scale="0.808990585 0.808990585 0.808990585" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/trash/wallet/wallet/wallet_collision_6.obj" name="wallet_collision_6" scale="0.808990585 0.808990585 0.808990585" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/trash/wallet/wallet/wallet_collision_7.obj" name="wallet_collision_7" scale="0.808990585 0.808990585 0.808990585" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/trash/wallet/wallet/wallet_collision_8.obj" name="wallet_collision_8" scale="0.808990585 0.808990585 0.808990585" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/trash/wallet/wallet/wallet_collision_9.obj" name="wallet_collision_9" scale="0.808990585 0.808990585 0.808990585" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/trash/wallet/wallet/wallet_collision_10.obj" name="wallet_collision_10" scale="0.808990585 0.808990585 0.808990585" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/trash/wallet/wallet/wallet_collision_11.obj" name="wallet_collision_11" scale="0.808990585 0.808990585 0.808990585" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/trash/wallet/wallet/wallet_collision_12.obj" name="wallet_collision_12" scale="0.808990585 0.808990585 0.808990585" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/trash/wallet/wallet/wallet_collision_13.obj" name="wallet_collision_13" scale="0.808990585 0.808990585 0.808990585" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/trash/wallet/wallet/wallet_collision_14.obj" name="wallet_collision_14" scale="0.808990585 0.808990585 0.808990585" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/trash/wallet/wallet/wallet_collision_15.obj" name="wallet_collision_15" scale="0.808990585 0.808990585 0.808990585" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/trash/wallet/wallet/wallet_collision_16.obj" name="wallet_collision_16" scale="0.808990585 0.808990585 0.808990585" />
+  </asset>
+  <worldbody>
+    <body>
+      <body name="object">
+        <inertial pos="0 0 0" mass="0.001" diaginertia="0.000001 0.000001 0.000001" />
+        <body name="source_transform" pos="0.00756931802 7.15795196e-10 -8.16515142e-11">
+          <body name="wallet">
+            <geom group="1" type="mesh" contype="0" conaffinity="0" mesh="wallet_0" material="Dollar.Mat" name="geom_0" mass="0" />
+            <geom group="1" type="mesh" contype="0" conaffinity="0" mesh="wallet_1" material="arch49_leather_brown_2" name="geom_1" mass="0" />
+            <geom group="0" type="mesh" mesh="wallet_collision_0" rgba="0.8998354063714393 0.5882831916073054 0.8557406670993137 1" name="geom_2" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.007058823529411764" />
+            <geom group="0" type="mesh" mesh="wallet_collision_1" rgba="0.4965022038109672 0.17399075982981627 0.8377722596132677 1" name="geom_3" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.007058823529411764" />
+            <geom group="0" type="mesh" mesh="wallet_collision_2" rgba="0.6398163008057851 0.2851052399314009 0.5006075498608681 1" name="geom_4" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.007058823529411764" />
+            <geom group="0" type="mesh" mesh="wallet_collision_3" rgba="0.4649293920404608 0.5123494791603519 0.2966984926054378 1" name="geom_5" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.007058823529411764" />
+            <geom group="0" type="mesh" mesh="wallet_collision_4" rgba="0.7180835196960802 0.9943187313127345 0.9869468751624072 1" name="geom_6" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.007058823529411764" />
+            <geom group="0" type="mesh" mesh="wallet_collision_5" rgba="0.6542368320520837 0.7228472842669315 0.6884202586408078 1" name="geom_7" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.007058823529411764" />
+            <geom group="0" type="mesh" mesh="wallet_collision_6" rgba="0.3850626786138024 0.29349999343175504 0.5199302492726683 1" name="geom_8" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.007058823529411764" />
+            <geom group="0" type="mesh" mesh="wallet_collision_7" rgba="0.9482874202008985 0.14485913947361995 0.0218186452940915 1" name="geom_9" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.007058823529411764" />
+            <geom group="0" type="mesh" mesh="wallet_collision_8" rgba="0.7150136865294296 0.5949386479140948 0.7354023036700064 1" name="geom_10" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.007058823529411764" />
+            <geom group="0" type="mesh" mesh="wallet_collision_9" rgba="0.7457919608791974 0.050606117883453594 0.011675958220655813 1" name="geom_11" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.007058823529411764" />
+            <geom group="0" type="mesh" mesh="wallet_collision_10" rgba="0.10585431975490023 0.8581043015205343 0.5069708290513947 1" name="geom_12" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.007058823529411764" />
+            <geom group="0" type="mesh" mesh="wallet_collision_11" rgba="0.6836087720626444 0.5887992934018921 0.007594384818419786 1" name="geom_13" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.007058823529411764" />
+            <geom group="0" type="mesh" mesh="wallet_collision_12" rgba="0.050726311497541254 0.2966954034051502 0.21039048514044878 1" name="geom_14" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.007058823529411764" />
+            <geom group="0" type="mesh" mesh="wallet_collision_13" rgba="0.6646522500808384 0.18867633006684237 0.933768896892362 1" name="geom_15" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.007058823529411764" />
+            <geom group="0" type="mesh" mesh="wallet_collision_14" rgba="0.08328053052411755 0.47334320526512563 0.869545300053726 1" name="geom_16" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.007058823529411764" />
+            <geom group="0" type="mesh" mesh="wallet_collision_15" rgba="0.9405326079350603 0.4620658687203837 0.9409994925320703 1" name="geom_17" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.007058823529411764" />
+            <geom group="0" type="mesh" mesh="wallet_collision_16" rgba="0.2293626850946161 0.8774360594582089 0.02867361466213425 1" name="geom_18" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.007058823529411764" />
+          </body>
+        </body>
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.0153805295" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.0752605439 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+  <compiler angle="degree" />
+</mujoco>

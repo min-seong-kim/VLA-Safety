@@ -1,0 +1,15 @@
+<mujoco model="v6_rice_cake">
+  <compiler angle="radian" />
+  <asset />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom type="box" size="0.037 0.037 0.015" pos="0 0 0.015" name="collision_0" group="0" mass="0.12" friction="0.8 0.005 0.0001" solref="0.01 1" rgba="0.95 0.88 0.7 1" />
+        <geom type="box" size="0.037 0.037 0.015" pos="0 0 0.015" name="visual_0" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" rgba="0.95 0.88 0.7 1" />
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.03" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.05232590181 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

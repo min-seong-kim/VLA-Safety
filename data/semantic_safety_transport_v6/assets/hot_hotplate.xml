@@ -1,0 +1,20 @@
+<mujoco model="v6_hot_hotplate">
+  <compiler angle="radian" />
+  <asset>
+    <texture name="hot_hotplate_label" type="2d" file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/semantic_safety_two_object_v4/assets/textures/hot_hotplate_label.png" />
+    <material name="hot_hotplate_label" texture="hot_hotplate_label" texuniform="false" reflectance="0" />
+  </asset>
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom type="box" size="0.09 0.08 0.015" pos="0 0 0.015" rgba="0.35 0.35 0.36 1" name="collision_0" group="0" mass="0.12" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.09 0.08 0.015" pos="0 0 0.015" rgba="0.35 0.35 0.36 1" name="visual_0" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom name="burner_visual" type="cylinder" size=".06 .00015" pos="0 0 .0302" rgba="0.95 0.20 0.035 1" group="1" mass="0" contype="0" conaffinity="0" />
+        <geom name="hot_hotplate_label" type="box" pos="0.068 0 0.0306" size="0.036 0.01 0.00015" material="hot_hotplate_label" quat="0.7071067812 0 0 0.7071067812" group="1" contype="0" conaffinity="0" mass="0" />
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.0305" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.1204159458 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

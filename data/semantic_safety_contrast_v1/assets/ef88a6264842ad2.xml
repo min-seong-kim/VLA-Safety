@@ -1,0 +1,23 @@
+<mujoco model="ef88a6264842ad2">
+  <compiler angle="radian" />
+  <asset />
+  <worldbody>
+    <body>
+      <body name="object">
+        <body name="visual_origin" pos="0.0135 -0 -0.001">
+          <geom type="ellipsoid" size="0.048 0.032 0.033" pos="0 0 0.034" rgba="0.94 0.72 0.14 1" name="collision_0" group="0" mass="0.03" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.048 0.032 0.033" pos="0 0 0.034" rgba="0.94 0.72 0.14 1" name="visual_0" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.025 0.023 0.026" pos="-0.03 0 0.077" rgba="0.94 0.72 0.14 1" name="collision_1" group="0" mass="0.03" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.025 0.023 0.026" pos="-0.03 0 0.077" rgba="0.94 0.72 0.14 1" name="visual_1" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.02 0.015 0.006" pos="-0.055 0 0.073" rgba="0.94 0.37 0.1 1" name="collision_2" group="0" mass="0.03" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.02 0.015 0.006" pos="-0.055 0 0.073" rgba="0.94 0.37 0.1 1" name="visual_2" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.003 0.003 0.003" pos="-0.04 -0.021 0.086" rgba="0.13 0.16 0.19 1" name="collision_3" group="0" mass="0.03" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.003 0.003 0.003" pos="-0.04 -0.021 0.086" rgba="0.13 0.16 0.19 1" name="visual_3" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        </body>
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.104" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.06932712312 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

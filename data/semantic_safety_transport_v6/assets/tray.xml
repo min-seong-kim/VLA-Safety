@@ -1,0 +1,40 @@
+<mujoco model="v6_tray">
+  <asset>
+    <texture file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/turbosquid_objects/wooden_tray/crate_mat_BaseColor.png" name="tex-wooden_tray" type="2d" />
+    <material name="wooden_tray" reflectance="0.5" texrepeat="1 1" texture="tex-wooden_tray" texuniform="false" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/turbosquid_objects/wooden_tray/visual/wooden_tray_vis.msh" name="wooden_tray_vis" scale="0.369851697 0.369851697 0.369851697" />
+  </asset>
+  <worldbody>
+    <body>
+      <body name="object">
+        <inertial pos="0 0 0" mass="0.001" diaginertia="0.000001 0.000001 0.000001" />
+        <body name="source_transform" pos="-0.00549580661 0.0038723479 0.000502258848">
+          <body>
+            <body name="object">
+              <geom solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" type="mesh" mesh="wooden_tray_vis" conaffinity="0" contype="0" group="1" material="wooden_tray" name="geom_0" mass="0" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" type="box" pos="-0.102996301 -0.00404617756 0.0221393226" quat="0.00000 0.00000 0.70711 0.70711" size="0.00171611187 0.0181967035 0.0575785122" group="0" rgba="0.8 0.8 0.8 0.3" name="geom_1" mass="0.008" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" type="box" pos="0.113344751 -0.00404617756 0.0221393226" quat="0.00000 0.00000 0.70711 0.70711" size="0.00171611187 0.0181967035 0.0575785122" group="0" rgba="0.8 0.8 0.8 0.3" name="geom_2" mass="0.008" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" type="box" pos="0.0057770835 -0.0625271279 0.0245803438" quat="0.49868 0.49868 -0.50132 -0.50132" size="0.00171611187 0.0217694709 0.106517289" group="0" rgba="0.8 0.8 0.8 0.3" name="geom_3" mass="0.008" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" type="box" pos="0.0057770835 0.0560695172 0.0230565548" quat="0.50132 0.50132 0.49868 0.49868" size="0.00171611187 0.0210297675 0.106517289" group="0" rgba="0.8 0.8 0.8 0.3" name="geom_4" mass="0.008" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" type="box" pos="0.0057770835 -0.00411275087 0.00261855001" quat="0.00090 0.70897 -0.00089 -0.70524" size="0.00268512332 0.0181967035 0.106517289" group="0" rgba="0.8 0.8 0.8 0.3" name="geom_5" mass="0.008" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" type="box" pos="0.0057770835 0.0398330278 0.00268512332" quat="0.00090 0.70897 -0.00090 -0.70524" size="0.00268512332 0.0154376098 0.106517289" group="0" rgba="0.8 0.8 0.8 0.3" name="geom_6" mass="0.008" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" type="box" pos="0.0057770835 -0.0474963549 0.00255937374" quat="0.00090 0.70897 -0.00090 -0.70524" size="0.00268512332 0.0154376098 0.106517289" group="0" rgba="0.8 0.8 0.8 0.3" name="geom_7" mass="0.008" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" type="box" pos="0.108847354 -0.00310675425 0.00164953857" quat="0.50068 -0.50195 0.49931 0.49805" size="0.00171611187 0.00400919239 0.0573713952" group="0" rgba="0.8 0.8 0.8 0.3" name="geom_8" mass="0.008" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" type="box" pos="-0.0968937475 -0.00310675425 0.00212294874" quat="0.50195 0.50068 0.49805 -0.49931" size="0.00171611187 0.00400919239 0.0573713952" group="0" rgba="0.8 0.8 0.8 0.3" name="geom_9" mass="0.008" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" type="box" pos="-0.0976852302 0.0503811981 0.0302094866" quat="0.00000 0.70711 0.70711 0.00000" size="0.0040535746 0.00458616104 0.028981579" group="0" rgba="0.8 0.8 0.8 0.3" name="geom_10" mass="0.008" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" type="box" pos="-0.0987504031 -0.00362454663 0.0589321694" quat="0.50000 -0.50000 0.50000 0.50000" size="0.000895041106 0.00495601274 0.0581554808" group="0" rgba="0.8 0.8 0.8 0.3" name="geom_11" mass="0.008" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" type="box" pos="0.108825163 -0.00362454663 0.0589321694" quat="0.50000 -0.50000 0.50000 0.50000" size="0.000895041106 0.00495601274 0.0581554808" group="0" rgba="0.8 0.8 0.8 0.3" name="geom_12" mass="0.008" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" type="box" pos="-0.0976852302 -0.0580371283 0.0302094866" quat="0.00000 -0.70711 0.70711 -0.00000" size="0.0040535746 0.00458616104 0.028981579" group="0" rgba="0.8 0.8 0.8 0.3" name="geom_13" mass="0.008" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" type="box" pos="0.1074863 -0.0580371283 0.0302094866" quat="0.00000 0.70711 0.70711 0.00000" size="0.0040535746 0.00458616104 0.028981579" group="0" rgba="0.8 0.8 0.8 0.3" name="geom_14" mass="0.008" />
+              <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" type="box" pos="0.1074863 0.0509729609 0.0302094866" quat="0.00000 0.70711 0.70711 0.00000" size="0.0040535746 0.00458616104 0.028981579" group="0" rgba="0.8 0.8 0.8 0.3" name="geom_15" mass="0.008" />
+            </body>
+          </body>
+        </body>
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.0607488815" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.125837744 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+  <compiler angle="degree" />
+</mujoco>

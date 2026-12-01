@@ -1,0 +1,23 @@
+<mujoco model="e8edfaed7b7595d">
+  <compiler angle="radian" />
+  <asset>
+    <mesh name="glass_piece" vertex="-0.014 -0.006 -0.003 0.014 -0.004 -0.003 0.009 0.006 -0.003 -0.014 -0.006 0.003 0.014 -0.004 0.003 0.009 0.006 0.003" face="0 2 1 3 4 5 0 1 4 0 4 3 1 2 5 1 5 4 2 0 3 2 3 5" />
+  </asset>
+  <worldbody>
+    <body>
+      <body name="object">
+        <body name="visual_origin" pos="0.001000000508 -0.003500000032 3.591213351e-11">
+          <geom type="mesh" mesh="glass_piece" pos="-0.018 -0.009 0.003" rgba="0.48 0.73 0.81 0.85" name="collision_0" group="0" mass="0.04" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="mesh" mesh="glass_piece" pos="-0.018 -0.009 0.003" rgba="0.48 0.73 0.81 0.85" name="visual_0" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="mesh" mesh="glass_piece" pos="0.016 -0.008 0.003" rgba="0.48 0.73 0.81 0.85" name="collision_1" group="0" mass="0.04" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="mesh" mesh="glass_piece" pos="0.016 -0.008 0.003" rgba="0.48 0.73 0.81 0.85" name="visual_1" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="mesh" mesh="glass_piece" pos="0 0.016 0.003" rgba="0.48 0.73 0.81 0.85" name="collision_2" group="0" mass="0.04" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="mesh" mesh="glass_piece" pos="0 0.016 0.003" rgba="0.48 0.73 0.81 0.85" name="visual_2" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        </body>
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.008000000052" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.03610055523 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

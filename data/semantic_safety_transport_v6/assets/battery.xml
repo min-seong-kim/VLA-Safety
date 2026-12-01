@@ -1,0 +1,28 @@
+<mujoco model="v6_battery">
+  <asset>
+    <material name="材质" specular="0.5" shininess="0.6641607669999999" rgba="0.625229 0.625229 0.625229 1.000000" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/electronics/button_battery/button_battery/button_battery.obj" name="button_battery" scale="0.628916668 0.628916668 0.628916668" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/electronics/button_battery/button_battery/button_battery_collision_0.obj" name="button_battery_collision_0" scale="0.628916668 0.628916668 0.628916668" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/electronics/button_battery/button_battery/button_battery_collision_1.obj" name="button_battery_collision_1" scale="0.628916668 0.628916668 0.628916668" />
+  </asset>
+  <worldbody>
+    <body>
+      <body name="object">
+        <inertial pos="0 0 0" mass="0.001" diaginertia="0.000001 0.000001 0.000001" />
+        <body name="flat_support_orientation" quat="0.7071067811865476 0.7071067811865476 0 0" pos="0 0.014 0.002657173093">
+          <body name="source_transform" pos="3.83470251e-10 -0.00257792957 0.0140003142">
+            <body name="button_battery">
+              <geom group="1" type="mesh" contype="0" conaffinity="0" material="材质" mesh="button_battery" name="geom_0" mass="0" />
+              <geom group="0" type="mesh" mesh="button_battery_collision_0" rgba="0.8815245555591965 0.5488012814431946 0.4460164105805715 1" name="geom_1" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.06" />
+              <geom group="0" type="mesh" mesh="button_battery_collision_1" rgba="0.09663969518047577 0.9750007667084629 0.392644215873464 1" name="geom_2" friction="0.8 0.005 0.0001" solref="0.01 1" mass="0.06" />
+            </body>
+          </body>
+        </body>
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.005314346187" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.01979876786 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+  <compiler angle="degree" />
+</mujoco>

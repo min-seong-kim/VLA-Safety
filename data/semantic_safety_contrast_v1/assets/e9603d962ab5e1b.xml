@@ -1,0 +1,21 @@
+<mujoco model="e9603d962ab5e1b">
+  <compiler angle="radian" />
+  <asset />
+  <worldbody>
+    <body>
+      <body name="object">
+        <body name="visual_origin" pos="0.004 -0 -0.004">
+          <geom type="capsule" size="0.009" fromto="-0.08 0 0.014 0.04 0 0.014" rgba="0.56 0.59 0.62 1" name="collision_0" group="0" mass="0.04" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="capsule" size="0.009" fromto="-0.08 0 0.014 0.04 0 0.014" rgba="0.56 0.59 0.62 1" name="visual_0" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="box" size="0.02 0.025 0.009" pos="0.055 0 0.014" rgba="0.56 0.59 0.62 1" name="collision_1" group="0" mass="0.04" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="box" size="0.02 0.025 0.009" pos="0.055 0 0.014" rgba="0.56 0.59 0.62 1" name="visual_1" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="box" size="0.012 0.015 0.01" pos="0.069 0 0.014" rgba="0.13 0.16 0.19 1" name="collision_2" group="0" mass="0.04" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="box" size="0.012 0.015 0.01" pos="0.069 0 0.014" rgba="0.13 0.16 0.19 1" name="visual_2" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        </body>
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.022" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.08860022573 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

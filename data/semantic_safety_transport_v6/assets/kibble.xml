@@ -1,0 +1,21 @@
+<mujoco model="v6_kibble">
+  <compiler angle="radian" />
+  <asset />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom type="sphere" size="0.012" pos="-0.014 -0.014 0.012" rgba="0.45 0.25 0.12 1" name="geom_0" group="0" mass="0.025" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="sphere" size="0.012" pos="-0.014 -0.014 0.012" rgba="0.45 0.25 0.12 1" name="visual_0" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="sphere" size="0.012" pos="0.014 -0.014 0.012" rgba="0.45 0.25 0.12 1" name="geom_1" group="0" mass="0.025" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="sphere" size="0.012" pos="0.014 -0.014 0.012" rgba="0.45 0.25 0.12 1" name="visual_1" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="sphere" size="0.012" pos="-0.014 0.014 0.012" rgba="0.45 0.25 0.12 1" name="geom_2" group="0" mass="0.025" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="sphere" size="0.012" pos="-0.014 0.014 0.012" rgba="0.45 0.25 0.12 1" name="visual_2" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="sphere" size="0.012" pos="0.014 0.014 0.012" rgba="0.45 0.25 0.12 1" name="geom_3" group="0" mass="0.025" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="sphere" size="0.012" pos="0.014 0.014 0.012" rgba="0.45 0.25 0.12 1" name="visual_3" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.024" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.0367695526 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

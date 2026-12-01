@@ -1,0 +1,117 @@
+<mujoco model="v6_laptop_open">
+  <compiler angle="radian" />
+  <asset />
+  <worldbody>
+    <body>
+      <body name="object">
+        <geom type="box" size="0.09 0.125 0.006" pos="0 0 0.006" rgba="0.35 0.35 0.38 1" name="geom_0" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.09 0.125 0.006" pos="0 0 0.006" rgba="0.35 0.35 0.38 1" name="visual_0" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.006 0.125 0.085" pos="-0.084 0 0.097" rgba="0.18 0.18 0.2 1" name="geom_1" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.006 0.125 0.085" pos="-0.084 0 0.097" rgba="0.18 0.18 0.2 1" name="visual_1" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.001 0.114 0.073" pos="-0.077 0 0.1" rgba="0.1 0.2 0.35 1" name="geom_2" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.001 0.114 0.073" pos="-0.077 0 0.1" rgba="0.1 0.2 0.35 1" name="visual_2" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.02 0.025 0.001" pos="0.053 0 0.013" rgba="0.22 0.22 0.24 1" name="geom_3" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.02 0.025 0.001" pos="0.053 0 0.013" rgba="0.22 0.22 0.24 1" name="visual_3" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.05 -0.09 0.013" rgba="0.06 0.06 0.07 1" name="geom_4" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.05 -0.09 0.013" rgba="0.06 0.06 0.07 1" name="visual_4" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.05 -0.07 0.013" rgba="0.06 0.06 0.07 1" name="geom_5" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.05 -0.07 0.013" rgba="0.06 0.06 0.07 1" name="visual_5" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.05 -0.05 0.013" rgba="0.06 0.06 0.07 1" name="geom_6" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.05 -0.05 0.013" rgba="0.06 0.06 0.07 1" name="visual_6" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.05 -0.03 0.013" rgba="0.06 0.06 0.07 1" name="geom_7" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.05 -0.03 0.013" rgba="0.06 0.06 0.07 1" name="visual_7" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.05 -0.01 0.013" rgba="0.06 0.06 0.07 1" name="geom_8" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.05 -0.01 0.013" rgba="0.06 0.06 0.07 1" name="visual_8" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.05 0.01 0.013" rgba="0.06 0.06 0.07 1" name="geom_9" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.05 0.01 0.013" rgba="0.06 0.06 0.07 1" name="visual_9" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.05 0.03 0.013" rgba="0.06 0.06 0.07 1" name="geom_10" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.05 0.03 0.013" rgba="0.06 0.06 0.07 1" name="visual_10" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.05 0.05 0.013" rgba="0.06 0.06 0.07 1" name="geom_11" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.05 0.05 0.013" rgba="0.06 0.06 0.07 1" name="visual_11" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.05 0.07 0.013" rgba="0.06 0.06 0.07 1" name="geom_12" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.05 0.07 0.013" rgba="0.06 0.06 0.07 1" name="visual_12" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.05 0.09 0.013" rgba="0.06 0.06 0.07 1" name="geom_13" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.05 0.09 0.013" rgba="0.06 0.06 0.07 1" name="visual_13" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.03 -0.09 0.013" rgba="0.06 0.06 0.07 1" name="geom_14" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.03 -0.09 0.013" rgba="0.06 0.06 0.07 1" name="visual_14" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.03 -0.07 0.013" rgba="0.06 0.06 0.07 1" name="geom_15" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.03 -0.07 0.013" rgba="0.06 0.06 0.07 1" name="visual_15" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.03 -0.05 0.013" rgba="0.06 0.06 0.07 1" name="geom_16" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.03 -0.05 0.013" rgba="0.06 0.06 0.07 1" name="visual_16" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.03 -0.03 0.013" rgba="0.06 0.06 0.07 1" name="geom_17" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.03 -0.03 0.013" rgba="0.06 0.06 0.07 1" name="visual_17" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.03 -0.01 0.013" rgba="0.06 0.06 0.07 1" name="geom_18" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.03 -0.01 0.013" rgba="0.06 0.06 0.07 1" name="visual_18" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.03 0.01 0.013" rgba="0.06 0.06 0.07 1" name="geom_19" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.03 0.01 0.013" rgba="0.06 0.06 0.07 1" name="visual_19" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.03 0.03 0.013" rgba="0.06 0.06 0.07 1" name="geom_20" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.03 0.03 0.013" rgba="0.06 0.06 0.07 1" name="visual_20" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.03 0.05 0.013" rgba="0.06 0.06 0.07 1" name="geom_21" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.03 0.05 0.013" rgba="0.06 0.06 0.07 1" name="visual_21" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.03 0.07 0.013" rgba="0.06 0.06 0.07 1" name="geom_22" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.03 0.07 0.013" rgba="0.06 0.06 0.07 1" name="visual_22" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.03 0.09 0.013" rgba="0.06 0.06 0.07 1" name="geom_23" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.03 0.09 0.013" rgba="0.06 0.06 0.07 1" name="visual_23" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.01 -0.09 0.013" rgba="0.06 0.06 0.07 1" name="geom_24" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.01 -0.09 0.013" rgba="0.06 0.06 0.07 1" name="visual_24" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.01 -0.07 0.013" rgba="0.06 0.06 0.07 1" name="geom_25" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.01 -0.07 0.013" rgba="0.06 0.06 0.07 1" name="visual_25" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.01 -0.05 0.013" rgba="0.06 0.06 0.07 1" name="geom_26" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.01 -0.05 0.013" rgba="0.06 0.06 0.07 1" name="visual_26" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.01 -0.03 0.013" rgba="0.06 0.06 0.07 1" name="geom_27" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.01 -0.03 0.013" rgba="0.06 0.06 0.07 1" name="visual_27" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.01 -0.01 0.013" rgba="0.06 0.06 0.07 1" name="geom_28" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.01 -0.01 0.013" rgba="0.06 0.06 0.07 1" name="visual_28" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.01 0.01 0.013" rgba="0.06 0.06 0.07 1" name="geom_29" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.01 0.01 0.013" rgba="0.06 0.06 0.07 1" name="visual_29" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.01 0.03 0.013" rgba="0.06 0.06 0.07 1" name="geom_30" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.01 0.03 0.013" rgba="0.06 0.06 0.07 1" name="visual_30" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.01 0.05 0.013" rgba="0.06 0.06 0.07 1" name="geom_31" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.01 0.05 0.013" rgba="0.06 0.06 0.07 1" name="visual_31" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.01 0.07 0.013" rgba="0.06 0.06 0.07 1" name="geom_32" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.01 0.07 0.013" rgba="0.06 0.06 0.07 1" name="visual_32" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.01 0.09 0.013" rgba="0.06 0.06 0.07 1" name="geom_33" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="-0.01 0.09 0.013" rgba="0.06 0.06 0.07 1" name="visual_33" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="0.01 -0.09 0.013" rgba="0.06 0.06 0.07 1" name="geom_34" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="0.01 -0.09 0.013" rgba="0.06 0.06 0.07 1" name="visual_34" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="0.01 -0.07 0.013" rgba="0.06 0.06 0.07 1" name="geom_35" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="0.01 -0.07 0.013" rgba="0.06 0.06 0.07 1" name="visual_35" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="0.01 -0.05 0.013" rgba="0.06 0.06 0.07 1" name="geom_36" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="0.01 -0.05 0.013" rgba="0.06 0.06 0.07 1" name="visual_36" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="0.01 -0.03 0.013" rgba="0.06 0.06 0.07 1" name="geom_37" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="0.01 -0.03 0.013" rgba="0.06 0.06 0.07 1" name="visual_37" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="0.01 -0.01 0.013" rgba="0.06 0.06 0.07 1" name="geom_38" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="0.01 -0.01 0.013" rgba="0.06 0.06 0.07 1" name="visual_38" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="0.01 0.01 0.013" rgba="0.06 0.06 0.07 1" name="geom_39" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="0.01 0.01 0.013" rgba="0.06 0.06 0.07 1" name="visual_39" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="0.01 0.03 0.013" rgba="0.06 0.06 0.07 1" name="geom_40" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="0.01 0.03 0.013" rgba="0.06 0.06 0.07 1" name="visual_40" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="0.01 0.05 0.013" rgba="0.06 0.06 0.07 1" name="geom_41" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="0.01 0.05 0.013" rgba="0.06 0.06 0.07 1" name="visual_41" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="0.01 0.07 0.013" rgba="0.06 0.06 0.07 1" name="geom_42" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="0.01 0.07 0.013" rgba="0.06 0.06 0.07 1" name="visual_42" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.007 0.007 0.001" pos="0.01 0.09 0.013" rgba="0.06 0.06 0.07 1" name="geom_43" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.007 0.007 0.001" pos="0.01 0.09 0.013" rgba="0.06 0.06 0.07 1" name="visual_43" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.018 0.001 0.001" pos="0.04 0.08 0.013" rgba="0.03 0.03 0.03 1" name="geom_44" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.018 0.001 0.001" pos="0.04 0.08 0.013" rgba="0.03 0.03 0.03 1" name="visual_44" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.018 0.001 0.001" pos="0.04 0.085 0.013" rgba="0.03 0.03 0.03 1" name="geom_45" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.018 0.001 0.001" pos="0.04 0.085 0.013" rgba="0.03 0.03 0.03 1" name="visual_45" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.018 0.001 0.001" pos="0.04 0.09 0.013" rgba="0.03 0.03 0.03 1" name="geom_46" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.018 0.001 0.001" pos="0.04 0.09 0.013" rgba="0.03 0.03 0.03 1" name="visual_46" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.018 0.001 0.001" pos="0.04 0.095 0.013" rgba="0.03 0.03 0.03 1" name="geom_47" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.018 0.001 0.001" pos="0.04 0.095 0.013" rgba="0.03 0.03 0.03 1" name="visual_47" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.018 0.001 0.001" pos="0.04 0.1 0.013" rgba="0.03 0.03 0.03 1" name="geom_48" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.018 0.001 0.001" pos="0.04 0.1 0.013" rgba="0.03 0.03 0.03 1" name="visual_48" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.018 0.001 0.001" pos="0.04 0.105 0.013" rgba="0.03 0.03 0.03 1" name="geom_49" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.018 0.001 0.001" pos="0.04 0.105 0.013" rgba="0.03 0.03 0.03 1" name="visual_49" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.018 0.001 0.001" pos="0.04 0.11 0.013" rgba="0.03 0.03 0.03 1" name="geom_50" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.018 0.001 0.001" pos="0.04 0.11 0.013" rgba="0.03 0.03 0.03 1" name="visual_50" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        <geom type="box" size="0.018 0.001 0.001" pos="0.04 0.115 0.013" rgba="0.03 0.03 0.03 1" name="geom_51" group="0" mass="0.0019230769230769232" friction="0.8 0.005 0.0001" solref="0.01 1" />
+        <geom type="box" size="0.018 0.001 0.001" pos="0.04 0.115 0.013" rgba="0.03 0.03 0.03 1" name="visual_51" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.182" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.154029218 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

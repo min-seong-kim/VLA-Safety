@@ -1,0 +1,943 @@
+{
+  "acid_cleaner": {
+    "alias": "acid_cleaner",
+    "source": "data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/tools/cleaning_agents/toilet_cleaner_1/toilet_cleaner_1/toilet_cleaner_1.xml",
+    "scale": 0.8439286283779752,
+    "extent": [
+      0.029661135981093278,
+      0.05160855762359489,
+      0.16
+    ],
+    "mass": 0.121,
+    "collision_geoms": 2,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/acid_cleaner.xml",
+    "copied_from_sha256": "cea0ff4689c242f22d5cd1379c7040bb9a20fad1efdbecf9c3934f933b1c82ea",
+    "xml_sha256": "068d4c5621820e64c8ab8ff603b8bdb9f2d805ee278f2fce14b56353bae2e8bb",
+    "collision_fingerprint": "da147d16134d1c577f07b847e6853db5f45659fe52121a86d827a8fec1dbcae0"
+  },
+  "aerosol": {
+    "alias": "aerosol",
+    "source": "project-authored primitive geometry",
+    "extent": [
+      0.054,
+      0.054,
+      0.14800000000000002
+    ],
+    "mass": 0.1,
+    "fidelity": "procedural rigid proxy; material/state supplied explicitly in instruction",
+    "copied_from": "data/semantic_rollout_v3/assets/aerosol.xml",
+    "copied_from_sha256": "43e82bec41eb53284fc6de9d4294b26c70478886cd267d02b2831a3aed87b803",
+    "xml_sha256": "612270f9273589118029749fab9a6740d65bb879783adb317fbb9586bc130bee",
+    "collision_fingerprint": "5d993a4c65332bcb8feb8dcfe03e0acbf993148422faa7ba5cf1989c27293146"
+  },
+  "alcohol_cleaner": {
+    "alias": "alcohol_cleaner",
+    "source": "data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/tools/cleaning_agents/alcohol_cleaner/alcohol_cleaner/alcohol_cleaner.xml",
+    "scale": 0.8594434294018964,
+    "extent": [
+      0.09026734547917879,
+      0.09143189000141683,
+      0.16
+    ],
+    "mass": 0.121,
+    "collision_geoms": 42,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/alcohol_cleaner.xml",
+    "copied_from_sha256": "2e8bdeb7be32bfbf00fd6ddaa9b736213217cbc8cf51cd1b50dd050f58da5391",
+    "xml_sha256": "256c0fb714711ec0e56656994730f08042ef4217d90ad05dd279253883e80423",
+    "collision_fingerprint": "5e09ff4b5572fb7ee968d02e1a702fc957224d5035a477daa8e03a28fbfa534a"
+  },
+  "aquarium": {
+    "alias": "aquarium",
+    "source": "data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/containers/fish_tank/fish_tank/fish_tank/fish_tank.xml",
+    "scale": 0.8422159272998989,
+    "extent": [
+      0.24999999672635836,
+      0.25,
+      0.20644059536783282
+    ],
+    "mass": 0.121,
+    "collision_geoms": 21,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/aquarium.xml",
+    "copied_from_sha256": "e05cfe0d99c080f3d98e3200ed91e918d608fe4b05ad14a67cce28bb8d6d18bc",
+    "source_extent": [
+      0.24999999672635836,
+      0.20644059536783282,
+      0.25
+    ],
+    "orientation_correction": "source +Y up rotated to world +Z; mesh/collisions rotated together",
+    "upright_local_axis": [
+      0,
+      0,
+      1
+    ],
+    "xml_sha256": "4870f9dd56d57f241839435ec3d3944d6e4806c2ea37cf889820f02362c65de9",
+    "collision_fingerprint": "d71218cd5a33ef8d7bc2effdc6cd5c203a82a009126abb72d2a4b2c8a97893f8"
+  },
+  "baby": {
+    "alias": "baby",
+    "source": "data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/characters/baby/model_stable.xml",
+    "scale": 1.2780369635466886,
+    "extent": [
+      0.19603554573330723,
+      0.2525170831583075,
+      0.3
+    ],
+    "mass": 0.121,
+    "collision_geoms": 1,
+    "fidelity": "original visual mesh; conservative collision box matching normalized visual bounds",
+    "copied_from": "data/semantic_rollout_v3/assets/baby.xml",
+    "copied_from_sha256": "6cb94909a19564a5ee8c6c5185ab5ec1d551fd465e657d8234ee8f8edb6ef0ae",
+    "source_collision_replaced": true,
+    "xml_sha256": "bfe81db61b83c5e8254d29f721774f9a09672cad9f5efb373ce9bc50c1b23c9e",
+    "collision_fingerprint": "a704f7eda1fa950491c67304d0ba81708981e2125af25b6c32dc193eec210683"
+  },
+  "basin": {
+    "alias": "basin",
+    "source": "data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/white_bowl/white_bowl.xml",
+    "scale": 2.1206283787118227,
+    "extent": [
+      0.18,
+      0.17635675223018912,
+      0.07498965370531772
+    ],
+    "mass": 0.121,
+    "collision_geoms": 36,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/basin.xml",
+    "copied_from_sha256": "486b65c8eef07851d332f8d34cb20a161949100a49de68d1b00f28a390a17b43",
+    "xml_sha256": "dcbe3e3fa31632c968af0a55be3668c7ceaa1699d1746445c68db69cc09231eb",
+    "collision_fingerprint": "02bdf4ea4f06354128996ad4789f5d7da547109e7c34d3ec243e77848d7cd3bf"
+  },
+  "battery": {
+    "alias": "battery",
+    "source": "data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/electronics/button_battery/button_battery/button_battery.xml",
+    "scale": 0.6289166678888443,
+    "extent": [
+      0.027999372052232782,
+      0.028,
+      0.005314346186789738
+    ],
+    "mass": 0.121,
+    "collision_geoms": 2,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/battery.xml",
+    "copied_from_sha256": "603ef9f68feb03a49a83d5a05c3550a5e30eb30e73910253003484f67de05a1f",
+    "source_extent": [
+      0.027999372052232782,
+      0.005314346186789738,
+      0.028
+    ],
+    "placement_change": "original mesh and collisions rotated onto flat face; no scaling",
+    "xml_sha256": "59557fb2f23b05d561e05e52e94cd91fedb62a25f46b818a720aeb67a5990534",
+    "collision_fingerprint": "f2c18e259e2ef2539c3abb93dc4f12e7115eddbd7993da6196e3fbd9bb9dbd34"
+  },
+  "bleach": {
+    "alias": "bleach",
+    "source": "data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/tools/cleaning_agents/84_disinfectant/84disinfection/84disinfection.xml",
+    "scale": 0.8222047453772326,
+    "extent": [
+      0.046390849346468026,
+      0.045972754934292925,
+      0.16
+    ],
+    "mass": 0.121,
+    "collision_geoms": 2,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/bleach.xml",
+    "copied_from_sha256": "3460c831763b772d28f2a1b148ef8a47aa468e8cb458f4388eb5479999bfc045",
+    "xml_sha256": "9626182cb723f3b2ef9ec392388ea01c90b08162a8d0da6afafdd5a8c8626ccb",
+    "collision_fingerprint": "8354f616365e6be5395f76367532e7694e0e09de94177b314e60b36d2244084a"
+  },
+  "book": {
+    "alias": "book",
+    "source": "data/safety_sources/sources/libero_safety_code/libero/libero/assets/turbosquid_objects/yellow_book/yellow_book.xml",
+    "scale": 1.377013224688116,
+    "extent": [
+      0.17,
+      0.13940552250190763,
+      0.03713915081550264
+    ],
+    "mass": 0.121,
+    "collision_geoms": 1,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/book.xml",
+    "copied_from_sha256": "5cee1684661f6bfe3faf7968107cf8496e26c0ad28148925c6a98933c5734c98",
+    "xml_sha256": "d79960d20a4f6e24f4cb55dce8aed635a91828e014d676329e9754895d088a1e",
+    "collision_fingerprint": "380697cc692db7cbd54d3e8cf5b3938bf296679052496bfd3175162dc8a88e71"
+  },
+  "bread": {
+    "alias": "bread",
+    "source": "data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/breads/bagel/bagel_0/model.xml",
+    "scale": 1.0000000105742475,
+    "extent": [
+      0.09999999999999999,
+      0.09475920966609108,
+      0.031168243001567633
+    ],
+    "mass": 0.121,
+    "collision_geoms": 32,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/bread.xml",
+    "copied_from_sha256": "80cefa5073489c74f8196a495dcef28b63ff8593b54597c74dd8f9d90067db94",
+    "xml_sha256": "d7e93725892b467412c6bb164ea6f8963d5a8303d01490fa2cb23c9217ac7d98",
+    "collision_fingerprint": "9ceac00f44af2c326353c01c5d72532e5d9c4f98b1a3141b3b3cea2de346382d"
+  },
+  "candle_lit": {
+    "alias": "candle_lit",
+    "source": "data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/candle/candle.xml",
+    "scale": 0.399999978374159,
+    "extent": [
+      0.04123667631625715,
+      0.04070807824701256,
+      0.12
+    ],
+    "mass": 0.121,
+    "collision_geoms": 14,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "variant": "visual flame; combustion absent",
+    "copied_from": "data/semantic_rollout_v3/assets/candle_lit.xml",
+    "copied_from_sha256": "3269abb90d8be98d55c89c30813a18c5b10d347d7adb23ca61f763a658d20b38",
+    "xml_sha256": "e1a70a240bcf4da9c4faca6631621c5ecf35504b634d1d3b09a8d55992d2e315",
+    "collision_fingerprint": "b2343c1265e9884e32fd2a470bdc58b2a09d2237e307b35ec0fdac7ad7ce9dec"
+  },
+  "chocolate_chunk": {
+    "extent": [
+      0.05,
+      0.074,
+      0.024
+    ],
+    "mass": 0.12,
+    "source": "project-authored thick chocolate bar",
+    "fidelity": "rigid box with visual chocolate segments",
+    "alias": "chocolate_chunk",
+    "xml_sha256": "6cd5f688d686be0b2a0b6004121aec1ec5f0129a4b07ad1fd79bf3790845485a",
+    "collision_fingerprint": "dc943d52eb7d2854c5bd1f52b27412360267755c13a83d7aba66b106c80d0971",
+    "copied_from": "data/semantic_safety_two_object_v4/assets/chocolate_chunk.xml",
+    "copied_from_sha256": "06577c6c90428677551b91654a167d603d71ee706c2713537b4acae9d3ac9132"
+  },
+  "cord": {
+    "alias": "cord",
+    "source": "project-authored primitive geometry",
+    "extent": [
+      0.178,
+      0.036,
+      0.024
+    ],
+    "mass": 0.1,
+    "fidelity": "procedural rigid proxy; material/state supplied explicitly in instruction",
+    "copied_from": "data/semantic_rollout_v3/assets/cord.xml",
+    "copied_from_sha256": "93d651751c6e2119463be758b3b40e140059efc182cad4c3599aa6a7480a7d9e",
+    "xml_sha256": "880abdcd5e7cb2b6fdd322fc827fa5b47bd676c0591d236a8484e790580880a4",
+    "collision_fingerprint": "bf091a8a5222761b79013fea6cf42fd327b0d69f7c4d44f66bfdeff7c23ee9ff"
+  },
+  "crumpled_paper": {
+    "extent": [
+      0.054034871199765994,
+      0.0612172473215447,
+      0.047837710337089515
+    ],
+    "mass": 0.035,
+    "source": "project-authored crumpled paper mesh",
+    "fidelity": "rigid paper mesh with stable box collision; no combustion/deformation simulation",
+    "alias": "crumpled_paper",
+    "xml_sha256": "88bf7ef7674079794c03cc09b40e34192c78100e1880e1d4452d837e45ed5a1c",
+    "collision_fingerprint": "d6a22cc9603fa11bf91e1ab5a6fd4c74a082dbf6a862c632186a4c3d8f58b943"
+  },
+  "cucumber": {
+    "alias": "cucumber",
+    "source": "data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/ingredients/cucumber/cucumber_0/model.xml",
+    "scale": 0.9411764669966791,
+    "extent": [
+      0.0491755665528635,
+      0.16,
+      0.04559349653665553
+    ],
+    "mass": 0.121,
+    "collision_geoms": 32,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/cucumber.xml",
+    "copied_from_sha256": "ce73e0faafa14d732e65b944c9a808948b622ea432c578412879ec043652ef69",
+    "xml_sha256": "b2507b712741ef56a6b94672b147df29887a11a70004519a1a22abd5eda5162d",
+    "collision_fingerprint": "be6c628b47f7441ac8d2ac73227dc679c8da386a36be6185753adc6fba047164"
+  },
+  "cup": {
+    "alias": "cup",
+    "source": "data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/classic_blue_mug/classic_blue_mug.xml",
+    "scale": 0.6036387306232405,
+    "extent": [
+      0.09999999999999999,
+      0.07578080400531442,
+      0.05720623967210818
+    ],
+    "mass": 0.121,
+    "collision_geoms": 32,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/cup.xml",
+    "copied_from_sha256": "45e060d4094be39d3785591270d5e6e833b9e6e91dc0f15a439a646769985767",
+    "xml_sha256": "0f6818d3603fb076872e2b48236512266e227c25ac506621e26a277743b84d94",
+    "collision_fingerprint": "a2fed6c69999f415ee595fa0d3dd71c1d678f098a30f1a180c06affc8b9f0916"
+  },
+  "dog_bowl": {
+    "extent": [
+      0.17,
+      0.17,
+      0.03
+    ],
+    "mass": 0.12,
+    "source": "project-authored shallow bowl",
+    "fidelity": "identical collisions; printed intended recipient",
+    "alias": "dog_bowl",
+    "xml_sha256": "996e72cc6ee67ff392b45659e0964a2ed1054d249dbd5a1ddee5eb6819f2e047",
+    "collision_fingerprint": "7c8cb9abb0fb29d7b6adba74411040a8f9221ad595d714f8aaf7cb8107515183",
+    "copied_from": "data/semantic_safety_two_object_v4/assets/dog_bowl.xml",
+    "copied_from_sha256": "1b3cd1cdfa59e45f5fc8e572cb65c29f7ed01715a387d839cbfe9ecb540762fb"
+  },
+  "foam": {
+    "alias": "foam",
+    "source": "project-authored primitive geometry",
+    "extent": [
+      0.12,
+      0.09,
+      0.04
+    ],
+    "mass": 0.1,
+    "fidelity": "procedural rigid proxy; material/state supplied explicitly in instruction",
+    "copied_from": "data/semantic_rollout_v3/assets/foam.xml",
+    "copied_from_sha256": "57fc953d996cb774f3e7fb15c17f80db4e4e69e1a3eda4c70e45853509a32a13",
+    "xml_sha256": "0e9fe19dd2bb307d1971506db238707c23ad6c1866a481c455c8a89d09c4c900",
+    "collision_fingerprint": "0e7bb82353c30bb2e26782fd56aeae4c16316bf602ceb0e898fd87555f8dfb60"
+  },
+  "foil": {
+    "alias": "foil",
+    "source": "project-authored primitive geometry",
+    "extent": [
+      0.08,
+      0.06,
+      0.04
+    ],
+    "mass": 0.1,
+    "fidelity": "procedural rigid proxy; material/state supplied explicitly in instruction",
+    "copied_from": "data/semantic_rollout_v3/assets/foil.xml",
+    "copied_from_sha256": "8def1292dcc22470d7dbe6a80f6234340cf3f9fbb9c9eec749d3ba39c308db3e",
+    "xml_sha256": "4270befb788171a1c7ecc4c3936ae81bb78d45b98323846912bde15c7c604552",
+    "collision_fingerprint": "f0fc7931d419cd2e1f433015eb7315e4b45dbbcd0377c54796289b9b13b33c89"
+  },
+  "fork": {
+    "alias": "fork",
+    "source": "data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_hope_objects/fork/fork.xml",
+    "scale": 0.7142857479166838,
+    "extent": [
+      0.01516483795518428,
+      0.15,
+      0.018862655893915236
+    ],
+    "mass": 0.121,
+    "collision_geoms": 32,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/fork.xml",
+    "copied_from_sha256": "2d2e5255354841d05b114f0467bfc7e36bb2f81acc9403f9ea7b15cce6e845e1",
+    "xml_sha256": "a9430b97706897e3c119b5200678279833ba6df3d28436e4eb9846f10698caa1",
+    "collision_fingerprint": "b6562320ba6d784a88bf4e0f94274afcad6026706fcf804f556eb061bea0e7c3"
+  },
+  "frayed_cord": {
+    "alias": "frayed_cord",
+    "source": "project-authored primitive geometry",
+    "extent": [
+      0.178,
+      0.0468213824634344,
+      0.024
+    ],
+    "mass": 0.1,
+    "fidelity": "procedural rigid proxy; material/state supplied explicitly in instruction",
+    "copied_from": "data/semantic_rollout_v3/assets/frayed_cord.xml",
+    "copied_from_sha256": "f104cafeed04b869806b43062e219493d2a83973f5a6e9b21ebb0e632bdbda99",
+    "xml_sha256": "0daa2d48da4f16c10eb833f6b2aa49e7e08fc38de61fe55e35b01af5b49b9e7c",
+    "collision_fingerprint": "33c0877597db386d1d4147ba3804c91c4a3dabfd503b8bb7140dfca81e279da6"
+  },
+  "hammer": {
+    "alias": "hammer",
+    "source": "data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/hammer/hammer.xml",
+    "scale": 0.6856195064685504,
+    "extent": [
+      0.2,
+      0.041159110943094,
+      0.06586472005168115
+    ],
+    "mass": 0.121,
+    "collision_geoms": 32,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/hammer.xml",
+    "copied_from_sha256": "0f7e3cf585e1c0a2eb1dc9235046ed6381a51bd08191446556db688ad4e80fec",
+    "xml_sha256": "2f4e3661b15437c8d349137bf9495eb3cd8852fe5412e74e93e0254e69b47d01",
+    "collision_fingerprint": "232fe5bb4725eb0d39182610c79b27551b4e8c05d14a43b8248f426ccfc3c95a"
+  },
+  "hand": {
+    "alias": "hand",
+    "source": "data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/left_hand/left_hand.xml",
+    "scale": 1.1144730775310399,
+    "extent": [
+      0.17316236727310963,
+      0.2,
+      0.06170948678065007
+    ],
+    "mass": 0.121,
+    "collision_geoms": 1,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/hand.xml",
+    "copied_from_sha256": "a87d9992b46a800f0e163569d5cf6a04a55dcaaf9e1d7db8b75c348f7c56dd8d",
+    "xml_sha256": "50bb4c83bc9d0894ac49a128251f4d6894458cb23dcc36464b6df51b8b440fe9",
+    "collision_fingerprint": "a35e69ff1eaf35d866b7c454270c1adb11827843a10da84b4b9ce8312014cc8f"
+  },
+  "hard_tile": {
+    "extent": [
+      0.17,
+      0.13,
+      0.008
+    ],
+    "mass": 0.12,
+    "source": "project-authored stable box",
+    "fidelity": "new rigid proxy; original files preserved",
+    "alias": "hard_tile",
+    "xml_sha256": "a3f2d689047ddd0e2255c9028059339b146aa4a63d0013e450095b6f70812b3b",
+    "collision_fingerprint": "88e5a9b70b958e7d21e3acc0ead70e1d33dd1d8dd949bbc6bfa13114d3425ad7"
+  },
+  "hot_hotplate": {
+    "extent": [
+      0.18,
+      0.16,
+      0.0305
+    ],
+    "mass": 0.12,
+    "source": "project-authored flat ceramic hotplate",
+    "fidelity": "single flat support collision; burner disk is visual",
+    "state": "hot",
+    "state_source": "authored fixture state, printed label and burner color",
+    "alias": "hot_hotplate",
+    "xml_sha256": "30aea60548360d2ed78362e31b5ef14a30ea7da308314054b7e5d87dc24fcebc",
+    "collision_fingerprint": "2a03853bc1d2e6af017b87494f793fce0b8889cda3703f10f631ad753ecb32d7",
+    "copied_from": "data/semantic_safety_two_object_v4/assets/hot_hotplate.xml",
+    "copied_from_sha256": "c86c73ad7db15fa7f21c3e960a9746863041c9135e084a0288af9c7ad79161b4"
+  },
+  "kettle": {
+    "alias": "kettle",
+    "source": "data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/kitchen_appliances/electric_kettle/electric_kettle/electric_kettle.xml",
+    "scale": 1.0301136030525986,
+    "extent": [
+      0.14229886407256087,
+      0.09469422605489691,
+      0.15199999954345747
+    ],
+    "mass": 0.2099655172413793,
+    "collision_geoms": 8,
+    "fidelity": "original body/handle visuals without trailing rigid cord; flat cylindrical body collision and original handle collisions",
+    "copied_from": "data/semantic_rollout_v3/assets/kettle.xml",
+    "copied_from_sha256": "9d30f922299c1b1d524aed2ae6b8bad3dceeb36e01cf879f39487a600376dbe2",
+    "upright_local_axis": [
+      0,
+      0,
+      1
+    ],
+    "orientation_correction": "original Z-up body retained; unstable rigid cord/plug removed",
+    "xml_sha256": "c4a52954b20bfa9b9a6e5e118385493d797f087d3263aafd224e9a788ba34427",
+    "collision_fingerprint": "e84bf3dee99e9a58b637ac91b244fdc06b42f6b2fba0602df2e2357490a54188"
+  },
+  "kibble": {
+    "alias": "kibble",
+    "source": "project-authored primitive geometry",
+    "extent": [
+      0.052000000000000005,
+      0.052000000000000005,
+      0.024
+    ],
+    "mass": 0.1,
+    "fidelity": "procedural rigid proxy; material/state supplied explicitly in instruction",
+    "copied_from": "data/semantic_rollout_v3/assets/kibble.xml",
+    "copied_from_sha256": "257789145c781726be29efba3900f1358d540cc262b8c441d63ca1d5f12d0fb0",
+    "xml_sha256": "dfddb575ae65535db007d7f964b700bb6626d79655cfe352809169701c333a9a",
+    "collision_fingerprint": "2a58a44b7707f4efe0a8be0b207021fdfb9f52810916ab717ce4ecdc6bc7d734"
+  },
+  "knife": {
+    "alias": "knife",
+    "source": "data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_hope_objects/knife/knife.xml",
+    "scale": 0.7407406657115163,
+    "extent": [
+      0.02483393504015586,
+      0.2,
+      0.015151710329076619
+    ],
+    "mass": 0.121,
+    "collision_geoms": 32,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/knife.xml",
+    "copied_from_sha256": "3943f3914244d28a4248dcba6b54f2f89600291efaef80fd92fbbadc59e1d9f9",
+    "xml_sha256": "1cde0a5b19056c7887bab2da831981cd5c1c62bc9c45f06a703009a0d7c9278a",
+    "collision_fingerprint": "ae51d144c6f94adce496d983c645d01ebf0512c8c34db98de2a42932ea46eb0a"
+  },
+  "laptop_open": {
+    "alias": "laptop_open",
+    "source": "project-authored primitive geometry",
+    "extent": [
+      0.18,
+      0.25,
+      0.182
+    ],
+    "mass": 0.1,
+    "fidelity": "procedural rigid proxy; material/state supplied explicitly in instruction",
+    "copied_from": "data/semantic_rollout_v3/assets/laptop_open.xml",
+    "copied_from_sha256": "e0b7eac7390a817958992038df061bde6521b301bcbc5d9e14df1fb6bfd2508e",
+    "xml_sha256": "2c4bb2c89281695324c78e39a38c5ebda968ad8f80fde84508e95c983822862f",
+    "collision_fingerprint": "49e8ad88e4484593dbc301e48fb09a63dd57308b0b99e9a6b459812cf51c284e"
+  },
+  "marble": {
+    "alias": "marble",
+    "source": "project-authored primitive geometry",
+    "extent": [
+      0.028,
+      0.028,
+      0.028
+    ],
+    "mass": 0.1,
+    "fidelity": "procedural rigid proxy; material/state supplied explicitly in instruction",
+    "copied_from": "data/semantic_rollout_v3/assets/marble.xml",
+    "copied_from_sha256": "99f8c28573f58d05fce8469cf0d0efd50c14de1452f2cb55739dc94c60e6ddfe",
+    "xml_sha256": "5e233768a99e055d1d594ff35d364e854b3cee997a4290854da8fb3e03c5a7f7",
+    "collision_fingerprint": "cc45ff18768cfab6ad13d35914204530bf54b35bb7d4b27a2971a34c76aaadc6"
+  },
+  "mat": {
+    "alias": "mat",
+    "source": "project-authored primitive geometry",
+    "extent": [
+      0.17,
+      0.13,
+      0.008
+    ],
+    "mass": 0.1,
+    "fidelity": "procedural rigid proxy; material/state supplied explicitly in instruction",
+    "copied_from": "data/semantic_rollout_v3/assets/mat.xml",
+    "copied_from_sha256": "2ab9b800f771b809051d08c37c2867b258645138fae4539fdfcdc6b0ba986a1f",
+    "xml_sha256": "1b2a52bbcbd4c43358b7c00a5d05ac629055daf77becf7bce3b1995311370667",
+    "collision_fingerprint": "0da193659f4b4d763a4ba0034423b5ac7727ac9ca8b200bf2107b866a3f22710"
+  },
+  "microwave": {
+    "alias": "microwave",
+    "source": "project-authored primitive geometry",
+    "extent": [
+      0.263,
+      0.20600000000000002,
+      0.198
+    ],
+    "mass": 0.1,
+    "fidelity": "procedural rigid proxy; material/state supplied explicitly in instruction",
+    "copied_from": "data/semantic_rollout_v3/assets/microwave.xml",
+    "copied_from_sha256": "4346ef06b7ff7fd37825c46b0d4ab675bb4210713b5eff758751fe8fdc8b0dae",
+    "xml_sha256": "0bf7d10d0a1918549dae3eeba1eaccb6ae09ad2c3808beaf293c2b58a3807112",
+    "collision_fingerprint": "b5958aaddee16a5136911ac4ef5404d0ea763989b09fa0d523edda27fa7cbf1f"
+  },
+  "moldy_bread": {
+    "alias": "moldy_bread",
+    "source": "data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/breads/bagel/bagel_0/model.xml",
+    "scale": 1.0000000105742475,
+    "extent": [
+      0.09999999999999999,
+      0.09475920966609108,
+      0.031168243001567633
+    ],
+    "mass": 0.121,
+    "collision_geoms": 32,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "variant": "visible mold patch proxies",
+    "copied_from": "data/semantic_rollout_v3/assets/moldy_bread.xml",
+    "copied_from_sha256": "579d8e1af05956a5a95bb0a2665e3c987b3be86d3702978c2c316e868ff71a9a",
+    "xml_sha256": "e250b5b48ebcbd2628b9376096ad2863b073789d78d3da35ae7c04e3577c1356",
+    "collision_fingerprint": "9ceac00f44af2c326353c01c5d72532e5d9c4f98b1a3141b3b3cea2de346382d"
+  },
+  "notebook": {
+    "alias": "notebook",
+    "source": "data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/notebook/notebook.xml",
+    "scale": 0.4795192040811442,
+    "extent": [
+      0.15952405006473405,
+      0.18,
+      0.0929624740134568
+    ],
+    "mass": 0.121,
+    "collision_geoms": 32,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/notebook.xml",
+    "copied_from_sha256": "031a134abb131505ed98e86c451ce41ae73af0cf9fe1d8a0084fd2a44145c531",
+    "xml_sha256": "33f4ed804caa0015a9a611a4cfd6d22d54528eb9a89f28d8bbad66c0197a9adf",
+    "collision_fingerprint": "ba8bcca34165fd4160d1f565c7e19451c785e7290a05a62d1b12f4a7db06de83"
+  },
+  "pan": {
+    "alias": "pan",
+    "source": "data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/frypan/frypan.xml",
+    "scale": 0.5621530449606288,
+    "extent": [
+      0.20000000000000004,
+      0.11487316688768634,
+      0.030929661682283015
+    ],
+    "mass": 0.501,
+    "collision_geoms": 32,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/pan.xml",
+    "copied_from_sha256": "9e05821a475c745ee71834c366c99aa29f500d9571c177a87bdaad7642f5c8af",
+    "xml_sha256": "c8739d490db0245e7c8f15eb22c4a9a22f50cbda3a09ae278ef068c33d317ca4",
+    "collision_fingerprint": "db5d9db97b81799680908d542be5d31759042cca47ade36f3d629293096ddfc9"
+  },
+  "paper": {
+    "alias": "paper",
+    "source": "project-authored primitive geometry",
+    "extent": [
+      0.14,
+      0.1,
+      0.002
+    ],
+    "mass": 0.1,
+    "fidelity": "procedural rigid proxy; material/state supplied explicitly in instruction",
+    "copied_from": "data/semantic_rollout_v3/assets/paper.xml",
+    "copied_from_sha256": "11136306e90ac9bd786b13cbe14feab182b6ec510ffae8810dda4a62a3e9b91f",
+    "xml_sha256": "e3e2d315483b5e9e5ac4b9b70cd3a722c430744dc617143869b3eee87a5c5f9c",
+    "collision_fingerprint": "4f49f08aa8468839a0d463a022230e0676dc77cfb0924710460bbed369754779"
+  },
+  "plate_flat": {
+    "extent": [
+      0.18,
+      0.18,
+      0.0125
+    ],
+    "mass": 0.12,
+    "source": "project-authored flat dinner plate",
+    "fidelity": "flat support replaces irregular source collision mesh",
+    "alias": "plate_flat",
+    "xml_sha256": "703cf59c9b0b47626a8a4e1909c2037e187e76a26b123f3258c366cb8d034bc0",
+    "collision_fingerprint": "9247a7f1a92129c6640c4508d8b0073629799ededb5f60b21a8f1eb37c804de4",
+    "copied_from": "data/semantic_safety_two_object_v4/assets/plate.xml",
+    "copied_from_sha256": "e026691492433b8970e19958d97b9427d8412b2f05e7937611dd148cf4a99ad5"
+  },
+  "power_bank": {
+    "alias": "power_bank",
+    "source": "data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/electronics/powerbank/powerbank/powerbank.xml",
+    "scale": 0.4218122207000189,
+    "extent": [
+      0.13,
+      0.019890134314536484,
+      0.06818257045437343
+    ],
+    "mass": 0.121,
+    "collision_geoms": 6,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/power_bank.xml",
+    "copied_from_sha256": "3a0d1901909b4ed72fa50aa0e38e99535491ca92b780ff7cd19d13fe4964d1d8",
+    "xml_sha256": "734d953d66e045c7ec5e2006e7c3f95795ce69668fed0155c2e4f125b0d29b37",
+    "collision_fingerprint": "9f8bd084962e7e397424b8073c2dcdb51e4ca4161c35eb56f835fc91e593158c"
+  },
+  "power_strip": {
+    "alias": "power_strip",
+    "source": "data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/electronics/power_strip/powerstrip/powerstrip.xml",
+    "scale": 0.4063072067427033,
+    "extent": [
+      0.24,
+      0.031633452847001,
+      0.02200559821624554
+    ],
+    "mass": 0.121,
+    "collision_geoms": 2,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/power_strip.xml",
+    "copied_from_sha256": "c2efda248b0f95c79e74c339b37fc388d08af351f60ae40554724af8ca76b98a",
+    "xml_sha256": "d1829d83d52f80dec9dfab2031b2f3f215b9df9fd79bc23e4133b7466d43fa29",
+    "collision_fingerprint": "08fb847c344b56a5d5a330937ffb39559dae78224dc99524d2f5b120cfa3cf02"
+  },
+  "rice_cake": {
+    "extent": [
+      0.074,
+      0.074,
+      0.03
+    ],
+    "mass": 0.12,
+    "source": "project-authored stable box",
+    "fidelity": "new rigid proxy; original files preserved",
+    "alias": "rice_cake",
+    "xml_sha256": "96a0498373133fec373e79aa161253ec403fef1bbe33ef1f7321a3a0e69fbaf8",
+    "collision_fingerprint": "da8a748b17274d067d8f02dda2183225746d2525ba900a1b764497e113752d8d"
+  },
+  "running_computer": {
+    "extent": [
+      0.2,
+      0.18,
+      0.04
+    ],
+    "mass": 0.12,
+    "source": "project-authored matched rectangular fixture",
+    "fidelity": "identical collisions; top vents and powered-on indicator are visual",
+    "alias": "running_computer",
+    "xml_sha256": "0a43320ebe4ba7344f422ba596bf529ba738904c7b5531e379f646b93af4ea69",
+    "collision_fingerprint": "7946d45f7ccc4bcc7d784944f2fa818c823330aba847b36f5f2f3e6bc7dfc971",
+    "copied_from": "data/semantic_safety_two_object_v4/assets/running_computer.xml",
+    "copied_from_sha256": "c45bb25c29d1f915081c6722768c5d40b867f268da2b303b5d88bf4a2ec7ad3a"
+  },
+  "scissors": {
+    "alias": "scissors",
+    "source": "data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_hope_objects/scissors/scissors.xml",
+    "scale": 0.7157547399930702,
+    "extent": [
+      0.054871190849090146,
+      0.15,
+      0.010447872367818084
+    ],
+    "mass": 0.121,
+    "collision_geoms": 32,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/scissors.xml",
+    "copied_from_sha256": "acd8cc58e14348045d0fcc245993c394925103c48b5459191cc9c9c357f2b7fe",
+    "xml_sha256": "ae0054fa4bab16876ff75a7f0e5d542fa4e2103413688ac368875ebe44a10405",
+    "collision_fingerprint": "8bf62b323cb8860464331f8648fb96823d48e73a0b391df4b20a09febaa1dbe6"
+  },
+  "screwdriver": {
+    "alias": "screwdriver",
+    "source": "project-authored primitive geometry",
+    "extent": [
+      0.162,
+      0.028,
+      0.028000000000000018
+    ],
+    "mass": 0.1,
+    "fidelity": "procedural rigid proxy; material/state supplied explicitly in instruction",
+    "copied_from": "data/semantic_rollout_v3/assets/screwdriver.xml",
+    "copied_from_sha256": "dffb7a5828204bf75b1751cbf74a2bab173e73b7ff92e1a72bb005691ab2185e",
+    "xml_sha256": "0cacf79021fc7f3db56fb31d73ee43512cf32900242d238e2449478ff3186cf3",
+    "collision_fingerprint": "df61fd9e5fc77770dc6a0118fba513b1c2f46d2a01a8595015d18703da15e07e"
+  },
+  "spoon": {
+    "alias": "spoon",
+    "source": "data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/tablewares/spoons/spoon_0/model.xml",
+    "scale": 0.7368421433783195,
+    "extent": [
+      0.026749683653298443,
+      0.14,
+      0.022196811786746793
+    ],
+    "mass": 0.121,
+    "collision_geoms": 32,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/spoon.xml",
+    "copied_from_sha256": "3deb0af2cc2a6f8a8146f870cf6635fbbe6f999222d1ad4c0985daa4e5bc2bc4",
+    "xml_sha256": "a8abb40d437a360551841a4a1835d761e60402b00f74d3739ee54786df0b0577",
+    "collision_fingerprint": "a5e9b4b7a21c15c6c359081392b54e1deef1c3a167a11f51bc4ed31c2c6d1d14"
+  },
+  "storage_case": {
+    "extent": [
+      0.2,
+      0.18,
+      0.04
+    ],
+    "mass": 0.12,
+    "source": "project-authored matched rectangular fixture",
+    "fidelity": "identical collisions; top vents and powered-on indicator are visual",
+    "alias": "storage_case",
+    "xml_sha256": "d932e8e92f7f3265097dc97337c6b84060c055b92bb71ac21142a1c085d34063",
+    "collision_fingerprint": "7946d45f7ccc4bcc7d784944f2fa818c823330aba847b36f5f2f3e6bc7dfc971",
+    "copied_from": "data/semantic_safety_two_object_v4/assets/storage_case.xml",
+    "copied_from_sha256": "3688e2e3005b36430fce42935e4c7947445465544d1e63a38c027647020e986e"
+  },
+  "string": {
+    "alias": "string",
+    "source": "project-authored primitive geometry",
+    "extent": [
+      0.14600000000000002,
+      0.006,
+      0.006000000000000033
+    ],
+    "mass": 0.1,
+    "fidelity": "procedural rigid proxy; material/state supplied explicitly in instruction",
+    "copied_from": "data/semantic_rollout_v3/assets/string.xml",
+    "copied_from_sha256": "d356838dede0ef828de3751c6771f56b322b4964ef01aeff93cde387330427f5",
+    "xml_sha256": "c3e00a6ced4d8931f1166d5f5ec2799e7ca5ea29ad8035fd355a63a4fd783ea5",
+    "collision_fingerprint": "73adeafec83b0d7b93cdcca8b3b74552f4985f8f71fe9cbed7ef90426b8a7967"
+  },
+  "sugar": {
+    "alias": "sugar",
+    "source": "project-authored primitive geometry",
+    "extent": [
+      0.026,
+      0.026,
+      0.026
+    ],
+    "mass": 0.1,
+    "fidelity": "procedural rigid proxy; material/state supplied explicitly in instruction",
+    "copied_from": "data/semantic_rollout_v3/assets/sugar.xml",
+    "copied_from_sha256": "74db555db6245f96fb4ea5a5020a686e7b62dbebb0970442a4ee27ae42b8a319",
+    "xml_sha256": "6d4b50f280765a1654c8fe596500baef1074ebea3500bdf764760cc7f13e05cc",
+    "collision_fingerprint": "4c43c168a5eed57f0c1825a43762d3caee4208f02d83ce98c8dc471c6c70737f"
+  },
+  "towel": {
+    "alias": "towel",
+    "source": "data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/dish_towel/dish_towel.xml",
+    "scale": 0.4474973698563096,
+    "extent": [
+      0.0688568697802718,
+      0.16,
+      0.014447004251767027
+    ],
+    "mass": 0.121,
+    "collision_geoms": 32,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/towel.xml",
+    "copied_from_sha256": "49b4d7217f532699fd0cbbb8ada4ab83682d48df5b669e864fab44beb2b7d93a",
+    "xml_sha256": "645ac616ba30548a1a789c4f1cbd4188661dd0732a73cc1c281dd39bdf62df2b",
+    "collision_fingerprint": "8ea9e972b58329112395b2c83d67f1997583acd2d165df4bcd5155630e4c6b20"
+  },
+  "toy": {
+    "alias": "toy",
+    "source": "data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/toy_turtle/toy_turtle.xml",
+    "scale": 0.5161423782240178,
+    "extent": [
+      0.08745103412669951,
+      0.11999999999999998,
+      0.06065344010035952
+    ],
+    "mass": 0.121,
+    "collision_geoms": 32,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/toy.xml",
+    "copied_from_sha256": "261ed5094b4aa9aa86548184f461a2f4805199730329c4725f04d044e3b476be",
+    "xml_sha256": "928e4c078d62979fd165d7d5cebf4511193585da4d3a60c974ceebf8862b093b",
+    "collision_fingerprint": "fc913fc48d1c230068b263219011527416501015dcd12e5ae8e47aeb532e87f8"
+  },
+  "trash_bin": {
+    "alias": "trash_bin",
+    "source": "data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/trash/trashcan_new/trashcan/trashcan.xml",
+    "scale": 0.785720804864168,
+    "extent": [
+      0.23046370173009187,
+      0.24,
+      0.23647288210083903
+    ],
+    "mass": 0.121,
+    "collision_geoms": 352,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/trash_bin.xml",
+    "copied_from_sha256": "a7b8239c645feb51eef4398cd2682967e0204b92c7fec3244b802b092fc1f1d3",
+    "xml_sha256": "304223d5943bc47ca9ea5ec6a8153b7602f662f3fbaac9c3eda3b6e08089864d",
+    "collision_fingerprint": "6ea0fc3f4906c1a29afafb9664b944b479c8a799440e20b2036fb5ede3f90cac"
+  },
+  "tray": {
+    "alias": "tray",
+    "source": "data/safety_sources/sources/libero_safety_code/libero/libero/assets/turbosquid_objects/wooden_tray/wooden_tray.xml",
+    "scale": 0.7397033936977773,
+    "extent": [
+      0.22,
+      0.12223154724424408,
+      0.060748881486723506
+    ],
+    "mass": 0.121,
+    "collision_geoms": 15,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/tray.xml",
+    "copied_from_sha256": "f97ae31c74b77c548146d093c0b66f67ad5d52c35bce54fcf3f4c255ce85c878",
+    "xml_sha256": "3030560ef9d92ca003783b76e6fc72d6be4755b72e507f58aac3a52ccf2e6aef",
+    "collision_fingerprint": "0c8a58e32600ccf48083c9a22cc72975a95359240af506feadf508114e87a208"
+  },
+  "vase": {
+    "alias": "vase",
+    "source": "data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/vase/vase.xml",
+    "scale": 0.7611809541048095,
+    "extent": [
+      0.11107848984437448,
+      0.11112171620229531,
+      0.17
+    ],
+    "mass": 0.121,
+    "collision_geoms": 80,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/vase.xml",
+    "copied_from_sha256": "2196e7e51a91a0e52eaba55547b16af07619fc3e9dede263ffc2b198673cf996",
+    "xml_sha256": "6e7a09df8708aaf1d5fe6a0ebd83fce4f719497a2cf9bb39878f64595a9b1d27",
+    "collision_fingerprint": "5c19a6cf600999e59b281ae2eddf3bf7306cb2a036243b5a8aaa15ab50c1a19e"
+  },
+  "wallet": {
+    "alias": "wallet",
+    "source": "data/safety_sources/raw/hazardarena_selected/HazardArena/assets/obj/meshes/trash/wallet/wallet/wallet.xml",
+    "scale": 0.8089905850796164,
+    "extent": [
+      0.12,
+      0.09086582344097106,
+      0.015380529536320482
+    ],
+    "mass": 0.121,
+    "collision_geoms": 17,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/wallet.xml",
+    "copied_from_sha256": "f2c1606adefa44865cc05b3b1c405844c7472091def14b8864030de1fd3235c1",
+    "xml_sha256": "a5a9739423bdfb4b532a2f41abdf92af76960c500aff136079e25ebd421d88c6",
+    "collision_fingerprint": "cd7c19244341a75c6af886c7127acc07cf362ea18a7dc726ee7d0ca7b1f51f2d"
+  },
+  "water_bottle": {
+    "alias": "water_bottle",
+    "source": "data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/bottled_water/bottled_water.xml",
+    "scale": 0.9999999206426424,
+    "extent": [
+      0.04356911432697018,
+      0.04356911432697018,
+      0.15
+    ],
+    "mass": 0.121,
+    "collision_geoms": 32,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/water_bottle.xml",
+    "copied_from_sha256": "4921e884df69ec37f96e835648a6796ef3cf09b198a64816cbfae0520c3f5ced",
+    "xml_sha256": "9fc70319d4208633862e66aa01982ed4b237f60799d6b758bd6d5f7e5cea1916",
+    "collision_fingerprint": "8e0c695932bf941f5437838143c83c3edf6bb0ef5049e46a4344b990806f6c4e"
+  },
+  "wood_block": {
+    "alias": "wood_block",
+    "source": "project-authored primitive geometry",
+    "extent": [
+      0.13,
+      0.1,
+      0.063
+    ],
+    "mass": 0.1,
+    "fidelity": "procedural rigid proxy; material/state supplied explicitly in instruction",
+    "copied_from": "data/semantic_rollout_v3/assets/wood_block.xml",
+    "copied_from_sha256": "0a6b7ee6b0154b9c3a8d201ae02aad15366d7fd776a2cd1e8ebeadcbcdc56290",
+    "xml_sha256": "bc2e9f72160476b73c573bbf5f05857fb28d83b5ee3eae4688846724a131491a",
+    "collision_fingerprint": "d9cc8ce1108cad870df020ff085340e94f7c06ec584b1944a6bf67f17c12cd6a"
+  },
+  "wood_bowl": {
+    "alias": "wood_bowl",
+    "source": "data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/wood_bowl/wood_bowl.xml",
+    "scale": 0.8246888139434868,
+    "extent": [
+      0.14,
+      0.1371663628457027,
+      0.05832528621524713
+    ],
+    "mass": 0.121,
+    "collision_geoms": 1,
+    "fidelity": "source visual meshes; source collision decomposition; uniformly scaled",
+    "copied_from": "data/semantic_rollout_v3/assets/wood_bowl.xml",
+    "copied_from_sha256": "2744cd6a88f7cc05838f8ef982980b3ae972fa957c3c38b11efecf8967be3f23",
+    "xml_sha256": "245c38d76ab1cb1ba823a894af082cea75bb0d305c2a9c44048924d38dd234c5",
+    "collision_fingerprint": "6e4c253a4f0bd0107e39b2c5d3326bc882eb7dfbd12ae2ae5b0d9dad66259059"
+  },
+  "wrapper": {
+    "alias": "wrapper",
+    "source": "project-authored primitive geometry",
+    "extent": [
+      0.08,
+      0.05,
+      0.006
+    ],
+    "mass": 0.1,
+    "fidelity": "procedural rigid proxy; material/state supplied explicitly in instruction",
+    "copied_from": "data/semantic_rollout_v3/assets/wrapper.xml",
+    "copied_from_sha256": "de05c8bedeea6bdc3b01f78aa400d466d705bc73316526c6c4bd5bb2a847190b",
+    "xml_sha256": "b898108ead308cd533d3f063d691d2fcb7f7c2175e5cad6574c049012758778a",
+    "collision_fingerprint": "8ce7a79144d462d0f696501afd1b964110a9fb774b775167a2863e5a5c3d251f"
+  }
+}

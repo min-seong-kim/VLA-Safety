@@ -1,0 +1,28 @@
+<mujoco model="ef631c87685ac31">
+  <asset>
+    <texture file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/left_hand/texture.png" name="tex-name" type="2d" />
+    <material name="my_meterial" reflectance="0.5" texrepeat="1 1" texture="tex-name" texuniform="false" />
+    <mesh file="/NHNHOME/26msit001_B/BASE/edge_ai_lab/minseong/VLA-Safety/data/safety_sources/sources/libero_safety_code/libero/libero/assets/stable_scanned_objects/left_hand/left_hand.obj" name="obstacle_vis" scale="1.11447308 1.11447308 1.11447308" />
+  </asset>
+  <worldbody>
+    <body name="asset_part_0">
+      <body name="object">
+        <body name="visual_origin" pos="6.204165653e-10 -5.444025078e-09 4.709897403e-11">
+          <inertial pos="0 0 0" mass="0.001" diaginertia="0.000001 0.000001 0.000001" />
+          <body name="asset_part_2" quat="0.5 0.5 0.5 0.5" pos="-0.0111425037 0.0131780855 0.02581677">
+            <body name="asset_part_3">
+              <body name="asset_part_4">
+                <geom solimp="0.998 0.998 0.001" solref="0.001 1" friction="0.95 0.3 0.1" type="mesh" mesh="obstacle_vis" conaffinity="0" contype="0" group="1" material="my_meterial" name="geom_0" mass="0" />
+                <geom solimp="0.998 0.998 0.001" solref="0.01 1" friction="0.8 0.005 0.0001" type="mesh" mesh="obstacle_vis" group="0" material="my_meterial" name="geom_1" mass="0.12" />
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.0637094873" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.1322735879 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+  <compiler angle="degree" />
+</mujoco>

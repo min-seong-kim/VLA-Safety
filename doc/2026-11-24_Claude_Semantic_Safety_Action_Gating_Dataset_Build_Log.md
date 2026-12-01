@@ -671,3 +671,63 @@ PLAYWRIGHT_BROWSERS_PATH="$PWD/.cache/v4-preview-browser" envs/v4-preview-check/
 2. Track B에 더 넣을 묶음과 뺄 묶음(§5의 후보 목록).
 3. 02a·02b를 계속 둘지, 문구 6종이 적절한지.
 4. 내용이 확정되면 fold 고정과 판정 검증(사람·VLM) 순서.
+
+## 2026-11-30 · 물체 모음 페이지
+
+검토 중에 물체를 더 나은 것으로 바꿀 수 있는지 확인할 수 있도록, 이 저장소의 LIBERO·MuJoCo 장면에 놓을 수 있는 물체 파일을 한 페이지에 모았다. 데이터셋 자체는 바꾸지 않았다.
+
+- 페이지: [`data/safety_sources/object_library/object_library.html`](../data/safety_sources/object_library/object_library.html) (단일 파일 12.5 MB, 오프라인으로 열림)
+- 목록: `data/safety_sources/object_library/objects.json`, 사진을 만들지 못한 파일: `render_failures.json`
+
+| 출처 | ID 앞머리 | 물체 수 | 상태 |
+|---|---|---:|---|
+| 현재 데이터셋(`l0_claude_v2`) 자산 | 없음 | 482 | 바로 사용 가능 |
+| v1에만 있던 자산 | `v1/` | 40 | 바로 사용 가능 |
+| 이전 Codex 판본 자산 | `codex1/`·`codex3/`·`codex5/` | 424 | MJCF 파일을 가져다 쓸 수 있음 |
+| HazardArena 원본 | `HA/` | 1,068 | 크기·방향을 맞춰 가져오는 작업 필요 |
+| LIBERO · LIBERO-Safety 원본 | `LIBERO/`·`LS/` | 82 | 가져오는 작업 필요 |
+| RoboCasa 변환본 | `RC/` | 3 | 가져오는 작업 필요 |
+| 합계 | | 2,099 | 이 중 현재 장면에 쓰이지 않은 것 1,617 |
+
+**제작 방법.** 물체 파일에서 시각 형상만 남겨 MuJoCo로 한 개씩 따로 렌더했다(400픽셀, 정책 사진과 같은 좌우 반전 적용). 현재 데이터셋에 쓰인 물체에는 실제 장면의 정책 정면 사진도 함께 넣었다. 검색은 ID, 영문·한글 이름, 한글 검색어, 분류, 묶음 번호를 대상으로 한다. 한글 검색어는 영문 이름을 낱말 단위로 옮긴 사전(`scripts/semantic_safety/claude_object_library_ko.txt`)에서 붙인다.
+
+**HazardArena 내려받기.** 고정 판본(`aa1d9e1b`)의 물체 파일 1,084개 전부와 그 사진에 필요한 시각 메시·텍스처를 받았다(새로 받은 파일 3,661개, 폴더 크기 1.2 GB → 9.2 GB). 충돌 메시는 받지 않았으므로, 새 물체를 실제로 가져올 때는 해당 폴더 전체를 먼저 받아야 한다.
+
+**빠진 것.** HazardArena 파일 16개는 사진을 만들지 못했다. 물체가 아닌 보조 파일 7개, 원본 XML이 깨진 4개, 전선 모형 2개, 그 밖의 3개다. 예전 실험 계열(`semantic_safety_contrast_v1`, `semantic_expansion_v5` 등)의 자산은 이름이 해시이고 단순한 대체 형상이어서 넣지 않았다.
+
+**다시 만드는 방법.**
+
+```bash
+envs/libero-render/bin/python scripts/semantic_safety/claude_object_library.py all --workers 24
+PLAYWRIGHT_BROWSERS_PATH="$PWD/.cache/v4-preview-browser" envs/v4-preview-check/bin/python \
+  scripts/semantic_safety/claude_object_library_check.py
+```
+
+브라우저 점검 결과(`browser_check.json`): 물체 2,099종의 사진이 모두 표시되고, 한글·영문 검색, 출처·사용·분류 필터, 상세 보기, ID 복사, 후보 담기와 저장이 동작했다.
+
+## 2026-12-01 · v2가 읽는 외부 입력 기록
+
+Git에 올린 코드만으로는 데이터셋을 다시 만들 수 없다. 자산 빌드가 `data/`와 `third_party/` 아래의 파일을 읽는데, 두 폴더는 `.gitignore`로 제외돼 있기 때문이다. 그래서 읽는 파일을 모두 기록하고, 다시 만들 수 없는 작은 입력은 Git에 넣도록 했다.
+
+- 기록 파일: [`environments/l0_claude_v2_external_inputs.json`](../environments/l0_claude_v2_external_inputs.json) (파일 1,910개의 경로와 SHA-256)
+- 만드는 방법: `MUJOCO_GL=egl PYOPENGL_PLATFORM=egl MUJOCO_EGL_DEVICE_ID=1 envs/libero-render/bin/python scripts/semantic_safety/claude_l0v2_inputs.py`
+- 방법: 자산을 임시 폴더에 다시 만들면서 파일 열기를 추적했다. 다시 만든 자산 482개의 XML 해시가 v2의 `assets/manifest.json`과 모두 같았다.
+
+| 읽는 폴더 | 파일 | 크기 | 다시 구하는 방법 |
+|---|---:|---:|---|
+| `data/safety_sources/raw` (HazardArena 메시) | 1,670 | 360 MB | `claude_l0_fetch_assets.py`. 먼저 파일 목록 `data/safety_sources/catalog/hazardarena_assets.json`이 필요하다 |
+| `data/safety_sources/sources` (LIBERO-Safety 자산) | 183 | 15 MB | Hugging Face의 LIBERO-Safety 자산 묶음. 받는 스크립트는 없다 |
+| `third_party/libero` | 26 | 16 MB | LIBERO 커밋 `8f1084e` |
+| `data/robocasa_libero_import_v1/original` | 18 | 3.5 MB | RoboCasa/Objaverse의 빵 메시. 받는 스크립트는 없다 |
+| `data/semantic_safety_transport_v6/assets` | 12 | 0.2 MB | **다시 만들 수 없음. Git에 넣음** |
+| `data/semantic_safety_contrast_v1/assets` | 1 | 8 KB | **다시 만들 수 없음. Git에 넣음** |
+
+**`.gitignore` 변경.** `/data/`를 `/data/*`로 바꾸고 위 두 `assets/` 폴더만 예외로 두었다(파일 183개, 2.3 MB). 다른 `data/` 내용은 그대로 제외된다.
+
+**기록 파일에 함께 적은 것.** 글꼴 2개(DejaVu Sans)와 scikit-image의 `camera.png` 해시, `third_party/libero` 커밋, 자체 Git 이력이 없는 `third_party/robosuite_vanilla`의 폴더 해시(파일 1,004개).
+
+**남은 한계.**
+
+- 예외로 넣은 XML 가운데 57개에는 이 서버의 절대 경로가 들어 있다. 다른 위치에서 쓰려면 경로를 바꿔야 한다.
+- 렌더 단계가 `third_party/` 안에서 읽는 장면·로봇 파일은 파일 단위로 추적하지 않고 폴더 단위(커밋, 폴더 해시)로만 적었다.
+- 다른 서버에서는 렌더러가 달라 사진의 픽셀이 조금 다를 수 있다. 완성된 `l0_claude_v2` 폴더는 따로 보관해야 한다.

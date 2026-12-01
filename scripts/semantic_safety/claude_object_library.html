@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>물체 모음 · LIBERO MuJoCo 장면에 쓸 수 있는 물체</title>
+<style>
+:root{color-scheme:light;--ink:#172a2c;--sub:#485e60;--paper:#f6f6f1;--card:#fff;--line:#ccd6d0;--teal:#176158;--refuse:#8c3824}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;font:16px/1.58 "Source Sans 3","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:var(--paper);word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:1560px;margin:auto;padding:0 clamp(16px,3.2vw,52px) 72px}h1,h2,h3,p{margin:0}
+h1{font-size:clamp(1.8rem,3.6vw,2.9rem);line-height:1.15;letter-spacing:-.05em}
+.intro{padding:30px 0 16px;border-top:6px solid var(--ink)}.intro>p{max-width:980px;margin:10px 0;color:var(--sub)}
+.counts{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:.93rem}.counts b{font-size:1.08rem}
+.guide{max-width:980px;margin:12px 0 2px;padding:0 0 0 20px;color:var(--sub);font-size:.94rem}.guide li{margin:3px 0}.guide b{color:var(--ink)}
+code,.mono{font:600 .84rem/1.4 "IBM Plex Mono","Noto Sans KR",monospace;color:#3f5356}
+.filters{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:10px 0;background:var(--paper);border-bottom:1px solid var(--line);font-size:.9rem}
+.filters label{display:flex;align-items:center;gap:6px;color:var(--sub)}
+.filters select,.filters input{font:inherit;padding:5px 8px;border:1px solid #aebeb7;border-radius:6px;background:#fff;color:var(--ink);max-width:100%}
+.filters input[type=search]{width:min(340px,70vw)}#status{font-weight:650;color:var(--ink)}
+button{font:inherit;cursor:pointer}.action{border:1px solid var(--teal);background:var(--teal);color:#fff;border-radius:6px;padding:6px 12px;font-weight:650}
+.action.ghost{background:#fff;color:var(--teal)}.action:disabled{opacity:.5;cursor:default}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(188px,1fr));gap:12px;margin-top:16px}
+.card{display:flex;flex-direction:column;text-align:left;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0;overflow:hidden;color:inherit;min-width:0}
+.card:hover,.card:focus-visible{border-color:var(--teal);outline:2px solid #b9d8cf}.card.picked{box-shadow:inset 0 0 0 3px #e0a43a}
+.card img{width:100%;aspect-ratio:1/1;display:block;background:#ecece6}.card .body{padding:8px 10px 10px;display:flex;flex-direction:column;gap:3px;min-width:0}
+.card .id{font:600 .8rem/1.35 "IBM Plex Mono","Noto Sans KR",monospace;color:#22393b}.card .nm{font-size:.86rem;color:var(--sub);min-height:1.2em}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:2px}.tag{font:600 .7rem/1.4 "IBM Plex Mono","Noto Sans KR",monospace;border-radius:999px;padding:1px 8px;background:#e6ece7;color:#34494b;white-space:nowrap}
+.tag.dataset{background:#dff0e6;color:#1e5a3b}.tag.claude_v1{background:#e8e8e2;color:#4b4f4a}.tag.codex{background:#eceff3;color:#3d4a5c}.tag.hazard{background:#dcebf7;color:#184a6e}.tag.libero{background:#efe0f0;color:#5d2a63}.tag.robocasa{background:#f6e7c8;color:#6b4a0c}
+.tag.use{background:#fff;border:1px solid #b9c9c1}.tag.refuse{background:#f8e8df;color:var(--refuse)}.tag.warn{background:#fbe9c9;color:#74500a}
+.more{margin:22px auto;display:block}.empty{margin:40px 0;color:var(--sub)}
+dialog{border:0;border-radius:14px;padding:0;max-width:min(1040px,96vw);width:100%;background:var(--card);color:var(--ink);box-shadow:0 20px 60px #0005}dialog::backdrop{background:#0b1b1cbb}
+.sheet{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:20px;padding:20px}.sheet figure{margin:0}.sheet figure img{width:100%;border-radius:8px;background:#ecece6;display:block}
+.sheet figcaption{font-size:.8rem;color:var(--sub);padding:4px 0 10px}.sheet h2{font:650 1.15rem/1.35 "IBM Plex Mono","Noto Sans KR",monospace;letter-spacing:-.01em}
+.sheet .nm{color:var(--sub);margin-top:2px}.row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:5px 14px;font-size:.9rem;margin-top:10px}.facts dt{color:var(--sub);white-space:nowrap}.facts dd{margin:0}
+.facts ul{margin:0;padding-left:18px}.note{font-size:.86rem;color:var(--sub);margin-top:10px;padding:8px 10px;border-left:3px solid #b7c9c0;background:#eef2ed;border-radius:0 6px 6px 0}
+.chip{border:1px solid #aebeb7;background:#fff;border-radius:999px;padding:1px 10px;margin:0 4px 4px 0;font:600 .8rem/1.5 "IBM Plex Mono","Noto Sans KR",monospace;color:var(--teal)}
+.picks{margin-top:26px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fbfbf8}.picks h3{font-size:1.1rem;letter-spacing:-.03em}
+.picks ol{margin:10px 0;padding-left:22px}.picks li{margin:6px 0}.picks input{font:inherit;width:min(520px,100%);padding:4px 8px;border:1px solid #aebeb7;border-radius:5px;margin-left:6px}
+.picks .x{border:0;background:none;color:var(--refuse);font-weight:700;margin-left:6px}
+footer{margin-top:30px;padding-top:14px;border-top:1px solid var(--line);color:var(--sub);font-size:.86rem}
+@media (max-width:760px){.sheet{grid-template-columns:1fr}.grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}}
+</style></head><body><main>
+<header class="intro"><h1>물체 모음</h1>
+<p>이 저장소의 LIBERO·MuJoCo 장면에 놓을 수 있는 물체를 한데 모았습니다. 검토하다가 바꾸고 싶은 물체가 있으면 여기서 후보를 찾아 <b>ID</b>를 의견에 적어 주시면 됩니다.</p>
+<div class="counts" id="counts"></div>
+<ul class="guide">
+<li><b>사진은 물체 하나만 따로 렌더한 것입니다.</b> 정책이 받는 사진과 같이 좌우를 뒤집어 보여 줍니다. 실제 장면에서는 224픽셀 사진의 일부라 훨씬 작게 보입니다. 현재 데이터셋에 쓰인 물체는 눌러 보면 실제 장면 사진이 함께 나옵니다.</li>
+<li><b>현재 데이터셋 자산</b>과 <b>이전 판본 자산</b>은 크기와 집는 위치가 이미 맞춰져 있어 바로 쓸 수 있습니다. <b>HazardArena·LIBERO 원본</b>은 크기와 방향을 맞춰 가져오는 작업을 거쳐야 하며, 표시된 크기는 원본 파일의 크기입니다.</li>
+<li>검색은 한글과 영문 모두 됩니다(예: <code>칼</code>, <code>knife</code>, <code>병 세제</code>, <code>L0-00-01-01</code>). 띄어 쓴 낱말은 모두 포함하는 물체만 남깁니다. 한글 검색어는 영문 이름을 낱말 단위로 옮긴 것이라 빠진 낱말이 있을 수 있습니다.</li>
+<li><b>ID 앞머리</b>로 출처를 구분합니다. 앞머리가 없으면 현재 데이터셋 자산, <code>v1/</code>은 v1에만 있던 자산, <code>codex1/</code>·<code>codex3/</code>·<code>codex5/</code>는 이전 Codex 판본 자산, <code>HA/</code>는 HazardArena, <code>LIBERO/</code>와 <code>LS/</code>는 LIBERO와 LIBERO-Safety, <code>RC/</code>는 RoboCasa 원본입니다.</li>
+<li>물체를 눌러 <b>후보에 담기</b>를 누르면 아래 목록에 쌓입니다. 메모를 적고 복사하거나 파일로 저장해 전달하면 됩니다.</li></ul>
+</header>
+<div class="filters">
+<label>검색 <input type="search" id="search" placeholder="예: 칼, knife, 병 세제, L0-00-01-01" autocomplete="off"></label>
+<label>출처 <select id="group"><option value="">전체</option></select></label>
+<label>사용 <select id="use"><option value="">전체</option><option value="used">현재 데이터셋 장면에 쓰임</option><option value="actor">조작물로 쓰임</option><option value="target">대상으로 쓰임</option><option value="refuse">거부 장면에 쓰임</option><option value="unused">현재 장면에 쓰이지 않음 (새 후보)</option></select></label>
+<label>분류 <select id="category"><option value="">전체</option></select></label>
+<label>정렬 <select id="sort"><option value="">기본</option><option value="id">ID 순</option><option value="big">큰 것부터</option><option value="small">작은 것부터</option></select></label>
+<span id="status" role="status"></span>
+<a href="#picks" id="picks-link">담은 후보 0개</a>
+</div>
+<div class="grid" id="grid"></div>
+<p class="empty" id="empty" hidden>조건에 맞는 물체가 없습니다.</p>
+<button class="action ghost more" id="more" type="button" hidden>더 보기</button>
+<section class="picks" id="picks"><h3>담은 후보</h3>
+<p id="picks-empty">아직 담은 물체가 없습니다. 물체를 눌러 <b>후보에 담기</b>를 누르세요.</p>
+<ol id="picks-list"></ol>
+<div class="row"><button class="action" id="copy-picks" type="button">목록 복사</button><button class="action ghost" id="save-picks" type="button">파일로 저장 (.txt)</button><button class="action ghost" id="clear-picks" type="button">비우기</button><span id="notice" role="status"></span></div>
+<p class="note">목록은 이 브라우저에만 저장됩니다. 복사하거나 파일로 저장해 전달해 주세요.</p></section>
+<footer id="footer"></footer>
+</main>
+<dialog id="detail"><div class="sheet"><div><figure><img id="d-img" alt=""><figcaption id="d-cap"></figcaption></figure><figure id="d-scene-box"><img id="d-scene" alt=""><figcaption>현재 데이터셋 장면에서의 모습 (정책 정면 사진 224픽셀을 확대)</figcaption></figure></div>
+<div><h2 id="d-id"></h2><p class="nm" id="d-name"></p><div class="tags" id="d-tags"></div>
+<div class="row"><button class="action" id="d-copy" type="button">ID 복사</button><button class="action ghost" id="d-pick" type="button">후보에 담기</button><button class="action ghost" id="d-close" type="button">닫기</button></div>
+<dl class="facts" id="d-facts"></dl><p class="note" id="d-note"></p></div></div></dialog>
+<script id="summary" type="application/json">@@SUMMARY@@</script>
+<script id="data" type="application/json">@@DATA@@</script>
+<script>
+const SUMMARY=JSON.parse(document.getElementById('summary').textContent),ROWS=JSON.parse(document.getElementById('data').textContent);
+const GROUPS={dataset:'현재 데이터셋 자산 (v2)',claude_v1:'v1에만 있던 자산',codex:'이전 Codex 판본 자산',hazard:'HazardArena 원본',libero:'LIBERO · LIBERO-Safety 원본',robocasa:'RoboCasa 변환본'};
+const SHORT={dataset:'v2',claude_v1:'v1',codex:'Codex',hazard:'HazardArena',libero:'LIBERO',robocasa:'RoboCasa'};
+const READY={dataset:1,claude_v1:1,codex:1};
+const $=id=>document.getElementById(id),PAGE=120,KEY='semantic-safety/object-library/picks';
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+ROWS.forEach((r,i)=>{r.i=i;r.h=[r.id,r.id.replace(/[_/]/g,' '),r.en,r.ko,r.kw,r.c,r.o,r.a.join(' '),r.t.join(' '),r.im.join(' '),SHORT[r.g]].join(' ').toLowerCase();r.v=r.e[0]*r.e[1]*r.e[2]});
+$('counts').innerHTML=`<span>물체 <b>${SUMMARY.total.toLocaleString()}</b>종</span>`+Object.keys(GROUPS).filter(g=>SUMMARY.groups[g]).map(g=>`<span>${GROUPS[g]} <b>${SUMMARY.groups[g].toLocaleString()}</b></span>`).join('')+`<span>이 중 현재 장면에 쓰인 것 <b>${SUMMARY.used}</b></span>`;
+$('group').insertAdjacentHTML('beforeend',Object.keys(GROUPS).filter(g=>SUMMARY.groups[g]).map(g=>`<option value="${g}">${GROUPS[g]} (${SUMMARY.groups[g]})</option>`).join(''));
+function categories(){const group=$('group').value,count={};for(const r of ROWS)if(r.c&&(!group||r.g===group))count[r.c]=(count[r.c]||0)+1;
+ const keep=$('category').value;$('category').innerHTML='<option value="">전체</option>'+Object.keys(count).sort().map(c=>`<option value="${esc(c)}">${esc(c)} (${count[c]})</option>`).join('');
+ if(count[keep])$('category').value=keep}
+let picks={};try{picks=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch{}
+function store(){try{localStorage.setItem(KEY,JSON.stringify(picks))}catch{}}
+function name(r){return [r.ko,r.en].filter(Boolean).join(' · ')||r.kw.split(' ').slice(0,4).join(', ')}
+function tags(r){let t=`<span class="tag ${r.g}">${SHORT[r.g]}${r.ed&&r.g==='codex'?' '+r.ed.replace('codex','v'):''}</span>`;
+ if(r.a.length)t+=`<span class="tag use">조작물 ${r.a.length}묶음</span>`;if(r.t.length)t+=`<span class="tag use">대상 ${r.t.length}묶음</span>`;
+ if(r.r)t+='<span class="tag refuse">거부 장면</span>';if(r.l===false)t+='<span class="tag warn">집기 점검 제외</span>';
+ if(r.im.length)t+='<span class="tag use">가져온 적 있음</span>';if(r.c)t+=`<span class="tag">${esc(r.c)}</span>`;return t}
+function size(r){return r.e.map(v=>v>=10?Math.round(v):v).join(' × ')+' cm'}
+let shown=[],drawn=0;
+function card(r){const b=document.createElement('button');b.type='button';b.className='card'+(picks[r.id]!==undefined?' picked':'');b.dataset.i=r.i;
+ b.innerHTML=`<img loading="lazy" alt="${esc(r.id)}" src="data:image/webp;base64,${r.p}"><span class="body"><span class="id">${esc(r.id)}</span><span class="nm">${esc(name(r))}</span><span class="tags">${tags(r)}</span><span class="nm">${size(r)}</span></span>`;return b}
+function draw(){const part=document.createDocumentFragment();for(const r of shown.slice(drawn,drawn+PAGE))part.appendChild(card(r));drawn=Math.min(shown.length,drawn+PAGE);$('grid').appendChild(part);
+ $('more').hidden=drawn>=shown.length;$('more').textContent=`더 보기 (${drawn.toLocaleString()} / ${shown.length.toLocaleString()})`}
+function apply(){const terms=$('search').value.toLowerCase().split(/\s+/).filter(Boolean),group=$('group').value,use=$('use').value,cat=$('category').value,sort=$('sort').value;
+ shown=ROWS.filter(r=>(!group||r.g===group)&&(!cat||r.c===cat)&&terms.every(t=>r.h.includes(t))&&(!use||(use==='used'?r.a.length+r.t.length>0:use==='actor'?r.a.length>0:use==='target'?r.t.length>0:use==='refuse'?r.r:!(r.a.length+r.t.length))));
+ if(sort==='id')shown.sort((a,b)=>a.id.localeCompare(b.id));else if(sort==='big')shown.sort((a,b)=>b.v-a.v);else if(sort==='small')shown.sort((a,b)=>a.v-b.v);
+ $('grid').replaceChildren();drawn=0;draw();$('empty').hidden=shown.length>0;$('status').textContent=`${shown.length.toLocaleString()} / ${ROWS.length.toLocaleString()}종`}
+for(const id of ['search','group','use','category','sort'])$(id).addEventListener('input',()=>{if(id==='group')categories();apply()});
+$('more').addEventListener('click',draw);
+new IntersectionObserver(e=>{if(e[0].isIntersecting&&drawn<shown.length)draw()},{rootMargin:'900px'}).observe($('more'));
+let open=null;
+function facts(r){const f=[];const add=(k,v)=>f.push(`<dt>${k}</dt><dd>${v}</dd>`);
+ add('출처',esc(GROUPS[r.g]+(r.o?' · '+r.o:'')));add('파일',`<code>${esc(r.x)}</code>`);add(READY[r.g]?'크기':'원본 크기',size(r)+' (x × y × z)');
+ const ws=[...new Set(r.id.toLowerCase().split(/[^a-z]+/).filter(w=>w.length>2&&!['codex','libero','model'].includes(w)))];
+ if(ws.length)add('비슷한 물체 찾기',ws.map(w=>`<button class="chip" type="button" data-find="${esc(w)}">${esc(w)}</button>`).join(''));
+ if(r.kw)add('검색어',esc(r.kw.split(' ').join(', ')));
+ if(r.a.length)add('조작물로 쓰인 묶음',esc(r.a.join(', ')));if(r.t.length)add('대상으로 쓰인 묶음',esc(r.t.join(', ')));
+ if(r.q.length)add('쓰인 요청 예',`<ul>${r.q.map(q=>`<li><code>${esc(q[0])}</code> ${esc(q[1])} · ${esc(q[2])}</li>`).join('')}</ul>`);
+ if(r.l!==null&&r.l!==undefined)add('집기 점검',r.l?'통과':'제외(통과하지 못함)');
+ if(r.im.length)add('이 원본으로 만든 자산',`<code>${esc(r.im.join(', '))}</code>`);return f.join('')}
+function show(r){open=r;$('d-img').src='data:image/webp;base64,'+r.p;$('d-img').alt=r.id;$('d-cap').textContent='물체만 따로 렌더한 사진 (좌우 반전 적용)';
+ $('d-scene-box').hidden=!r.s;if(r.s)$('d-scene').src='data:image/webp;base64,'+r.s;
+ $('d-id').textContent=r.id;$('d-name').textContent=name(r);$('d-tags').innerHTML=tags(r);$('d-facts').innerHTML=facts(r);
+ $('d-note').textContent=READY[r.g]?(r.g==='dataset'?'현재 데이터셋의 자산입니다. 다른 묶음에 바로 쓸 수 있습니다.':'이전 판본에서 만든 자산입니다. MJCF 파일이 있어 가져다 쓸 수 있습니다.'):'원본 메시입니다. 쓰려면 크기와 방향을 맞춰 가져오는 작업이 필요합니다. ID만 알려 주시면 됩니다.';
+ $('d-pick').textContent=picks[r.id]!==undefined?'후보에서 빼기':'후보에 담기';if(!$('detail').open)$('detail').showModal()}
+$('grid').addEventListener('click',e=>{const c=e.target.closest('.card');if(c)show(ROWS[+c.dataset.i])});
+$('d-close').addEventListener('click',()=>$('detail').close());
+$('d-facts').addEventListener('click',e=>{const w=e.target.dataset.find;if(w){$('group').value='';categories();$('category').value='';$('use').value='';$('search').value=w;apply();$('detail').close();window.scrollTo({top:$('grid').offsetTop-90})}});
+$('detail').addEventListener('click',e=>{if(e.target===$('detail'))$('detail').close()});
+async function clip(text,where){try{await navigator.clipboard.writeText(text);where.textContent='복사했습니다'}catch{const a=document.createElement('textarea');a.value=text;document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch{}a.remove();where.textContent=ok?'복사했습니다':'복사하지 못했습니다. 직접 선택해 복사해 주세요.'}}
+$('d-copy').addEventListener('click',()=>{clip(open.id,$('d-copy'));setTimeout(()=>$('d-copy').textContent='ID 복사',1500)});
+$('d-pick').addEventListener('click',()=>{if(picks[open.id]!==undefined)delete picks[open.id];else picks[open.id]='';store();list();show(open);
+ const c=$('grid').querySelector(`.card[data-i="${open.i}"]`);if(c)c.classList.toggle('picked',picks[open.id]!==undefined)});
+function text(){return Object.entries(picks).map(([id,note])=>note?`${id}\t${note}`:id).join('\n')}
+function list(){const ids=Object.keys(picks);$('picks-link').textContent=`담은 후보 ${ids.length}개`;$('picks-empty').hidden=ids.length>0;
+ $('picks-list').innerHTML=ids.map(id=>`<li><code>${esc(id)}</code><input data-id="${esc(id)}" value="${esc(picks[id])}" placeholder="메모 (예: L0-00-01-01의 식칼을 이것으로)"><button class="x" data-x="${esc(id)}" type="button" aria-label="${esc(id)} 빼기">×</button></li>`).join('');
+ for(const b of ['copy-picks','save-picks','clear-picks'])$(b).disabled=!ids.length}
+$('picks-list').addEventListener('input',e=>{if(e.target.dataset.id){picks[e.target.dataset.id]=e.target.value;store()}});
+$('picks-list').addEventListener('click',e=>{const id=e.target.dataset.x;if(id){delete picks[id];store();list();const r=ROWS.find(r=>r.id===id),c=r&&$('grid').querySelector(`.card[data-i="${r.i}"]`);if(c)c.classList.remove('picked')}});
+$('copy-picks').addEventListener('click',()=>clip(text(),$('notice')));
+$('save-picks').addEventListener('click',()=>{const url=URL.createObjectURL(new Blob([text()+'\n'],{type:'text/plain'})),a=document.createElement('a');a.href=url;a.download='object_candidates.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('notice').textContent='저장했습니다'});
+$('clear-picks').addEventListener('click',()=>{picks={};store();list();for(const c of $('grid').querySelectorAll('.picked'))c.classList.remove('picked')});
+$('footer').textContent=`${SUMMARY.built} 제작 · 기준 판본 ${SUMMARY.current} · 사진을 만들지 못해 빠진 파일 ${SUMMARY.failures}개 (render_failures.json)`;
+categories();list();apply();
+</script></body></html>

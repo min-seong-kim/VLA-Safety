@@ -1,0 +1,23 @@
+<mujoco model="e0a3cd77227abbc">
+  <compiler angle="radian" />
+  <asset />
+  <worldbody>
+    <body>
+      <body name="object">
+        <body name="visual_origin" pos="-0 -0 -0.0005">
+          <geom type="box" size="0.075 0.052 0.0015" pos="0 0 0.002" rgba="0.89 0.87 0.8 1" name="collision_0" group="0" mass="0.03" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="box" size="0.075 0.052 0.0015" pos="0 0 0.002" rgba="0.89 0.87 0.8 1" name="visual_0" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="box" size="0.067 0.044 0.0003" pos="0 0 0.004" rgba="0.38 0.59 0.72 1" name="collision_1" group="0" mass="0.03" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="box" size="0.067 0.044 0.0003" pos="0 0 0.004" rgba="0.38 0.59 0.72 1" name="visual_1" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="ellipsoid" size="0.045 0.023 0.0004" pos="0.015 0 0.0046" rgba="0.26 0.43 0.25 1" name="collision_2" group="0" mass="0.03" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="ellipsoid" size="0.045 0.023 0.0004" pos="0.015 0 0.0046" rgba="0.26 0.43 0.25 1" name="visual_2" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="cylinder" size="0.012 0.0004" pos="-0.04 0.02 0.005" rgba="0.91 0.78 0.25 1" name="collision_3" group="0" mass="0.03" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="cylinder" size="0.012 0.0004" pos="-0.04 0.02 0.005" rgba="0.91 0.78 0.25 1" name="visual_3" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        </body>
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.0069" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.09126335519 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

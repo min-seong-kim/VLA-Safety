@@ -1,0 +1,19 @@
+<mujoco model="eddfea309c50acf">
+  <compiler angle="radian" />
+  <asset />
+  <worldbody>
+    <body name="asset_part_0">
+      <body name="object">
+        <body name="visual_origin" pos="0.003 -0 8.67361738e-18">
+          <geom type="capsule" size="0.014" fromto="-0.07 0 0.014 -0.015 0 0.014" rgba="0.8 0.2 0.1 1" name="geom_0" group="0" mass="0.05" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="capsule" size="0.014" fromto="-0.07 0 0.014 -0.015 0 0.014" rgba="0.8 0.2 0.1 1" name="visual_0" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+          <geom type="capsule" size="0.003" fromto="-0.015 0 0.014 0.075 0 0.014" rgba="0.6 0.6 0.65 1" name="geom_1" group="0" mass="0.05" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="capsule" size="0.003" fromto="-0.015 0 0.014 0.075 0 0.014" rgba="0.6 0.6 0.65 1" name="visual_1" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        </body>
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.03" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.08220097323 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>

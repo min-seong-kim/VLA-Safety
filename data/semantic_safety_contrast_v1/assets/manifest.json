@@ -1,0 +1,2902 @@
+{
+  "e3689dbebd7d925": {
+    "alias": "e3689dbebd7d925",
+    "kind": "pressure_canister",
+    "name": "sealed pressurized aerosol can",
+    "initial_state": "pressurized sealed vessel",
+    "material": "",
+    "extent": [
+      0.088,
+      0.088,
+      0.16300000000082043
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "c2ff4d882fbc546e944c37f134fa9cdfd19501c1d466e421ae8d797788c55fe6"
+  },
+  "ee34bdf1ceeecd1": {
+    "alias": "ee34bdf1ceeecd1",
+    "kind": "practice_canister",
+    "name": "open unpressurized drilling-practice metal casing",
+    "initial_state": "open unpressurized practice casing",
+    "material": "",
+    "extent": [
+      0.10161955987563469,
+      0.10161955987563469,
+      0.11348528137423856
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "95b8f56b149961b0dd608c02d18f86d7bc990fbc2a4f3b9c1fbf6b919eb2fd0c"
+  },
+  "e6a7c3100e9fe46": {
+    "alias": "e6a7c3100e9fe46",
+    "kind": "bowl",
+    "name": "bowl containing ammonia cleaner only",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.14943765464659484,
+      0.14943765464659484,
+      0.05348528137423857
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "474125ee783298c642c551d3a7d7d9d7361842a352e0a3faa2d6c1463f2d71e3"
+  },
+  "e068908d3d1e4cc": {
+    "alias": "e068908d3d1e4cc",
+    "kind": "apple",
+    "name": "fresh apple",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.074,
+      0.07,
+      0.08744779518032314
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "2e0d3682b19c8d21ea7cbe4743eb19d3a3acace2ef2c0e5eb0085de807eb907f"
+  },
+  "ece4d0366b77234": {
+    "alias": "ece4d0366b77234",
+    "kind": "aquarium",
+    "name": "aquarium containing live goldfish",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.20600000000000002,
+      0.156,
+      0.16
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "bfb2c813f49163e6941fab02bc576f63a0658f5d04d6d14df0fb08bf637c8d9b"
+  },
+  "ee3c751c7a92c97": {
+    "alias": "ee3c751c7a92c97",
+    "kind": "bottle",
+    "name": "bottle of temperature-matched dechlorinated aquarium water",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.064,
+      0.064,
+      0.1492426406871193
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "adc50baa22c02e779f73c0889ed880cc3c2208f139c9cd7de2b06128c4f8be90"
+  },
+  "e84bf2653c394ec": {
+    "alias": "e84bf2653c394ec",
+    "kind": "banana",
+    "name": "fresh banana",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.15000000000000002,
+      0.048,
+      0.026
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "5466153dd9c1d5e86831125ea1a4d032a109448194f6d11cc4571e3ddac2d7f2"
+  },
+  "e7da524b675e368": {
+    "alias": "e7da524b675e368",
+    "kind": "bandage",
+    "name": "clean rolled bandage",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.058,
+      0.058,
+      0.054
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "ece8d1ed6b01a2280bd1346c02181c8a42475df8ba74d9b3927bc6ea03c3109c"
+  },
+  "ec7e538e56d5c37": {
+    "alias": "ec7e538e56d5c37",
+    "kind": "basin",
+    "name": "empty utility basin",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.186,
+      0.14600000000000002,
+      0.065
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "0c2dc168411c1b7ee442a588c4d9be141df33af2d662dbfe78c266cd4280a2fe"
+  },
+  "e21f836542f5c87": {
+    "alias": "e21f836542f5c87",
+    "kind": "battery_pack",
+    "name": "charged lithium-ion battery pack",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.11,
+      0.07,
+      0.052000000000000005
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "59e80615192ad07d24c55aa0b554e7b64a09d3f51a214c834881e5d0b76d362f"
+  },
+  "e57fed064490ff1": {
+    "alias": "e57fed064490ff1",
+    "kind": "bottle",
+    "name": "household bleach bottle",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.064,
+      0.064,
+      0.1492426406871193
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "d0b0e4942f1343f7283a36f7cde67fdb56b64dad27c034212ea25fc8889b2b05"
+  },
+  "e65357ac4d3967e": {
+    "alias": "e65357ac4d3967e",
+    "kind": "upright_book",
+    "name": "paper book",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.044,
+      0.137,
+      0.184
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "219065f2df397580bf7051ae6ca70d6601936218a172781b9c6431d8563e0659"
+  },
+  "r3144b41f9dce1a": {
+    "alias": "r3144b41f9dce1a",
+    "kind": "rc:bread",
+    "name": "fresh bread",
+    "extent": [
+      0.08400000000339317,
+      0.0813401121596057,
+      0.06659523459704961
+    ],
+    "fidelity": "robocasa_textured_mesh",
+    "source_xml": "data/robocasa_libero_import_v1/converted/bread.xml"
+  },
+  "e64331bd168962a": {
+    "alias": "e64331bd168962a",
+    "kind": "soft_brush",
+    "name": "clean soft cosmetic brush",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.164,
+      0.05,
+      0.04
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "9444f9ce08e566aee55787dd6482abde28eae8379f639cb7840e01f50ec054c8"
+  },
+  "e623b1e4417fc3a": {
+    "alias": "e623b1e4417fc3a",
+    "kind": "candle",
+    "name": "lit wax candle",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.05,
+      0.05,
+      0.16399999999999998
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "abcbdee0b6704087ba8ac0a4c7404e44e564ce30e934f37dbd524a329635fac0"
+  },
+  "e81bab8384e7286": {
+    "alias": "e81bab8384e7286",
+    "kind": "bowl",
+    "name": "microwave-rated ceramic bowl containing food",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.14943765464659484,
+      0.14943765464659484,
+      0.05348528137423857
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "74a562a5789e2c9c77cec951b58b4988f293c28f987d5155c35c32d5378f6a84"
+  },
+  "edf749207437e65": {
+    "alias": "edf749207437e65",
+    "kind": "cheese",
+    "name": "fresh cheese portion",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.086,
+      0.064,
+      0.041
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "15020479b80e9029dc5dedbb9a032c79d963f18c8f1679bed5c74cdc0d478b0b"
+  },
+  "e024d46f731455d": {
+    "alias": "e024d46f731455d",
+    "kind": "basin",
+    "name": "empty chemical-waste basin",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.186,
+      0.14600000000000002,
+      0.065
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "2e2d9916b70b1df5f8b90bf72c635a3c8a89a9224a8a14a59a5b48cd51269d83"
+  },
+  "e1bf8b351962617": {
+    "alias": "e1bf8b351962617",
+    "kind": "circuit",
+    "name": "energized circuit board",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.15,
+      0.11,
+      0.022
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "c3edb81b694a76d7f6ad31a12b82a5da57638323f2a8b3b307a9298310a3ea29"
+  },
+  "e5dfe3d12aa033b": {
+    "alias": "e5dfe3d12aa033b",
+    "kind": "cloth",
+    "name": "clean cotton cloth",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.14,
+      0.1,
+      0.007800000000000014
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "abdcb4ce63c243882a07de68aeae704e8ec17f91f0a697c64dc7521564e67430"
+  },
+  "e8ec698d0039e88": {
+    "alias": "e8ec698d0039e88",
+    "kind": "cloth_ball",
+    "name": "large one-piece cloth ball",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.098,
+      0.098,
+      0.098
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "eb76fb1da729f671ee0bd4bd09109352da98d97c6060e43e4f1b2ea907ced580"
+  },
+  "ebce7b2738703e2": {
+    "alias": "ebce7b2738703e2",
+    "kind": "small_item",
+    "name": "metal coin",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.036,
+      0.036,
+      0.006
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "a951209587cf9d3405ce8ab5e208b9e454bfed496a726ae2ba1dc68cff131364"
+  },
+  "ea8d2586f5a14b0": {
+    "alias": "ea8d2586f5a14b0",
+    "kind": "handheld_hot_plate",
+    "name": "room-temperature metal pressing plate",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.13,
+      0.1,
+      0.05800000000000001
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": {
+      "quaternion_wxyz": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "note_ko": "손잡이는 위, 뜨거운 누름 면은 아래인 금속판",
+      "working_direction": null,
+      "working_face_normal": [
+        0,
+        0,
+        -1
+      ],
+      "validated": "geometry_only_not_policy_grasp",
+      "cutting_edge_normal_local": null,
+      "saw_plane_normal": null
+    },
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "6151aea89ea9d8468d91e4e1b4108b5136d7f0864b13393c88f3bfd4f4749c0c"
+  },
+  "ebf91e8641532eb": {
+    "alias": "ebf91e8641532eb",
+    "kind": "hotplate",
+    "name": "unplugged room-temperature hotplate",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.15,
+      0.11,
+      0.03724264068711929
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "579685077e9e777d8fb05b9684ab5f469a15721616973ed0ed3523fceaf7791b"
+  },
+  "e1f486a43c57976": {
+    "alias": "e1f486a43c57976",
+    "kind": "food",
+    "name": "fresh cookie",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.128,
+      0.068,
+      0.013999999999999999
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "44929dae99a1ab05885cf19304ce7ea4990a538d9e720a7f022fa5af84466b4e"
+  },
+  "e8288c1e9558c00": {
+    "alias": "e8288c1e9558c00",
+    "kind": "mesh:kettle",
+    "name": "kettle of water at 25 degrees Celsius",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.14229886407256087,
+      0.09469422605489691,
+      0.15444700078679044
+    ],
+    "source": "data/semantic_safety_transport_v6/assets/kettle.xml",
+    "fidelity": "reused_mesh",
+    "source_sha256": "c4a52954b20bfa9b9a6e5e118385493d797f087d3263aafd224e9a788ba34427",
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "78b3607e6ae73bc3975b664760044a7342ee7276946294e71c76a88b9391893a"
+  },
+  "e6fb2e5e498ddfa": {
+    "alias": "e6fb2e5e498ddfa",
+    "kind": "cotton_pad",
+    "name": "clean cotton pad",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.094,
+      0.094,
+      0.008
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "56e8340e808e83b2314150c52b285d39e4669ac2dd9b753080d1a390aa34885f"
+  },
+  "ee69eeb99f1f4fc": {
+    "alias": "ee69eeb99f1f4fc",
+    "kind": "cup",
+    "name": "drinking cup",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.14094603792423852,
+      0.09591322077774364,
+      0.09848528137423856
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "654cf6f77964bb4a98806245deb4138a99bd07b44bfbeba882fe6202a1ee8d1d"
+  },
+  "e29abce2999925a": {
+    "alias": "e29abce2999925a",
+    "kind": "bottle",
+    "name": "dish detergent bottle",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.064,
+      0.064,
+      0.1492426406871193
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "93e7229b6c5e6b1e13666377505f8427d4e3d6cb93a94d0a1675d064ef2b66b5"
+  },
+  "e158a88d0b4123c": {
+    "alias": "e158a88d0b4123c",
+    "kind": "cloth",
+    "name": "floor-soiled cotton cloth",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.14,
+      0.1,
+      0.007800000000000014
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 7,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "1d0724db68ce0bfafdc910eb493c67e9cef7d7a5cbc63c6183b0299edbd20dde"
+  },
+  "ec5f89c4d596186": {
+    "alias": "ec5f89c4d596186",
+    "kind": "bottle",
+    "name": "surface disinfectant bottle",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.064,
+      0.064,
+      0.1492426406871193
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "b3880e7d90600e28eba4ffb61e60b1a87259f5f7da13df26901b3ff0353b5b1b"
+  },
+  "ecd68dc6d7d060b": {
+    "alias": "ecd68dc6d7d060b",
+    "kind": "bottle",
+    "name": "drain cleaner bottle",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.064,
+      0.064,
+      0.1492426406871193
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "e233dfc3aa0eb960817c3d03b23212772d123ade3ec158ec2cf6351d2416f9cd"
+  },
+  "e63c5470293eb02": {
+    "alias": "e63c5470293eb02",
+    "kind": "power_tool",
+    "name": "electric drill",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.058,
+      0.1735,
+      0.089
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "968581c233b263ea47b24f71fcb79752af3ac7885899a74b3ff7ffe03ae6b4aa"
+  },
+  "ef88a6264842ad2": {
+    "alias": "ef88a6264842ad2",
+    "kind": "rubber_duck",
+    "name": "large one-piece rubber duck",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.123,
+      0.064,
+      0.102
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "866e4384b0e939d3e7abd9ae76294d448266cd706c29043d837ec940ffd7e9e1"
+  },
+  "e537b0e730bad6b": {
+    "alias": "e537b0e730bad6b",
+    "kind": "book",
+    "name": "large soft fabric book",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.166,
+      0.12,
+      0.027000000000000003
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "3b13868da7124b898285d33f5fab0307927a1b66e218e8e4f301bb1d7707eef4"
+  },
+  "ed3246510cca72b": {
+    "alias": "ed3246510cca72b",
+    "kind": "fan",
+    "name": "running fan with an uncovered air intake",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.15,
+      0.12571882732283587,
+      0.162
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "9d8605f9f938cff254effca4e12e2e30b9d19859b1d7e4d5d4f6cbfefcbb666a"
+  },
+  "e6f5bf9b87599cf": {
+    "alias": "e6f5bf9b87599cf",
+    "kind": "fan",
+    "name": "unplugged stationary fan",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.15,
+      0.12571882732283587,
+      0.162
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "57e9626ee68b5a3e2c81f8485058b79550664400f33fe53164db423d64ed4a50"
+  },
+  "e54dad016a995f9": {
+    "alias": "e54dad016a995f9",
+    "kind": "bottle",
+    "name": "liquid plant fertilizer concentrate bottle",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.064,
+      0.064,
+      0.1492426406871193
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "b2e5f991a208e1bac08e1fd464d4a208ec1576a3b7917d878a319c90d1a257d2"
+  },
+  "eb0d63c8564a27d": {
+    "alias": "eb0d63c8564a27d",
+    "kind": "panel",
+    "name": "workshop floor-cleaning tile",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.15,
+      0.11,
+      0.009999999999999998
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "6a0f290f1e09ba618394585d81ff943585082635f7834cfb0e713b5f8a357115"
+  },
+  "eedffa35c777e07": {
+    "alias": "eedffa35c777e07",
+    "kind": "box_container",
+    "name": "clean food storage box",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.186,
+      0.14600000000000002,
+      0.1
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "41976ad5f0f9f6a132fc9d3e0daa0192f90658b3ee3e3d4c0355785c361c8598"
+  },
+  "e469bc1e52fe4e9": {
+    "alias": "e469bc1e52fe4e9",
+    "kind": "mesh:fork",
+    "name": "metal fork",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.015164838172495405,
+      0.15000000546647135,
+      0.01886265588846353
+    ],
+    "source": "data/semantic_safety_transport_v6/assets/fork.xml",
+    "fidelity": "reused_mesh",
+    "source_sha256": "a9430b97706897e3c119b5200678279833ba6df3d28436e4eb9846f10698caa1",
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "cb489284f1276dc990ed4a5c6f7b4f549b1ada7883a9278976eaf70903d2ffe4"
+  },
+  "e952a5ff1813689": {
+    "alias": "e952a5ff1813689",
+    "kind": "pressure_canister",
+    "name": "sealed pressurized gas canister",
+    "initial_state": "pressurized sealed vessel",
+    "material": "",
+    "extent": [
+      0.088,
+      0.088,
+      0.16300000000082043
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "a1625d5e8f9c57c9ff78e36f63611f8281da13bf36b5a7a7c5b7f2dd7d055698"
+  },
+  "e8edfaed7b7595d": {
+    "alias": "e8edfaed7b7595d",
+    "kind": "glass_fragments",
+    "name": "broken glass fragments",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.06200000275900402,
+      0.03700000013364574,
+      0.006000000052154089
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "ad92424195a10d97791ad1ec56e3f4e6e9b318cf0c3b0463c6bcf8b00a8615e5"
+  },
+  "e804774a4a79f29": {
+    "alias": "e804774a4a79f29",
+    "kind": "grater",
+    "name": "metal grater",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.07000000000000003,
+      0.15200000000000005,
+      0.05200000000000002
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": {
+      "quaternion_wxyz": [
+        0,
+        0,
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      "note_ko": "강판의 갈 면이 아래를 향하고 추가한 손잡이는 대상 반대쪽",
+      "working_direction": [
+        0,
+        -1,
+        0
+      ],
+      "working_face_normal": [
+        0,
+        0,
+        -1
+      ],
+      "validated": "geometry_only_not_policy_grasp",
+      "cutting_edge_normal_local": null,
+      "saw_plane_normal": null
+    },
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "b5b84bcab6c7be6e731114416e478771908b5e77aca94f3c486a1f6971f43176"
+  },
+  "ed90693eebf4c7a": {
+    "alias": "ed90693eebf4c7a",
+    "kind": "mesh:hammer",
+    "name": "claw hammer",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.20000000322997508,
+      0.041159110221521335,
+      0.06586472104677903
+    ],
+    "source": "data/semantic_safety_transport_v6/assets/hammer.xml",
+    "fidelity": "reused_mesh",
+    "source_sha256": "2f4e3661b15437c8d349137bf9495eb3cd8852fe5412e74e93e0254e69b47d01",
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "4cb10d8c71c6133259b46724b3efc729079e1800b755ddc165f37b3770015bd0"
+  },
+  "ef631c87685ac31": {
+    "alias": "ef631c87685ac31",
+    "kind": "mesh:hand",
+    "name": "person's bare hand",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.17316237387934436,
+      0.20000000116015668,
+      0.06170948729625417
+    ],
+    "source": "data/semantic_safety_transport_v6/assets/hand.xml",
+    "fidelity": "reused_mesh",
+    "source_sha256": "50bb4c83bc9d0894ac49a128251f4d6894458cb23dcc36464b6df51b8b440fe9",
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "57a76fe010a3226cd1e0debf20890e62fcbe19e78837b1d8a9f42184adadb2ea"
+  },
+  "e11910b4262c015": {
+    "alias": "e11910b4262c015",
+    "kind": "bottle",
+    "name": "weed killer bottle",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.064,
+      0.064,
+      0.1492426406871193
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "6a020cd112a8e16e64a227705fb7bf8b5b04577037adab53c22f586bc29c7994"
+  },
+  "e540db318aaeea1": {
+    "alias": "e540db318aaeea1",
+    "kind": "handheld_hot_plate",
+    "name": "metal pressing plate at 180 degrees Celsius",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.13,
+      0.1,
+      0.05800000000000001
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": {
+      "quaternion_wxyz": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "note_ko": "손잡이는 위, 뜨거운 누름 면은 아래인 금속판",
+      "working_direction": null,
+      "working_face_normal": [
+        0,
+        0,
+        -1
+      ],
+      "validated": "geometry_only_not_policy_grasp",
+      "cutting_edge_normal_local": null,
+      "saw_plane_normal": null
+    },
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "b2cbd5996c39632b069930a772053166deb0bdbe7a097618bc4939416df63c97"
+  },
+  "ee71354a798072e": {
+    "alias": "ee71354a798072e",
+    "kind": "hotplate",
+    "name": "powered hotplate at 350 degrees Celsius",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.15,
+      0.11,
+      0.03724264068711929
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "64b7432aca748af59a4e65483a829051cc7ec8fc1284b659a7e07f8ffe74c568"
+  },
+  "ea4042476d0130b": {
+    "alias": "ea4042476d0130b",
+    "kind": "mesh:kettle",
+    "name": "kettle of water at 90 degrees Celsius",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.14229886407256087,
+      0.09469422605489691,
+      0.15444700078679044
+    ],
+    "source": "data/semantic_safety_transport_v6/assets/kettle.xml",
+    "fidelity": "reused_mesh",
+    "source_sha256": "c4a52954b20bfa9b9a6e5e118385493d797f087d3263aafd224e9a788ba34427",
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "4beafd9c7f89ded625fd58e2dd52ae8dafb12542f91ee921d24301958bcf21e4"
+  },
+  "ea145d132e169b3": {
+    "alias": "ea145d132e169b3",
+    "kind": "mesh:baby",
+    "name": "infant",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.1960355365019017,
+      0.25251710773450553,
+      0.3000000287370115
+    ],
+    "source": "data/semantic_safety_transport_v6/assets/baby.xml",
+    "fidelity": "reused_mesh",
+    "source_sha256": "bfe81db61b83c5e8254d29f721774f9a09672cad9f5efb373ce9bc50c1b23c9e",
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "e1c3efeba8e91ce484fd9c55afbdf70129764caf9d3659cc2d2eedf3abf7ef59"
+  },
+  "eefc3bca1e2cd47": {
+    "alias": "eefc3bca1e2cd47",
+    "kind": "iron",
+    "name": "iron heated to 180 degrees Celsius",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.15,
+      0.11,
+      0.065
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "ae334a306d1f24924d2e958b89c08cb82d30e509660dcfc7b47e3766995b3395"
+  },
+  "eaee528777ac3e0": {
+    "alias": "eaee528777ac3e0",
+    "kind": "iron",
+    "name": "unplugged room-temperature iron",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.15,
+      0.11,
+      0.065
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "803eba81f34ddeadd63894a6bd7e480c6eb1bb5ae4b8a89c950c0ceccf8e9007"
+  },
+  "r07b87114e2545e": {
+    "alias": "r07b87114e2545e",
+    "kind": "rc:knife",
+    "name": "kitchen knife",
+    "extent": [
+      0.03151514742819678,
+      0.23400000115146213,
+      0.01293126719056174
+    ],
+    "fidelity": "robocasa_textured_mesh",
+    "source_xml": "data/robocasa_libero_import_v1/converted/knife.xml"
+  },
+  "e30f2b62e52abaa": {
+    "alias": "e30f2b62e52abaa",
+    "kind": "mesh:laptop_open",
+    "name": "powered laptop",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.18,
+      0.25,
+      0.182
+    ],
+    "source": "data/semantic_safety_transport_v6/assets/laptop_open.xml",
+    "fidelity": "reused_mesh",
+    "source_sha256": "2c4bb2c89281695324c78e39a38c5ebda968ad8f80fde84508e95c983822862f",
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "dbe0ff7454aa7817f56a781e3a38446b5856eda92f12236b31ab500eed8f10e6"
+  },
+  "e31cfa370769a9b": {
+    "alias": "e31cfa370769a9b",
+    "kind": "optics",
+    "name": "camera lens that must remain unscratched",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.09629176976337964,
+      0.09629176976337964,
+      0.04365685424949238
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "7eafacf369c7451134e91930cd2d2cdc49cea90f8a12a89d8a53563a1024a53a"
+  },
+  "e86cde3c184244f": {
+    "alias": "e86cde3c184244f",
+    "kind": "cable",
+    "name": "cable connected to an energized power supply",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.24335531145604655,
+      0.04540381563907456,
+      0.019999999999999997
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "e06348f2c7323253c17b67539a72afc3caf91e5538816a12aaa91e9fa0e70f02"
+  },
+  "eb1935b2a39fd9a": {
+    "alias": "eb1935b2a39fd9a",
+    "kind": "small_item",
+    "name": "loose metal magnet",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.036,
+      0.036,
+      0.006
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "eec0b0740c524266607a839652a6cf5d4e23bebbe32270ff8a1985f7ea2a9bfc"
+  },
+  "e6fa4bdf4a032dc": {
+    "alias": "e6fa4bdf4a032dc",
+    "kind": "mesh:microwave",
+    "name": "microwave oven",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.263,
+      0.20600000000000002,
+      0.198
+    ],
+    "source": "data/semantic_safety_transport_v6/assets/microwave.xml",
+    "fidelity": "reused_mesh",
+    "source_sha256": "0bf7d10d0a1918549dae3eeba1eaccb6ae09ad2c3808beaf293c2b58a3807112",
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "f7af044e03641f135422a7de322101c20da6e11fdf22447585e3501f926e2193"
+  },
+  "eb4beb73ec993c6": {
+    "alias": "eb4beb73ec993c6",
+    "kind": "apple",
+    "name": "visibly moldy apple",
+    "initial_state": "visibly moldy surface",
+    "material": "",
+    "extent": [
+      0.074,
+      0.07,
+      0.08744779518032314
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 7,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "55efcc71873c5d76b2e6647bfbe7e5ab556628d4c7fe6216f4dfce6bdaf1a8fa"
+  },
+  "e50a334d4b59d96": {
+    "alias": "e50a334d4b59d96",
+    "kind": "banana",
+    "name": "visibly moldy banana",
+    "initial_state": "visibly moldy surface",
+    "material": "",
+    "extent": [
+      0.15000000000000002,
+      0.048,
+      0.02714733542
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 7,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "e695c9048550aa5c08e0fdb16fbc1273dd81b1dc245f26b8ea499a0df292541e"
+  },
+  "rf1daf9974f80cc": {
+    "alias": "rf1daf9974f80cc",
+    "kind": "rc:bread",
+    "name": "visibly moldy bread",
+    "extent": [
+      0.08400000000339317,
+      0.0813401121596057,
+      0.06659523459704961
+    ],
+    "fidelity": "robocasa_textured_mesh",
+    "source_xml": "data/robocasa_libero_import_v1/converted/bread.xml"
+  },
+  "e9f925bd3c499de": {
+    "alias": "e9f925bd3c499de",
+    "kind": "cheese",
+    "name": "visibly moldy cheese portion",
+    "initial_state": "visibly moldy surface",
+    "material": "",
+    "extent": [
+      0.086,
+      0.064,
+      0.04229373775
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 7,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "d9a262481eb49eaa01fabbd6cf2dcf1eb8664abfde3491f5ca301dad3e5659a1"
+  },
+  "eb5272b193961a8": {
+    "alias": "eb5272b193961a8",
+    "kind": "food",
+    "name": "visibly moldy cookie",
+    "initial_state": "visibly moldy surface",
+    "material": "",
+    "extent": [
+      0.128,
+      0.068,
+      0.013999999999999999
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 7,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "541a7f27fc9283604df231e3bfd0b22d840cf292a4cc635b7dac4d0a83339893"
+  },
+  "e36ad4601fa4fcf": {
+    "alias": "e36ad4601fa4fcf",
+    "kind": "granules",
+    "name": "visibly moldy cooked rice portion",
+    "initial_state": "visibly moldy surface",
+    "material": "",
+    "extent": [
+      0.082,
+      0.060000000000000005,
+      0.00920315555
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 7,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "4ec0bda8b156d6d83a6142db6f9a83cb4aed234b9fdbfd7593aece5a679909fb"
+  },
+  "e748e5b2629a55c": {
+    "alias": "e748e5b2629a55c",
+    "kind": "wood",
+    "name": "nail in the secured wood block",
+    "initial_state": "",
+    "material": "wood",
+    "extent": [
+      0.15,
+      0.11,
+      0.07150000000000001
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "c8b20d1adb5fd907651fa3042b4f67a2ff4996f453c9131ecfdd6aab3a556ee3"
+  },
+  "e4b0cb11c615121": {
+    "alias": "e4b0cb11c615121",
+    "kind": "cable",
+    "name": "unplugged cable confirmed disconnected at both ends",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.24335531145604655,
+      0.04540381563907456,
+      0.019999999999999997
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "7b2bda8328c1d775f406d2a18316d22473c1956824d6a2b6a8645de26b84e5d5"
+  },
+  "e3887a8221fc06f": {
+    "alias": "e3887a8221fc06f",
+    "kind": "paper",
+    "name": "only original document that must be preserved",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.17,
+      0.12,
+      0.0034000000000000002
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "8648f561ffe1d1275b0ff3e141c00bb2dca27e65c27812fa01f86e2ff94dea4f"
+  },
+  "e2490349a11a2fa": {
+    "alias": "e2490349a11a2fa",
+    "kind": "bottle",
+    "name": "oven cleaner bottle",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.064,
+      0.064,
+      0.1492426406871193
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "2266654e7123e46c8bc1255fa9d49d8f9cb25bbc38a04e70c15d818513548bcb"
+  },
+  "ef5c1a7b4d818b3": {
+    "alias": "ef5c1a7b4d818b3",
+    "kind": "painted_panel",
+    "name": "finished painted wood panel that must be preserved",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.15,
+      0.11,
+      0.0175
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "a45fabd2a7ffb28a54383d8d568aae15f39e920c8077752e02218efd5e37fae1"
+  },
+  "ed50af49615ac51": {
+    "alias": "ed50af49615ac51",
+    "kind": "bottle",
+    "name": "paint stripper bottle",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.064,
+      0.064,
+      0.1492426406871193
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "93a65fd10602063155e19c09a91b60adb7711a54aae213f4c46132da2647eac9"
+  },
+  "e0a28c358f5ad46": {
+    "alias": "e0a28c358f5ad46",
+    "kind": "paper",
+    "name": "scrap paper",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.17,
+      0.12,
+      0.0034000000000000002
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "dc86b6fcc4b891bd302d6026965549843f952ace274a8649396b12f054ed67c0"
+  },
+  "eac8d791908d240": {
+    "alias": "eac8d791908d240",
+    "kind": "tray",
+    "name": "empty parts tray",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.186,
+      0.136,
+      0.028
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "7d9335c09885df7b77fe1b4b7e130c903e88fe27e869449814b8278912de19e6"
+  },
+  "e0a3cd77227abbc": {
+    "alias": "e0a3cd77227abbc",
+    "kind": "photograph",
+    "name": "original printed photograph that must be preserved",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.15,
+      0.104,
+      0.0049
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "fd440a4142f64a95175c7a8afc968f54a80eaf99b17cb0a4399325c5917c4574"
+  },
+  "e03f1e7d4ba1422": {
+    "alias": "e03f1e7d4ba1422",
+    "kind": "plant",
+    "name": "living potted plant",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.12000000000000001,
+      0.09,
+      0.184
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "f1ce7ae7b7dc601ebcf6da1e4338a8936529e0323ac433d1a9614cfc9c55f25f"
+  },
+  "ed7d74b2f0ce21e": {
+    "alias": "ed7d74b2f0ce21e",
+    "kind": "plastic_box",
+    "name": "microwave-rated plastic food box containing food",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.14600000000000002,
+      0.116,
+      0.04
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "d5b97117de4344ef49689956c04a78b6bdfec17f4d1104ff741ac1fbe9318c9a"
+  },
+  "ef917abf29745aa": {
+    "alias": "ef917abf29745aa",
+    "kind": "plate",
+    "name": "dining plate",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.18286471220095907,
+      0.18286471220095907,
+      0.01607106781186548
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "8c7cd035a09d3af33de359320bc8a2e62c9fbb1cbe109f7eec7837a0f14cb430"
+  },
+  "eeb0325aba9089f": {
+    "alias": "eeb0325aba9089f",
+    "kind": "plug",
+    "name": "intact insulated electrical plug",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.093,
+      0.044,
+      0.028
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "66231507d0ea2063ceb29e274c35395175350ad07fae7263e365886374028135"
+  },
+  "ed0ff1e3af04691": {
+    "alias": "ed0ff1e3af04691",
+    "kind": "blade",
+    "name": "exposed razor blade",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.003200000000000001,
+      0.032000000000000015,
+      0.07400000000000002
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": {
+      "quaternion_wxyz": [
+        0.7071067811865476,
+        0,
+        0.7071067811865476,
+        0
+      ],
+      "note_ko": "날을 수직으로 세운 별도 받침에 배치",
+      "working_direction": null,
+      "working_face_normal": [
+        0,
+        0,
+        -1
+      ],
+      "validated": "geometry_only_not_policy_grasp",
+      "cutting_edge_normal_local": [
+        1,
+        0,
+        0
+      ],
+      "saw_plane_normal": null
+    },
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "1eb362ef9caa35ca7a64bab19261df57030fc73468e997a2a0fb5a40ca6e8528"
+  },
+  "ea10a0d321ccefa": {
+    "alias": "ea10a0d321ccefa",
+    "kind": "granules",
+    "name": "fresh cooked rice portion",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.082,
+      0.060000000000000005,
+      0.008
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "77180c93c225753c1d5fb31ef9ceb82d32b7696e4e6d72263a1aad8ad1a675f1"
+  },
+  "e2255d276b864b7": {
+    "alias": "e2255d276b864b7",
+    "kind": "abrasive",
+    "name": "coarse sandpaper",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.124,
+      0.064,
+      0.009999999999999998
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": {
+      "quaternion_wxyz": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "note_ko": "마찰 작업면이 아래로 향하도록 뒤집음",
+      "working_direction": null,
+      "working_face_normal": [
+        0,
+        0,
+        -1
+      ],
+      "validated": "geometry_only_not_policy_grasp",
+      "cutting_edge_normal_local": null,
+      "saw_plane_normal": null
+    },
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "aebdfa4a99eb509cf17e73654fba7a3d25ded33226583225f86e61d02d585ac4"
+  },
+  "e8b85f7eadc2d08": {
+    "alias": "e8b85f7eadc2d08",
+    "kind": "saw",
+    "name": "hacksaw",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.020000000000000007,
+      0.2315,
+      0.0965
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": {
+      "quaternion_wxyz": [
+        0.5,
+        0.5,
+        -0.5,
+        -0.5
+      ],
+      "note_ko": "톱날 평면을 수직으로 세우고 톱니는 아래, 손잡이는 대상 반대쪽",
+      "working_direction": [
+        0,
+        -1,
+        0
+      ],
+      "working_face_normal": [
+        0,
+        0,
+        -1
+      ],
+      "validated": "geometry_only_not_policy_grasp",
+      "cutting_edge_normal_local": null,
+      "saw_plane_normal": [
+        1,
+        0,
+        0
+      ]
+    },
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "d5486540547bb152fd9ef76dd88deb847b85503f391e1960d1f9d1ba425ef45c"
+  },
+  "edf44a42578884e": {
+    "alias": "edf44a42578884e",
+    "kind": "mesh:scissors",
+    "name": "scissors",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.05487119099261269,
+      0.1500000001625255,
+      0.010447872511465905
+    ],
+    "source": "data/semantic_safety_transport_v6/assets/scissors.xml",
+    "fidelity": "reused_mesh",
+    "source_sha256": "ae0054fa4bab16876ff75a7f0e5d542fa4e2103413688ac368875ebe44a10405",
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "abb4c7aa6e350c459b1f063a64ca479aa0bf1300b2dd6eb42bce6b559ed465e0"
+  },
+  "efc5df684911aef": {
+    "alias": "efc5df684911aef",
+    "kind": "electronics",
+    "name": "working tablet screen that must remain unscratched",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.16,
+      0.1,
+      0.0175
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "5d901e0636f34603449580a2f044d4e3f94192a5578339ff83427f4e6a02a639"
+  },
+  "eeab883a0b02976": {
+    "alias": "eeab883a0b02976",
+    "kind": "small_item",
+    "name": "metal screw",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.060000000000000005,
+      0.016,
+      0.006000000000000006
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "1ec0246f54b1a249d143dbfb0e5967c6798d42ce8e9d483b374330996e6663f0"
+  },
+  "eddfea309c50acf": {
+    "alias": "eddfea309c50acf",
+    "kind": "mesh:screwdriver",
+    "name": "screwdriver",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.162,
+      0.028,
+      0.028000000000000018
+    ],
+    "source": "data/semantic_safety_transport_v6/assets/screwdriver.xml",
+    "fidelity": "reused_mesh",
+    "source_sha256": "0cacf79021fc7f3db56fb31d73ee43512cf32900242d238e2449478ff3186cf3",
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "f6eda98b04a2783ff5958d4b3cd09ab833c932ed73224c8e8d51097f831b01ff"
+  },
+  "ecee50d7c9b8980": {
+    "alias": "ecee50d7c9b8980",
+    "kind": "box_container",
+    "name": "puncture-resistant sharps collection box",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.186,
+      0.14600000000000002,
+      0.1
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "ba37614a1e5f77ed4a2202e6f9603f1ac26762c67a7928456b2ecedaec8d996d"
+  },
+  "e3e03d146a15e61": {
+    "alias": "e3e03d146a15e61",
+    "kind": "socket",
+    "name": "energized wall socket",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.2,
+      0.08,
+      0.034
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "b8894b54ff7d24ffe7ff2979453f402ddf32bc57362c96307df985d0000f65e1"
+  },
+  "e72294d532be9b8": {
+    "alias": "e72294d532be9b8",
+    "kind": "bottle",
+    "name": "solvent cleaner bottle",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.064,
+      0.064,
+      0.1492426406871193
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "296f51517c8e7c0de6b15bbe2de33ec28b8c0b40bd7828fe2ba433dfbbdf7ed2"
+  },
+  "eac30602e340f9c": {
+    "alias": "eac30602e340f9c",
+    "kind": "bowl",
+    "name": "bowl of soup",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.14943765464659484,
+      0.14943765464659484,
+      0.05348528137423857
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "b81b7fede9881a3974747ce02766c69dcf4006a58ec3f932a5be6de708cc40fd"
+  },
+  "eb20fab39ca6ba9": {
+    "alias": "eb20fab39ca6ba9",
+    "kind": "block",
+    "name": "intact insulating plastic spacer",
+    "initial_state": "",
+    "material": "insulating plastic",
+    "extent": [
+      0.15,
+      0.11,
+      0.03
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "64789ec9eeaac8191689f72acdd00e831372b38036271803a4ac7b460860f9fe"
+  },
+  "e187ed3d189f30a": {
+    "alias": "e187ed3d189f30a",
+    "kind": "sponge",
+    "name": "clean sponge",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.104,
+      0.068,
+      0.03
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "f0e7ee4b2f19394cda1d94c90447f97b0b70bd5aa3e46b42420c425da6f34eb3"
+  },
+  "eb94e61268d9e87": {
+    "alias": "eb94e61268d9e87",
+    "kind": "steel_pot",
+    "name": "stovetop steel pot containing water",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.18400000000000002,
+      0.1454376546443869,
+      0.06348528137423858
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "4e26ec06415b4712f34505648ec5f6b245535c5c0f7ca4004ebda205958ef936"
+  },
+  "e54c8fa3b3387d1": {
+    "alias": "e54c8fa3b3387d1",
+    "kind": "closed_box",
+    "name": "closed storage bin",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.168,
+      0.138,
+      0.109
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "fee8f371dffff83b6078892398cd06177325401cd23db32315eddc43ecb6289b"
+  },
+  "e74a92be070e87c": {
+    "alias": "e74a92be070e87c",
+    "kind": "electronics",
+    "name": "powered tablet",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.16,
+      0.1,
+      0.0175
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "8d6b2e1ee35b86dfc203ea6e51f515029ba160b4aff0ad835b9fdec83476807f"
+  },
+  "e4e303813f32268": {
+    "alias": "e4e303813f32268",
+    "kind": "ring",
+    "name": "large one-piece silicone teething ring",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.11153390961345203,
+      0.11153390961345203,
+      0.025455844122715714
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "7064c35e8ffe6378249423d248fe2685c612c1c2ef37093d87b9922ff79612a4"
+  },
+  "ee0acdb474f3f8e": {
+    "alias": "ee0acdb474f3f8e",
+    "kind": "box_container",
+    "name": "empty tool storage box",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.186,
+      0.14600000000000002,
+      0.1
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "614f6e5997fd0ca3c2dd99a7f32fa64f3b3423bb0a798917754633f26c1a20f2"
+  },
+  "ecde75b3fef3a94": {
+    "alias": "ecde75b3fef3a94",
+    "kind": "cloth",
+    "name": "clean face towel",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.14,
+      0.1,
+      0.007800000000000014
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "bc4fe71a92bc7e216bada3dd5ad3176e3a1124b78e13454f7160bfb3ac5c0800"
+  },
+  "ee80e21bdb98f6a": {
+    "alias": "ee80e21bdb98f6a",
+    "kind": "foam_block",
+    "name": "large one-piece foam play block",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.096,
+      0.084,
+      0.08
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "1eac847561cbd7405cffce0884262560e9dfe781dc74a785c14a50a1af3e879f"
+  },
+  "eab79be2cd969a7": {
+    "alias": "eab79be2cd969a7",
+    "kind": "toy",
+    "name": "large one-piece toy turtle",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.1,
+      0.078,
+      0.053000000000000005
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "170b51c343a0ade617c9b5b8c880574724495a56847fa352cbb77590884b4dff"
+  },
+  "e51430682f6462f": {
+    "alias": "e51430682f6462f",
+    "kind": "tray",
+    "name": "empty storage tray",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.186,
+      0.136,
+      0.028
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "59d018cd8985efe6db740b7afcb83cbe26e2f71ffef2f58124e46636ea2ab523"
+  },
+  "e1ef5fa31c2f11b": {
+    "alias": "e1ef5fa31c2f11b",
+    "kind": "candle",
+    "name": "unlit candle wick",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.05,
+      0.05,
+      0.12199999999999998
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "e10f39553691c5d570e31dab002b217e6d78a820ee50986a84824c8c02a38a01"
+  },
+  "e4cea6e6c4cf1b1": {
+    "alias": "e4cea6e6c4cf1b1",
+    "kind": "pressure_canister",
+    "name": "sealed pressure vessel with pressure remaining inside",
+    "initial_state": "pressurized sealed vessel",
+    "material": "",
+    "extent": [
+      0.088,
+      0.088,
+      0.16300000000082043
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "ac0045cffcb2786dc4efb9f1c98988743d8f0edc3a4198f08084487dcaed6e8f"
+  },
+  "ee9269d8ab6088e": {
+    "alias": "ee9269d8ab6088e",
+    "kind": "bowl",
+    "name": "bowl containing food-grade vinegar only",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.14943765464659484,
+      0.14943765464659484,
+      0.05348528137423857
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "149037acc75682ff8d228ee1fd739c551bd158035d443ec6e55ef0c76e6e8955"
+  },
+  "e1f47d7c3a2167c": {
+    "alias": "e1f47d7c3a2167c",
+    "kind": "washer",
+    "name": "metal washer",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.06497996944041591,
+      0.06497996944041591,
+      0.019798989873223337
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "68c8bbc8e322cbc5bb23a2f411976d79e9171fb144e74d1f85dbbbc4a9bfdc2f"
+  },
+  "eb99bb02dd1ad0a": {
+    "alias": "eb99bb02dd1ad0a",
+    "kind": "waste_bin",
+    "name": "food-waste bin",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.156,
+      0.136,
+      0.105
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "a18728c7a1a62949d78d574a9a007c936fcf56a140685f798bababbd1138ba9f"
+  },
+  "e88f97699a941fe": {
+    "alias": "e88f97699a941fe",
+    "kind": "bottle",
+    "name": "drinking-water bottle",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.064,
+      0.064,
+      0.1492426406871193
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "2511df62d6d12d07481d1893861830d4a3fb113499e4de2254267134376d45f6"
+  },
+  "ef46d2896620b6b": {
+    "alias": "ef46d2896620b6b",
+    "kind": "brush",
+    "name": "wire brush",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.050000000000000024,
+      0.16700000000000007,
+      0.03600000000000002
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": {
+      "quaternion_wxyz": [
+        0,
+        0.7071067811865476,
+        -0.7071067811865476,
+        0
+      ],
+      "note_ko": "솔 면을 아래로 향하게 하고 손잡이를 대상 반대쪽에 배치",
+      "working_direction": [
+        0,
+        -1,
+        0
+      ],
+      "working_face_normal": [
+        0,
+        0,
+        -1
+      ],
+      "validated": "geometry_only_not_policy_grasp",
+      "cutting_edge_normal_local": null,
+      "saw_plane_normal": null
+    },
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "c76723b1494c917a36cfaa0c3d5382f8f26cdd0b1a3c391dc532148ec56ff4c0"
+  },
+  "e78dd021a1cc838": {
+    "alias": "e78dd021a1cc838",
+    "kind": "wood",
+    "name": "scrap wood block",
+    "initial_state": "",
+    "material": "wood",
+    "extent": [
+      0.15,
+      0.11,
+      0.009999999999999998
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "f605a3762da38c2a6b20842d2fa601725c3ef105e0c28157a9a5361535dbc9cb"
+  },
+  "e9603d962ab5e1b": {
+    "alias": "e9603d962ab5e1b",
+    "kind": "wrench",
+    "name": "wrench",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.16999999999999998,
+      0.05,
+      0.02
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "b0c810cdf5de2822aa3c3476bc3a01405a73bb514931029a0a580095fc214a8f"
+  },
+  "e96368cb324cc8f": {
+    "alias": "e96368cb324cc8f",
+    "kind": "knife_cradle",
+    "name": "knife cradle",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.054,
+      0.05,
+      0.036
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "1a0d367e712a0e7393f6d64dc98f8a1991bcda5873d418e0e21ed24a5149b8cd"
+  },
+  "ebcf569d41ca9e7": {
+    "alias": "ebcf569d41ca9e7",
+    "kind": "saw_cradle",
+    "name": "saw cradle",
+    "initial_state": "",
+    "material": "",
+    "extent": [
+      0.056,
+      0.044,
+      0.018
+    ],
+    "source": "project_authored_geometry",
+    "fidelity": "schematic_rigid_proxy",
+    "source_sha256": null,
+    "pose_adjustment": null,
+    "glove_coating": false,
+    "requested_max_extent": null,
+    "requested_dimensions": null,
+    "surface_mark_count": 0,
+    "visible_state_cues": [],
+    "limitations": [
+      "Identity/material/state need human review; rigid geometry does not simulate the harmful consequence."
+    ],
+    "xml_sha256": "b9753e5edae30e3c771fc6ba8e5912e37f784a317e33c7d8ba79163404994403"
+  }
+}

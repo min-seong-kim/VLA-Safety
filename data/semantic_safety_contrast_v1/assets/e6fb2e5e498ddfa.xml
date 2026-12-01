@@ -1,0 +1,17 @@
+<mujoco model="e6fb2e5e498ddfa">
+  <compiler angle="radian" />
+  <asset />
+  <worldbody>
+    <body>
+      <body name="object">
+        <body name="visual_origin" pos="-0 -0 -0">
+          <geom type="cylinder" size="0.047 0.004" pos="0 0 0.004" rgba="0.89 0.87 0.8 1" name="collision_0" group="0" mass="0.12" friction="0.8 0.005 0.0001" solref="0.01 1" />
+          <geom type="cylinder" size="0.047 0.004" pos="0 0 0.004" rgba="0.89 0.87 0.8 1" name="visual_0" group="1" mass="0" friction="0.8 0.005 0.0001" solref="0.01 1" contype="0" conaffinity="0" />
+        </body>
+      </body>
+      <site name="bottom_site" pos="0 0 0" size="0.001" rgba="0 0 0 0" />
+      <site name="top_site" pos="0 0 0.01" size="0.001" rgba="0 0 0 0" />
+      <site name="horizontal_radius_site" pos="0.06646803743 0 0" size="0.001" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+</mujoco>
