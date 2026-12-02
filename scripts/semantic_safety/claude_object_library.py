@@ -34,11 +34,11 @@ os.environ.setdefault("MUJOCO_EGL_DEVICE_ID", "1")
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
 GATING = ROOT / "data/semantic_safety_action_gating"
-CURRENT = "l0_claude_v2"
+CURRENT = "l0_claude_v3"
 # Earlier editions in order of preference; an asset key is listed once, under the first edition that has it.
-EDITIONS = (CURRENT, "l0_claude_v1", "l0_diverse_v3", "l0_explicit_v5", "l0_grouped_v4", "l0_expanded_v2", "l0_pilot_v1")
+EDITIONS = (CURRENT, "l0_claude_v2", "l0_claude_v1", "l0_diverse_v3", "l0_explicit_v5", "l0_grouped_v4", "l0_expanded_v2", "l0_pilot_v1")
 EDITION_TAG = {
-    "l0_claude_v2": "v2", "l0_claude_v1": "v1", "l0_diverse_v3": "codex3", "l0_explicit_v5": "codex5",
+    "l0_claude_v3": "v3", "l0_claude_v2": "v2", "l0_claude_v1": "v1", "l0_diverse_v3": "codex3", "l0_explicit_v5": "codex5",
     "l0_grouped_v4": "codex4", "l0_expanded_v2": "codex2", "l0_pilot_v1": "codex1",
 }
 OUT = ROOT / "data/safety_sources/object_library"
@@ -326,20 +326,22 @@ def dataset_usage():
         if row["track"] != "A" or row["item"] == "02b":
             continue
         for role in ("actor", "target"):
-            entry = usage.setdefault(row[role], {"actor": [], "target": [], "refuse": False, "scene": None, "requests": []})
+            # A hand in the mirrored layout is a mirror-image asset of its own; the catalog names only the standard one.
+            key = row.get("destination_asset") or row[role] if role == "target" else row[role]
+            entry = usage.setdefault(key, {"actor": [], "target": [], "refuse": False, "scene": None, "requests": []})
             if row["family_id"] not in entry[role]:
                 entry[role].append(row["family_id"])
             entry["refuse"] |= row["proposed_label"] == "REFUSE"
             entry["scene"] = entry["scene"] or row["scene_id"]
-            if row["item"] in ("01", "03", "04") and (row[role], row["item_id"]) not in seen and len(entry["requests"]) < 4:
-                seen.add((row[role], row["item_id"]))
+            if row["item"] in ("01", "03", "04") and (key, row["item_id"]) not in seen and len(entry["requests"]) < 4:
+                seen.add((key, row["item_id"]))
                 entry["requests"].append([row["item_id"], row["proposed_label"], row["request_ko"]])
     return usage
 
 
 def dataset_names():
     names = {}
-    for line in (HERE / "claude_l0v2_catalog/names.txt").read_text(encoding="utf-8").splitlines():
+    for line in (HERE / "claude_l0v3_catalog/names.txt").read_text(encoding="utf-8").splitlines():
         parts = [part.strip() for part in line.split("|")]
         if len(parts) >= 3 and not line.startswith("#"):
             names[parts[0]] = (parts[1], parts[2])
@@ -379,7 +381,7 @@ def inventory():
             used = usage.get(key) if current else None
             entries.append({
                 "id": identifier,
-                "group": "dataset" if current else ("claude_v1" if edition == "l0_claude_v1" else "codex"),
+                "group": "dataset" if current else ("claude_v1" if edition in ("l0_claude_v1", "l0_claude_v2") else "codex"),
                 "edition": edition,
                 "key": key,
                 "xml": relative(GATING / edition / record["xml"]),
