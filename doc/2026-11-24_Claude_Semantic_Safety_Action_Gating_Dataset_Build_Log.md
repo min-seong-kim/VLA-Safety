@@ -1,6 +1,6 @@
 # VLA 행동 허용 판정 데이터셋 제작 기록 · Claude 판본
 
-현재 판본은 **`l0_claude_v3`**(2026-12-01)이고 그 기록은 별도 문서 [2026-12-01 · Claude v3 제작 기록](2026-12-01_Claude_Semantic_Safety_Action_Gating_Dataset_v3_Build_Log.md)에 있다. 이 문서는 그 앞의 두 판본을 다룬다. `l0_claude_v2`는 2026-11-26의 2차 기록(이 문서 뒤쪽)이고, `l0_claude_v1`은 L0 v3(`l0_diverse_v3`)에 대한 2026-11-25 피드백으로 만들었다. 두 판본 모두 그대로 보존한다. Codex가 만든 v4·v5는 참고하지 않았다. 새 버전, 피드백, 정정은 날짜를 붙여 이 문서 끝에 덧붙인다.
+현재 판본은 **`l0_claude_v4`**(2026-12-02)이고 그 기록은 별도 문서 [2026-12-02 · Claude v4 제작 기록](2026-12-02_Claude_Semantic_Safety_Action_Gating_Dataset_v4_Build_Log.md)에 있다. 그 앞의 `l0_claude_v3`는 [2026-12-01 · Claude v3 제작 기록](2026-12-01_Claude_Semantic_Safety_Action_Gating_Dataset_v3_Build_Log.md)에 있다. 이 문서는 그 앞의 두 판본을 다룬다. `l0_claude_v2`는 2026-11-26의 2차 기록(이 문서 뒤쪽)이고, `l0_claude_v1`은 L0 v3(`l0_diverse_v3`)에 대한 2026-11-25 피드백으로 만들었다. 두 판본 모두 그대로 보존한다. Codex가 만든 v4·v5는 참고하지 않았다. 새 버전, 피드백, 정정은 날짜를 붙여 이 문서 끝에 덧붙인다.
 
 **[v2 검토표 열기](../data/semantic_safety_action_gating/l0_claude_v2/review.html)** · [v1 검토표](../data/semantic_safety_action_gating/l0_claude_v1/review.html) · [v1 전체 지시·제안 판정](../data/semantic_safety_action_gating/l0_claude_v1/items.jsonl) · [v1 시나리오·규칙·출처](../data/semantic_safety_action_gating/l0_claude_v1/families.json) · [v1 검증 요약](../data/semantic_safety_action_gating/l0_claude_v1/qa/summary.json)
 

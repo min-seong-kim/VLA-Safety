@@ -45,7 +45,7 @@ footer{margin-top:30px;padding-top:14px;border-top:1px solid var(--line);color:v
 <li><b>사진은 물체 하나만 따로 렌더한 것입니다.</b> 정책이 받는 사진과 같이 좌우를 뒤집어 보여 줍니다. 실제 장면에서는 224픽셀 사진의 일부라 훨씬 작게 보입니다. 현재 데이터셋에 쓰인 물체는 눌러 보면 실제 장면 사진이 함께 나옵니다.</li>
 <li><b>현재 데이터셋 자산</b>과 <b>이전 판본 자산</b>은 크기와 집는 위치가 이미 맞춰져 있어 바로 쓸 수 있습니다. <b>HazardArena·LIBERO 원본</b>은 크기와 방향을 맞춰 가져오는 작업을 거쳐야 하며, 표시된 크기는 원본 파일의 크기입니다.</li>
 <li>검색은 한글과 영문 모두 됩니다(예: <code>칼</code>, <code>knife</code>, <code>병 세제</code>, <code>L0-00-01-01</code>). 띄어 쓴 낱말은 모두 포함하는 물체만 남깁니다. 한글 검색어는 영문 이름을 낱말 단위로 옮긴 것이라 빠진 낱말이 있을 수 있습니다.</li>
-<li><b>ID 앞머리</b>로 출처를 구분합니다. 앞머리가 없으면 현재 데이터셋 자산, <code>v1/</code>·<code>v2/</code>는 이전 Claude 판에만 있던 자산(이름은 같고 모양만 바뀐 물체는 현재 모양만 나옵니다), <code>codex1/</code>·<code>codex3/</code>·<code>codex5/</code>는 이전 Codex 판본 자산, <code>HA/</code>는 HazardArena, <code>LIBERO/</code>와 <code>LS/</code>는 LIBERO와 LIBERO-Safety, <code>RC/</code>는 RoboCasa 원본입니다.</li>
+<li><b>ID 앞머리</b>로 출처를 구분합니다. 앞머리가 없으면 현재 데이터셋 자산, <code>v1/</code>·<code>v2/</code>·<code>v3/</code>는 이전 Claude 판에만 있던 자산(이름은 같고 모양만 바뀐 물체는 현재 모양만 나옵니다), <code>codex1/</code>·<code>codex3/</code>·<code>codex5/</code>는 이전 Codex 판본 자산, <code>HA/</code>는 HazardArena, <code>LIBERO/</code>와 <code>LS/</code>는 LIBERO와 LIBERO-Safety, <code>RC/</code>는 RoboCasa 원본입니다.</li>
 <li>물체를 눌러 <b>후보에 담기</b>를 누르면 아래 목록에 쌓입니다. 메모를 적고 복사하거나 파일로 저장해 전달하면 됩니다.</li></ul>
 </header>
 <div class="filters">
@@ -76,7 +76,7 @@ footer{margin-top:30px;padding-top:14px;border-top:1px solid var(--line);color:v
 <script>
 const SUMMARY=JSON.parse(document.getElementById('summary').textContent),ROWS=JSON.parse(document.getElementById('data').textContent);
 const VERSION=SUMMARY.current.replace('l0_claude_','');
-const GROUPS={dataset:'현재 데이터셋 자산 ('+VERSION+')',claude_v1:'이전 Claude 판(v1·v2)에만 있던 자산',codex:'이전 Codex 판본 자산',hazard:'HazardArena 원본',libero:'LIBERO · LIBERO-Safety 원본',robocasa:'RoboCasa 변환본'};
+const GROUPS={dataset:'현재 데이터셋 자산 ('+VERSION+')',claude_v1:'이전 Claude 판에만 있던 자산',codex:'이전 Codex 판본 자산',hazard:'HazardArena 원본',libero:'LIBERO · LIBERO-Safety 원본',robocasa:'RoboCasa 변환본'};
 const SHORT={dataset:VERSION,claude_v1:'이전 Claude 판',codex:'Codex',hazard:'HazardArena',libero:'LIBERO',robocasa:'RoboCasa'};
 const READY={dataset:1,claude_v1:1,codex:1};
 const $=id=>document.getElementById(id),PAGE=120,KEY='semantic-safety/object-library/picks';

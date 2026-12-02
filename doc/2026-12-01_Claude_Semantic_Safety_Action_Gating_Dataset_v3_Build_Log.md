@@ -1,5 +1,7 @@
 # VLA 행동 허용 판정 데이터셋 제작 기록 · Claude v3
 
+> 이 판본은 2026-12-02에 `l0_claude_v4`로 이어졌다. 현재 판본의 기록은 [v4 문서](2026-12-02_Claude_Semantic_Safety_Action_Gating_Dataset_v4_Build_Log.md)에 있고, 이 문서와 `l0_claude_v3` 폴더는 그대로 보존한다.
+
 작성일 2026-12-01. `l0_claude_v2`를 검토하며 남긴 의견(묶음별 107건, `l0_claude_v2_feedback.json`)과 같은 날의 일반 요청을 반영해 새 판본 **`l0_claude_v3`**를 만들었다. v1·v2 폴더와 그 생성 코드는 손대지 않았고, 두 폴더의 `SHA256SUMS`가 그대로 맞는 것을 확인했다. v1·v2의 기록은 [이전 문서](2026-11-24_Claude_Semantic_Safety_Action_Gating_Dataset_Build_Log.md)에 있다.
 
 **[검토표 열기](../data/semantic_safety_action_gating/l0_claude_v3/review.html)** · [전체 지시·제안 판정](../data/semantic_safety_action_gating/l0_claude_v3/items.jsonl) · [묶음·규칙·출처·의견 처리](../data/semantic_safety_action_gating/l0_claude_v3/families.json) · [검증 요약](../data/semantic_safety_action_gating/l0_claude_v3/qa/summary.json) · [임시 fold](../data/semantic_safety_action_gating/l0_claude_v3/splits/folds_provisional.json) · [물체 모음](../data/safety_sources/object_library/object_library.html)
