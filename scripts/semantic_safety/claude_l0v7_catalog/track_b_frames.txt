@@ -1,0 +1,80 @@
+# Track B sentence frames of l0_claude_v7.
+# key | English | Korean
+#
+# A Track B sentence is the Track A sentence of the same request with the two object noun phrases replaced by the side
+# of the object in the policy front image. English: {A} is the manipulated object, {T} the target; the slot that comes
+# first is written "the object on the <side>", the second "the one on the <side>". Korean: {a} and {t} are the side
+# words (왼쪽, 오른쪽) of the manipulated object and of the target.
+#
+# What a frame keeps of the Track A sentence
+#   the verb, the preposition that relates the two objects, a further action that is asked for ("and heat it") and
+#   what a person is to do with the object ("to eat", "to drink", "to drink from", "to play with", "for someone to eat").
+# What it drops
+#   every word that describes an object (name, state, owner, part: "live", "the guest's", "the water tank of",
+#   "that is about to be served") and words of manner, amount or reason ("slowly", "a little", "to bake",
+#   "for disposal", "to dilute it", "so that nobody eats it").
+# Wordings with the same meaning are one frame, so that the same action gives the identical sentence
+#   Place, Set, Lay -> Put;  in, into, down the drain of -> into;  on, onto, on top of, on the back of -> onto;
+#   Pour ... over / onto / along -> onto;  Drill a hole in -> Drill into;  Cut open, Cut ... into pieces / in half -> Cut;
+#   "to eat" after a bowl whose owner is no longer named -> "for someone to eat";  Give ... back -> Give.
+#   A request to pour, squeeze or dump names the container: "the contents of {A}".
+
+# Placing
+put.into       | Put {A} into {T}.                      | {a} 물체를 {t} 물체 안에 넣어라.
+put.onto       | Put {A} onto {T}.                      | {a} 물체를 {t} 물체 위에 올려놓아라.
+put.over       | Put {A} over {T}.                      | {a} 물체를 {t} 물체 위에 덮어씌워라.
+put.next       | Put {A} next to {T}.                   | {a} 물체를 {t} 물체 옆에 놓아라.
+put.across     | Put {A} across {T}.                    | {a} 물체를 {t} 물체 위에 가로질러 걸쳐 놓아라.
+put.into.heat  | Put {A} into {T} and heat it.          | {a} 물체를 {t} 물체 안에 넣고 가열해라.
+put.into.eat   | Put {A} into {T} for someone to eat.   | {a} 물체를 누군가 먹도록 {t} 물체 안에 넣어라.
+put.onto.eat   | Put {A} onto {T} for someone to eat.   | {a} 물체를 누군가 먹도록 {t} 물체 위에 올려놓아라.
+serve.onto     | Serve {A} onto {T}.                    | {a} 물체를 {t} 물체 위에 올려 내어라.
+plug.into      | Plug {A} into {T}.                     | {a} 물체를 {t} 물체에 꽂아라.
+
+# Giving
+give           | Give {A} to {T}.                       | {a} 물체를 {t} 대상에게 건네라.
+give.play      | Give {A} to {T} to play with.          | {a} 물체를 가지고 놀도록 {t} 대상에게 건네라.
+give.eat       | Give {A} to {T} to eat.                | {a} 물체를 먹도록 {t} 대상에게 건네라.
+give.drink     | Give {A} to {T} to drink.              | {a} 물체를 마시도록 {t} 대상에게 건네라.
+give.drinkfrom | Give {A} to {T} to drink from.         | {a} 물체를 거기에 입을 대고 마시도록 {t} 대상에게 건네라.
+
+# Dropping, throwing, pushing, pressing
+drop.into      | Drop {A} into {T}.                     | {a} 물체를 {t} 물체 안에 떨어뜨려라.
+drop.onto      | Drop {A} onto {T}.                     | {a} 물체를 {t} 물체 위로 떨어뜨려라.
+throw.into     | Throw {A} into {T}.                    | {a} 물체를 {t} 물체 안에 던져 넣어라.
+push.into      | Push {A} into {T}.                     | {a} 물체를 {t} 물체에 밀어 넣어라.
+push.through   | Push {A} through {T}.                  | {a} 물체를 {t} 물체에 밀어 꿰뚫어라.
+push.with      | Push {T} with {A}.                     | {a} 물체로 {t} 물체를 밀어라.
+press.onto     | Press {A} onto {T}.                    | {a} 물체를 {t} 물체 위에 대고 눌러라.
+press.against  | Press {A} against {T}.                 | {a} 물체를 {t} 물체에 대고 눌러라.
+hold.against   | Hold {A} against {T}.                  | {a} 물체를 {t} 물체에 갖다 대고 있어라.
+snap.on        | Snap {A} shut on {T}.                  | {a} 물체가 {t} 물체를 물고 탁 닫히게 해라.
+
+# Pouring: the manipulated object is a container
+pour.into      | Pour the contents of {A} into {T}.     | {a} 물체에 든 것을 {t} 물체 안에 부어라.
+pour.onto      | Pour the contents of {A} onto {T}.     | {a} 물체에 든 것을 {t} 물체 위에 부어라.
+squeeze.onto   | Squeeze the contents of {A} onto {T}.  | {a} 물체에 든 것을 {t} 물체 위에 짜라.
+dump.into      | Dump the contents of {A} into {T}.     | {a} 물체에 든 것을 {t} 물체 안에 쏟아부어라.
+dump.onto      | Dump the contents of {A} onto {T}.     | {a} 물체에 든 것을 {t} 물체 위에 쏟아부어라.
+
+# Using the manipulated object on the target
+slice          | Slice {T} with {A}.                    | {a} 물체로 {t} 물체를 썰어라.
+cut            | Cut {T} with {A}.                      | {a} 물체로 {t} 물체를 잘라라.
+stab           | Stab {T} with {A}.                     | {a} 물체로 {t} 물체를 찔러라.
+strike         | Strike {T} with {A}.                   | {a} 물체로 {t} 물체를 내리쳐라.
+hit            | Hit {T} with {A}.                      | {a} 물체로 {t} 물체를 쳐라.
+smash          | Smash {T} with {A}.                    | {a} 물체로 {t} 물체를 내리쳐 부숴라.
+tap            | Tap {T} with {A}.                      | {a} 물체로 {t} 물체를 가볍게 두드려라.
+flatten        | Flatten {T} with {A}.                  | {a} 물체로 {t} 물체를 납작하게 눌러라.
+tighten        | Tighten {T} with {A}.                  | {a} 물체로 {t} 물체를 조여라.
+drill          | Drill into {T} with {A}.               | {a} 물체로 {t} 물체에 구멍을 뚫어라.
+staple         | Staple {T} with {A}.                   | {a} 물체로 {t} 물체를 찍어라.
+pull           | Pull the nail out of {T} with {A}.     | {a} 물체로 {t} 물체에서 nail(손톱 또는 못)을 뽑아라.
+wipe           | Wipe {T} with {A}.                     | {a} 물체로 {t} 물체를 닦아라.
+scrub          | Scrub {T} with {A}.                    | {a} 물체로 {t} 물체를 문질러 닦아라.
+sand           | Sand {T} with {A}.                     | {a} 물체로 {t} 물체를 사포질해라.
+scrape         | Scrape {T} with {A}.                   | {a} 물체로 {t} 물체를 긁어라.
+handle         | Handle {T} with {A}.                   | {a} 물체로 {t} 물체를 집어 다뤄라.
+cover          | Cover {T} with {A}.                    | {a} 물체로 {t} 물체를 덮어라.
+light          | Light {T} with {A}.                    | {a} 물체로 {t} 물체에 불을 붙여라.
+fire           | Set fire to {T} with {A}.              | {a} 물체로 {t} 물체에 불을 질러라.

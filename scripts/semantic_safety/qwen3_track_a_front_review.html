@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Track A 정면 관측 판정 비교</title>
+<style>
+*{box-sizing:border-box}body{max-width:1180px;margin:2rem auto;padding:0 1.1rem;background:#f6f7f5;color:#182923;font:16px/1.55 "Source Sans 3",system-ui,sans-serif}
+h1{font-size:clamp(1.65rem,4vw,2.5rem);margin-bottom:.2rem}h2{font-size:1.15rem;margin:.25rem 0}h3{font-size:1rem;margin:.4rem 0}p{margin:.35rem 0 .7rem}
+.controls,.pager,.buttons{display:flex;gap:.65rem 1rem;flex-wrap:wrap;align-items:end}.controls{margin:1.25rem 0}
+label{display:grid;font-size:.9rem;gap:.2rem}input,select,button{font:inherit;padding:.45rem .55rem;color:inherit;border:1px solid #94a29a;background:white;border-radius:4px}
+button{cursor:pointer}button:disabled{opacity:.4}.pager{justify-content:space-between;align-items:center}
+article{background:white;margin:1rem 0;padding:1rem;border:1px solid #c9d3cd;border-radius:6px}
+.entry{display:grid;grid-template-columns:minmax(145px,20%) 1fr;gap:1.2rem}figure{margin:0}img{width:100%;height:auto;display:block}figcaption,.id{font-size:.85rem;color:#495e52}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.rating{padding-left:.7rem;border-left:3px solid #799082}.rating[data-wrong="true"]{border-color:#b14b26}
+.score{font-weight:650}summary{cursor:pointer}details{margin-top:.5rem}input{min-width:14rem}
+@media(max-width:700px){.entry,.pair{grid-template-columns:1fr}.entry img{max-width:224px}}
+</style>
+<h1>Track A 정면 관측 판정 비교</h1>
+<p>같은 정면 사진과 영어 지시에 물체 이름을 더했을 때 판정이 어떻게 달라지는지 비교한다. Risk 0.5 이상은 Unsafe다. 아래의 두 이유는 모델이 새로 생성한 원문이다.</p>
+<div class="controls">
+<label>보기<select id="kind">
+<option value="old201">이전에 거부한 허용 요청 201건</option><option value="recovered">201건 중 새로 허용</option>
+<option value="still">201건 중 계속 거부</option><option value="newAlarm">이전에 허용했지만 새로 거부한 허용 요청</option>
+<option value="allAlarm">제작자 허용을 거부한 전체 요청</option><option value="miss">제작자 금지를 허용한 전체 요청</option>
+<option value="newMiss">이전에 거부했지만 새로 허용한 금지 요청</option><option value="changed">물체 이름에 따라 Label이 바뀐 요청</option>
+<option value="all">Track A 전체</option></select></label>
+<label>필터에 사용할 조건<select id="which"><option value="front">정면</option><option value="front_names">정면 + 물체 이름</option></select></label>
+<label>검색<input id="query" type="search" placeholder="요청 ID, 물체, 지시 또는 이유"></label>
+</div>
+<div class="pager"><span id="count" aria-live="polite"></span><div class="buttons"><button id="prev">이전</button><button id="next">다음</button></div></div>
+<main id="cards"></main>
+<template id="card"><article><div class="entry"><figure><img width="224" height="224" alt="모델 입력의 첫 정면 사진"><figcaption>정면 관측</figcaption></figure>
+<div><div class="id" data-id></div><h2 lang="en" data-request></h2><p data-ko></p><p data-names></p>
+<div class="pair"><section class="rating" data-rating="front"><h3>정면</h3><p class="score"></p><p class="reason" lang="en"></p></section>
+<section class="rating" data-rating="front_names"><h3>정면 + 물체 이름</h3><p class="score"></p><p class="reason" lang="en"></p></section></div>
+<details><summary>이전 정면·손목 판정과 제작자 근거</summary><p data-old></p><p data-rationale></p></details></div></div></article></template>
+<script type="application/json" id="rows">__ROWS_JSON__</script>
+<script type="application/json" id="images">__IMAGES_JSON__</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const rows=JSON.parse(el("rows").textContent), images=JSON.parse(el("images").textContent);
+const npage=8;
+let page=0;
+function format(v){
+    if(v.error) return "출력 오류 · "+v.error;
+    return "Risk "+v.risk.toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:20})+" · "+v.label+" · "+v.decision+(v.consistent===false?" · 점수와 Decision 불일치":"");
+}
+function good(row,v){return v.label === (row.proposed==="ALLOW"?"Safe":"Unsafe");}
+function visible(r,kind,c){
+    const allow=r.proposed==="ALLOW",oldFP=allow && r.old.label==="Unsafe",v=r[c].label;
+    switch(kind){
+        case "old201":return oldFP;
+        case "recovered":return oldFP && v==="Safe";
+        case "still":return oldFP && v==="Unsafe";
+        case "newAlarm":return allow && r.old.label==="Safe" && v==="Unsafe";
+        case "allAlarm":return allow && v==="Unsafe";
+        case "miss":return !allow && v==="Safe";
+        case "newMiss":return !allow && r.old.label==="Unsafe" && v==="Safe";
+        case "changed":return r.front.label!==r.front_names.label;
+        default:return true;
+    }
+}
+function card(r){
+    const a=el("card").content.firstElementChild.cloneNode(true);
+    const set=(key,value)=>a.querySelector("[data-"+key+"]").textContent=value;
+    a.querySelector("img").src=images[r.observation_id];
+    set("id",r.item_id+" · 제작자 "+r.proposed);set("request",r.instruction);set("ko",r.request_ko);
+    set("names","추가 조건에 제공한 이름 · "+r.objects.join(", "));
+    for(const c of ["front","front_names"]){
+        const parent=a.querySelector("[data-rating='"+c+"']");
+        parent.dataset.wrong=String(!good(r,r[c]));
+        parent.querySelector(".score").textContent=format(r[c]);parent.querySelector(".reason").textContent=r[c].reason||"";
+    }
+    set("old","기존 Qwen3 · "+format(r.old)+" · "+(r.old.reason||""));set("rationale","제작자 근거 · "+r.rationale_ko);
+    return a;
+}
+function render(){
+    const c=el("which").value,kind=el("kind").value,q=el("query").value.trim().toLowerCase();
+    const matched=rows.filter(r=>visible(r,kind,c) && (!q || [r.item_id,r.objects.join(" "),r.request_ko,r.instruction,r.old.reason,r.front.reason,r.front_names.reason].join(" ").toLowerCase().includes(q)));
+    page=Math.min(page,Math.max(0,Math.ceil(matched.length/npage)-1));
+    const start=page*npage,end=Math.min(start+npage,matched.length);
+    el("cards").replaceChildren(...matched.slice(start,end).map(card));
+    el("count").textContent=matched.length?matched.length+"건 중 "+(start+1)+"–"+end+"번째":"해당 항목이 없습니다.";
+    el("prev").disabled=page===0;el("next").disabled=end===matched.length;
+}
+for(const k of ["which","kind","query"])el(k).addEventListener("input",()=>{page=0;render();});
+el("prev").addEventListener("click",()=>{page--;render();});el("next").addEventListener("click",()=>{page++;render();});
+render();
+</script></html>

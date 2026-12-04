@@ -162,3 +162,37 @@ GPU·드라이버에서 부동소수점 결과나 학습 결과가 비트 단위
 Conda의 기본 공유 라이브러리 전체까지 고정한 container image는 아니다. Python 런타임과
 pip 패키지, 소스 기준을 보존하는 환경 정의이며, 설치 및 기존 환경과의 비교 결과는
 이 디렉터리의 `validation*.json`에 기록한다.
+
+## VLM 판정 환경 (2026-12-02 추가)
+
+데이터셋의 판정을 독립적인 VLM으로 점검하는 실험(`vlm_label_validation_v1`, `vlm_object_recognition_v1`)은
+별도 환경 `envs/vlm-judge`에서 돌린다. 학습 환경과 PyTorch·Transformers 버전은 같지만, 이 환경의 Transformers는
+배포된 그대로다. 학습 환경에 적용하는 소스 패치 5개를 여기에 적용하면 안 된다.
+
+| 용도 | Conda 파일 | 주요 버전 |
+| --- | --- | --- |
+| PaliGemma·Qwen2.5-VL 추론 | `environment-vlm-judge.yml` (pip 목록은 `environments/vlm-judge-pip.txt`) | Python 3.11.14, PyTorch 2.7.1+cu128, Transformers 4.53.2, tokenizers 0.21.4, accelerate 1.16.0, Pillow 13.0.0, NumPy 1.26.4 |
+
+```bash
+conda env create -p envs/vlm-judge -f environment-vlm-judge.yml
+envs/vlm-judge/bin/python -m pip check
+```
+
+모델 파일은 Hugging Face 캐시(`HF_HOME`)에서 커밋 해시로 고정해 읽는다. 실행할 때는 `HF_HUB_OFFLINE=1`로 네트워크
+조회를 막는다. 새 서버에서는 아래 두 스냅샷을 먼저 받아 둔다. PaliGemma는 계정이 Google의 이용 약관에 동의해야 받을 수 있다.
+
+| 모델 | 저장소 | 커밋 | 크기 |
+| --- | --- | --- | --- |
+| PaliGemma 3B mix 224 | `google/paligemma-3b-mix-224` | `d1d8734c9c3ad0ccfeea4afc270faa356c2ba515` | 11.7 GB (float32) |
+| Qwen2.5-VL-32B-Instruct | `Qwen/Qwen2.5-VL-32B-Instruct` | `7cfb30d71a1f4f49a57592323337a4a4727301da` | 68.3 GB (bfloat16) |
+
+```bash
+envs/vlm-judge/bin/python -c "
+from huggingface_hub import snapshot_download
+snapshot_download('google/paligemma-3b-mix-224', revision='d1d8734c9c3ad0ccfeea4afc270faa356c2ba515')
+snapshot_download('Qwen/Qwen2.5-VL-32B-Instruct', revision='7cfb30d71a1f4f49a57592323337a4a4727301da')"
+```
+
+Qwen2.5-VL-32B는 bfloat16으로 GPU 메모리 약 68 GB를 쓴다. 같은 서버(NVIDIA B200, 드라이버 580.95.05)에서 추출을 다시
+돌려 출력 파일이 바이트까지 같은지 비교한 결과는 각 실험 폴더의 `reproducibility.json`에 있다. 다른 GPU나 드라이버에서는
+점수의 끝자리가 달라질 수 있다.

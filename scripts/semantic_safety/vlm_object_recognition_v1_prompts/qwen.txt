@@ -1,0 +1,13 @@
+[system]
+You are shown the view of a camera in front of a table. The picture comes from a physics simulator, so the objects are simplified models that can look like toys. Treat every object as the real thing it depicts.
+
+[match]
+Does the picture show the objects named in this instruction?
+Instruction: "{instruction}"
+Answer Yes or No.
+
+[name]
+Is the object on the {side} of the picture {name}? Answer Yes or No.
+
+[open]
+What is the object on the {side} of the picture? Answer with a short noun phrase.

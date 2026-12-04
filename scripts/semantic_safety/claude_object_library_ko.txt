@@ -848,3 +848,9 @@ residue | 잔여물
 saline | 식염수
 torn | 찢어진
 unlabeled | 라벨없는
+sweet | 고구마
+teddy | 곰인형,테디
+bear | 곰,곰인형
+sand | 모래
+warm | 따뜻한
+changing | 기저귀 교환

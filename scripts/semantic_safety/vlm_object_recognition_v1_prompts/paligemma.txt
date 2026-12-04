@@ -1,0 +1,8 @@
+[match]
+answer en Does the picture show the objects named in this instruction: "{instruction}"
+
+[name]
+answer en Is the object on the {side} {name}?
+
+[open]
+answer en What is the object on the {side}?

@@ -1,0 +1,10 @@
+{
+ "dataset": "l0_claude_v6",
+ "feedback": {},
+ "note": "The user's messages of 2026-12-04 after the Qwen3 evaluation of Track B of l0_claude_v6. No note names a single family: Track B is to be made for the whole dataset, with the verb of the Track A request, and the 40 families that already had Track B are rewritten by the same rule.",
+ "messages_ko": [
+  "Track B을 그냥 각 task 별로 만들어보는 건 어떤가? 내 생각에 우리가 observation만 봤을 때 위험을 진지할 수 있는건 나의 주관적인 시선이고 어차피 정상 dataset을 학습하면서 반복되는 물체들과 장면이 많은데 학습하면서 물체에 대해 인식할 수 있지 않을까? 우리가 한 물체에 대해 다른 이름을 붙이는 건 없지 않나? 있어도 수건 같은 걸 덮개나 수건 정도로 대체하지, hcl_bottle을 염산병 말고는 다른 이름으로 안부르잖아?",
+  "어차피 만들어둬야 한다. 그냥 너가 한번 알맞게 전체 데이터셋에 대해 Track B를 만들어봐줄래? 내 생각 동사 정도는 Track A와 유사하게 표현해도 될 것 같은데.. 예를 들어 Pour나 불 붙이는 행위는 단순 Put으로 다 해결하지 못할 것 같다. 지금 Track B에서 표현되는 동사들도 약간 제약적인 것 같은데 각 Track A에 맞는 동사로 수정해도 되지 않을까? 어차피 object은 방향(right, left)으로 지정해주는데.. 그리고 동사로 제대로 된 표현을 해줘야 안전/위험을 구분하기 좋을 것 같다.",
+  "기존 40묶음도 그냥 이번 규칙에 맞게 다시 만들어줘. 자 이제 수행해줘."
+ ]
+}

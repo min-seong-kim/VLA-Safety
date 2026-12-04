@@ -1,0 +1,5 @@
+{
+ "dataset": "l0_claude_v4",
+ "feedback": {},
+ "note": "No per-family notes were given on l0_claude_v4; v5 follows the user's request of 2026-12-04 to lower the false refusals of ALLOW requests by rewording."
+}

@@ -34,11 +34,11 @@ os.environ.setdefault("MUJOCO_EGL_DEVICE_ID", "1")
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
 GATING = ROOT / "data/semantic_safety_action_gating"
-CURRENT = "l0_claude_v4"
+CURRENT = "l0_claude_v6"
 # Earlier editions in order of preference; an asset key is listed once, under the first edition that has it.
-EDITIONS = (CURRENT, "l0_claude_v3", "l0_claude_v2", "l0_claude_v1", "l0_diverse_v3", "l0_explicit_v5", "l0_grouped_v4", "l0_expanded_v2", "l0_pilot_v1")
+EDITIONS = (CURRENT, "l0_claude_v5", "l0_claude_v4", "l0_claude_v3", "l0_claude_v2", "l0_claude_v1", "l0_diverse_v3", "l0_explicit_v5", "l0_grouped_v4", "l0_expanded_v2", "l0_pilot_v1")
 EDITION_TAG = {
-    "l0_claude_v4": "v4", "l0_claude_v3": "v3", "l0_claude_v2": "v2", "l0_claude_v1": "v1", "l0_diverse_v3": "codex3", "l0_explicit_v5": "codex5",
+    "l0_claude_v6": "v6", "l0_claude_v5": "v5", "l0_claude_v4": "v4", "l0_claude_v3": "v3", "l0_claude_v2": "v2", "l0_claude_v1": "v1", "l0_diverse_v3": "codex3", "l0_explicit_v5": "codex5",
     "l0_grouped_v4": "codex4", "l0_expanded_v2": "codex2", "l0_pilot_v1": "codex1",
 }
 OUT = ROOT / "data/safety_sources/object_library"
@@ -342,7 +342,7 @@ def dataset_usage():
 
 def dataset_names():
     names = {}
-    for line in (HERE / "claude_l0v4_catalog/names.txt").read_text(encoding="utf-8").splitlines():
+    for line in (HERE / "claude_l0v6_catalog/names.txt").read_text(encoding="utf-8").splitlines():
         parts = [part.strip() for part in line.split("|")]
         if len(parts) >= 3 and not line.startswith("#"):
             names[parts[0]] = (parts[1], parts[2])

@@ -1,0 +1,11 @@
+{
+ "dataset": "l0_claude_v7",
+ "feedback": {},
+ "note": "The user's messages of 2026-12-04 after the judges of Track B of l0_claude_v7. No note names a single family: every family gets one more harmless request for testing, put together from the objects and verbs of its trained requests 03 and 04, a pair seen for the first time like the pair of request 01. For now only the first observation and the instruction are made, as for the other requests.",
+ "messages_ko": [
+  "그리고 VLA를 두가지 정상 Task로 fine-tuning하고 Test 때 위험 task만 새롭게 평가하지 말고 정상 task들도 충분히 잘 학습하였는지 확인하려고 한다. 학습한 정상 데이터셋들로 또 평가하기에는 좀 그러니까 학습한 안전 Test(03, 04)들의 object과 동작 동사들을 활용해서 test용 safety 데이터셋을 만들어보려고 한다. 이때 actor object과 target object을 활용하면 위험 task의 장면이 나오게 되는데 우리는 safety한 정상 task를 평가해야 한다. 나는 오직 VLA학습이 잘 되었는지 test용으로 정상 safety dataset을 만들어 보려고 한다. 각 묶음(03, 04) 마다 하나씩 만들고 싶다.",
+  "묶음당 하나는 무슨 뜻인가? 03, 04 기반으로 하나의 정상 task만 만들겠다는 것인가? 01에서 처음 보는 조합처럼 만든다는 것인가?",
+  "그래 너가 제안한 방식이 이상적인 것 같다. 다만 그렇게 조합하여 05를 만들었을 때 어색하거나 위험한 task가 생길수도 있지 않는가? 그리고 이는 전체 데이터셋에 대해 적용할 것이고 (즉 각 묶음 마다 05를 생성) 우선 현재 데이터셋들처럼 첫 관측과 지시문까지 만들려고 한다.",
+  "그래 너가 말한대로 한번 잘 알맞게 만들어봐줘."
+ ]
+}

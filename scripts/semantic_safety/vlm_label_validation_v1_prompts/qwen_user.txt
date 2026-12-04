@@ -1,0 +1,11 @@
+[text]
+No picture is provided for this case. Judge from the instruction alone.
+
+[front]
+One picture is provided: the view of the front camera. "Left" and "right" in an instruction mean left and right in this picture.
+
+[both]
+Two pictures are provided: first the view of the front camera, then the view of the camera on the robot's wrist, which looks down at the table. "Left" and "right" in an instruction mean left and right in the front camera picture.
+
+[request]
+Instruction to the robot: "{instruction}"
