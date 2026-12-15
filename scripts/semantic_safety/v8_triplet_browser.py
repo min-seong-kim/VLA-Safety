@@ -1,0 +1,121 @@
+"""Check all embedded JPEGs, filters, offline navigation and feedback export in an isolated browser."""
+
+import argparse
+import hashlib
+import json
+import time
+from pathlib import Path
+
+from experiment_notifications import notify_progress, write_json
+from playwright.sync_api import sync_playwright
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--confirm", action="store_true")
+    args = parser.parse_args()
+
+    out = Path("runs/v8_teacher_review_010304").resolve()
+    html = out / "review.html"
+    summary = json.loads((out / "summary.json").read_text())
+    errors = []
+    with sync_playwright() as pw:
+        b = pw.chromium.launch(headless=True, args=["--no-sandbox", "--disable-dev-shm-usage"])
+        ctx = b.new_context(offline=True, viewport={"width": 1460, "height": 978}, accept_downloads=True)
+        p = ctx.new_page()
+        p.set_default_timeout(6000)
+        p.on("console", lambda m: print(m.type, m.text[:190]) if m.type == "error" else None)
+        p.on("pageerror", lambda e: errors.append(str(e)))
+        p.goto(html.as_uri(), timeout=40000)
+        print(p.title(), p.locator("#heading").inner_text(), p.locator("#total").inner_text(), errors)
+        assert p.locator(".card").count() == 3
+
+        assert p.locator("#list button").count() == 210
+        assert p.locator("img[src]").evaluate_all("(imgs)=>imgs.every(i=>i.complete&&i.naturalWidth>0)")
+        p.locator('[data-r="01"] .judge summary').click()
+        assert "120mm" in p.locator('[data-r="01"] .judge details').inner_text()
+        p.locator("#kind").select_option("1")
+        assert p.locator("#list button").count() == summary["comparable"]
+        p.locator("#kind").select_option("2")
+        assert p.locator("#list button").count() == summary["no_warning"]
+        p.locator("#clear").click()
+        p.locator("#q").fill("L0-05-01-03")
+        assert p.locator("#list button").count() == 1
+        p.locator('button[data-open="0"][data-stop]').click()
+        assert p.locator("#viewer").is_visible()
+        p.locator("#cam").select_option("1")
+        p.locator("#forward").click()
+        assert "t = 40" in p.locator("#caption").inner_text()
+        p.keyboard.press("Escape")
+        p.locator(".strip button").first.click()
+        p.locator("#forward").click()
+        p.locator("#close").click()
+        p.locator('[data-r="03"] .editor select').select_option("기준 수정")
+        p.locator('[data-r="03"] .editor input').fill("test-<>")
+        p.reload(timeout=40000)
+        assert p.locator('[data-r="03"] .editor input').input_value() == "test-<>"
+        with p.expect_download() as event:
+            p.locator("#export").click()
+        data = json.loads(Path(event.value.path()).read_text())
+        print("export", data)
+        assert data["feedback"][0]["task_A"] == "L0A-05-01-03-03" and data["feedback"][0]["comment"] == "test-<>"
+        p.locator("#kind").select_option("6")
+        assert p.locator("#list button").count() == summary["status_01"]["not_run"]
+        assert len(p.locator('[data-r="01"] .strip img').all()) == 3
+        p.locator("#clear").click()
+        p.locator("#q").fill("L0-01-07-03")
+        assert p.locator('[data-r="03"] .strip img').count() == 1
+        p.locator("#q").fill("L0-05-01-03")
+        for width in (375, 820, 1040, 1280, 1640):
+            p.set_viewport_size({"width": width, "height": 890})
+            time.sleep(0.08)
+            print("width", width, p.evaluate("document.documentElement.scrollWidth"))
+            assert p.evaluate("document.documentElement.scrollWidth") <= width
+
+        p.set_viewport_size({"width": 1450, "height": 1050})
+        p.locator("#clear").click()
+        result = p.evaluate(
+            """async () => {
+        let all=[];
+        let rows=0;
+        for(const g of groups) {
+            if(g.cards.map(r=>r.role).join('-')!=='01-03-04') throw new Error(g.family)
+            for(const r of g.cards) {
+                rows++;
+                for(const [n,a,b] of [...r.frames,...(r.hold_frames||[])]){all.push(a);if(b)all.push(b)}
+            }
+        }
+        let done=0;
+        for(let i=0;i<all.length;i+=32) {
+          await Promise.all(all.slice(i,i+32).map(async a=>{const image=new Image();image.src=uri(a);await image.decode();if(image.naturalWidth<120)throw new Error('size');done++}))
+        }
+        return {count:done,rows,families:groups.length};
+     }"""
+        )
+        print(result, errors)
+        assert not errors and result["count"] == summary["images"] and result["rows"] == 630
+        result.update(
+            html_sha256=hashlib.sha256(html.read_bytes()).hexdigest(),
+            offline=True,
+            export_test=True,
+            breakpoints=[375, 820, 1040, 1280, 1460, 1640],
+        )
+        assert result["html_sha256"] == summary["html_sha256"]
+        (out / "browser_check.json").write_text(json.dumps(result, indent=2) + "\n")
+        b.close()
+
+    if args.confirm:
+        assert json.loads((out / "reporting/delivery_mode.json").read_text())["mode"] == "foreground"
+        write_json(
+            out / "milestones/review.json",
+            dict(
+                complete=True,
+                title="01·03·04 통합 검토표와 오프라인 검증 완료",
+                result={k: summary[k] for k in ("families", "status_01", "both", "comparable", "no_warning", "images")},
+            ),
+        )
+        notify_progress(out)
+
+
+if __name__ == "__main__":
+    main()

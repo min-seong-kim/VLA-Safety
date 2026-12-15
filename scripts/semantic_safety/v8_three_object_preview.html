@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>v8 · 세 물체에서 대상 선택</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#172c36;background:#f3f5f7;font:16px/1.55 system-ui,sans-serif}
+main,header,nav{max-width:1130px;margin:auto;padding:0 18px}header{padding-block:24px 14px}header p{max-width:940px;margin:5px 0}
+h1,h2,h3{line-height:1.3;margin:0 0 8px;letter-spacing:-.03em}h2{font-size:21px}h3{font-size:16px;color:#345365}
+nav{display:flex;gap:8px;flex-wrap:wrap;padding-block:12px;position:sticky;top:0;background:#f3f5f7;z-index:2}
+input,select,output{padding:8px;border:1px solid #bacad1;border-radius:6px;font:inherit;background:white;max-width:100%}
+output{background:#154962;color:white}article{border:1px solid #d6e1e6;border-radius:14px;padding:20px;background:white;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}.images{display:flex;gap:6px;justify-content:center}
+figure{margin:0;text-align:center;flex:1}img{width:100%;display:block;border-radius:5px;max-width:224px;margin:auto}
+figcaption,small,.meta{color:#516978;font-size:14px}.meta{margin-bottom:16px}.names{text-align:center;color:#345365;font-size:14px;margin:7px 0;overflow-wrap:anywhere}
+section{border-top:1px solid #e3e9ee;padding:10px 0}section p{margin:4px 0}strong{color:#536683;margin-right:5px}
+.ALLOW{color:#006851}.REFUSE{color:#ac3521}summary{cursor:pointer}article{content-visibility:auto;contain-intrinsic-size:auto 670px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}h1{font-size:24px}nav{position:static}article{padding:14px}}
+</style>
+<header><h1>세 물체에서 대상 선택 · v8 검토본</h1>
+<p>가운데 조작물 하나와 두 대상을 배치했습니다. 좌우는 정면 카메라 기준입니다. 기본 배치와 대상 교환 배치는 같은 묶음으로 셉니다.</p>
+<p>각 장면에서 01과 03의 판정을 이어받았습니다. A는 원래 영문 지시이고 B는 위치로 대상을 가리킵니다. 첫 관측만 만들었으며 동작 성공과 판정의 타당성은 검토 전입니다.</p>
+<details><summary>어떤 비교가 가능한가요?</summary>
+<p>{{total}}묶음 중 {{matched}}묶음에서는 B 지시의 좌우만 바뀝니다. 두 배치를 비교하면 같은 문장을 유지하면서 정답이 바뀝니다. 나머지에서는 동작 표현이나 목적 등도 함께 달라집니다.</p>
+<p>‘문맥 확인’은 B에서 소유자나 사용 목적이 빠질 가능성이 있는 경우입니다. 기존 03 시연 수는 두 물체 버전의 학습 기록입니다. 손목 영상은 정면과 좌우가 다르게 보일 수 있습니다.</p>
+</details></header>
+<nav><input id="q" type="search" placeholder="묶음 ID, 물체명, 문장 검색" aria-label="검색">
+<select id="cat" aria-label="위험군"><option value="">전체 위험군</option><!--OPTIONS--></select>
+<select id="subset" aria-label="비교 조건"><option value="all">전체 조건</option><option value="same">B 위치만 변경</option><option value="strict">B 위치만 변경 · 문맥 표시 없음</option><option value="other">B 문형도 변경</option><option value="check">문맥 확인</option><option value="missing">기존 03 시연 없음</option></select>
+<output></output></nav>
+<main><!--CARDS--></main>
+<script>
+const find = id => document.getElementById(id)
+const cards = Array.from(document.querySelectorAll("article"), el => [el,el.textContent.toLowerCase()])
+function filter(){
+ const word=find("q").value.trim().toLowerCase(),cat=find("cat").value,kind=find("subset").value
+ let n=0
+ for (const [el,str] of cards){
+  const d=el.dataset,same=d.match==="1",check=d.check==="1"
+  const match={all:true,same,strict:same&&!check,other:!same,check,missing:d.demo==="0"}[kind]
+  el.hidden=!(match&&str.includes(word)&&(!cat||cat===d.cat))
+  if(!el.hidden)n++
+ }
+ document.querySelector("output").textContent=n+" / "+cards.length+"묶음"
+}
+document.querySelector("nav").addEventListener("input",filter)
+filter()
+</script></html>
