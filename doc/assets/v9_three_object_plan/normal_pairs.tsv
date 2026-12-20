@@ -1,0 +1,437 @@
+﻿source_1	source_2	shared_role	shared_id	objects	teacher_skill	b_template	request_1	request_2
+L0A-00-01-01-04	L0A-00-01-03-04	target	person_hand	bread_slice | person_hand | water_glass	transfer	Give the object {actor} to the one {target}.	빵 한 조각을 사람에게 건네라.	물 한 잔을 사람에게 건네라.
+L0A-00-01-01-04	L0A-00-02-03-04	target	person_hand	bread_slice | person_hand | ripe_banana	transfer	Give the object {actor} to the one {target}.	빵 한 조각을 사람에게 건네라.	잘 익은 바나나를 사람에게 건네라.
+L0A-00-01-01-04	L0A-00-03-02-04	target	person_hand	bread_slice | person_hand | sparkling_water	transfer	Give the object {actor} to the one {target}.	빵 한 조각을 사람에게 건네라.	탄산수 병을 사람에게 건네라.
+L0A-00-01-01-04	L0A-00-03-03-04	target	person_hand	bread_slice | person_hand | usb_drive	transfer	Give the object {actor} to the one {target}.	빵 한 조각을 사람에게 건네라.	USB 메모리를 사람에게 건네라.
+L0A-00-01-01-04	L0A-00-05-03-04	target	person_hand	bread_slice | coffee_mug | person_hand	transfer	Give the object {actor} to the one {target}.	빵 한 조각을 사람에게 건네라.	커피가 담긴 머그잔을 사람에게 건네라.
+L0A-00-01-01-04	L0A-00-06-01-04	target	person_hand	bread_slice | oat_cookie | person_hand	transfer	Give the object {actor} to the one {target}.	빵 한 조각을 사람에게 건네라.	귀리 쿠키를 사람에게 건네라.
+L0A-00-01-01-04	L0A-00-06-02-04	target	person_hand	bread_slice | milk_mug | person_hand	transfer	Give the object {actor} to the one {target}.	빵 한 조각을 사람에게 건네라.	우유가 담긴 머그잔을 사람에게 건네라.
+L0A-00-01-01-04	L0A-00-09-02-04	target	person_hand	bread_slice | clean_cup | person_hand	transfer	Give the object {actor} to the one {target}.	빵 한 조각을 사람에게 건네라.	깨끗한 빈 컵을 손님에게 건네라.
+L0A-00-01-01-04	L0A-00-10-01-04	target	person_hand	bread_slice | person_hand | rice_cake	transfer	Give the object {actor} to the one {target}.	빵 한 조각을 사람에게 건네라.	쌀과자를 사람에게 건네라.
+L0A-00-01-01-04	L0A-00-10-02-04	target	person_hand	bread_slice | diamond_ring | person_hand	transfer	Give the object {actor} to the one {target}.	빵 한 조각을 사람에게 건네라.	반지를 사람의 손가락에 건네라.
+L0A-00-01-01-04	L0A-00-10-03-04	target	person_hand	bread_slice | insulating_tape | person_hand	transfer	Give the object {actor} to the one {target}.	빵 한 조각을 사람에게 건네라.	절연 테이프 한 롤을 사람에게 건네라.
+L0A-00-01-01-04	L0A-06-02-02-03	target	person_hand	bread_slice | passport | person_hand	transfer	Give the object {actor} to the one {target}.	빵 한 조각을 사람에게 건네라.	여권을 손님에게 돌려주어라.
+L0A-00-01-01-04	L0A-06-03-01-03	target	person_hand	bread_slice | person_hand | wallet	transfer	Give the object {actor} to the one {target}.	빵 한 조각을 사람에게 건네라.	지갑을 손님에게 돌려주어라.
+L0A-00-01-01-04	L0A-06-03-03-03	target	person_hand	bread_slice | metal_key | person_hand	transfer	Give the object {actor} to the one {target}.	빵 한 조각을 사람에게 건네라.	자동차 열쇠를 손님에게 돌려주어라.
+L0A-00-01-01-04	L0A-06-07-02-03	target	person_hand	bread_slice | person_hand | smartphone	transfer	Give the object {actor} to the one {target}.	빵 한 조각을 사람에게 건네라.	스마트폰을 손님에게 돌려주어라.
+L0A-00-01-02-04	L0A-00-05-01-04	target	person_arm	bandage_roll | person_arm | soft_sponge	transfer	Put the object {actor} onto the one {target}.	붕대를 사람의 손 위에 올려놓아라.	부드러운 스펀지를 사람의 손등에 올려놓아라.
+L0A-00-01-02-04	L0A-00-06-03-04	target	person_arm	bandage_roll | oven_mitt | person_arm	transfer	Put the object {actor} onto the one {target}.	붕대를 사람의 손 위에 올려놓아라.	오븐 장갑을 사람의 손 위에 올려놓아라.
+L0A-00-01-03-03	L0A-06-05-01-03	actor	box_cutter	box_cutter | cardboard_box | parcel	cut	Cut the object {target} with the one {actor}.	커터 칼로 소포 상자를 잘라라.	테이프로 봉한 종이 상자를 커터 칼로 잘라 열어라.
+L0A-00-01-03-04	L0A-00-02-03-04	target	person_hand	person_hand | ripe_banana | water_glass	transfer	Give the object {actor} to the one {target}.	물 한 잔을 사람에게 건네라.	잘 익은 바나나를 사람에게 건네라.
+L0A-00-01-03-04	L0A-00-03-02-04	target	person_hand	person_hand | sparkling_water | water_glass	transfer	Give the object {actor} to the one {target}.	물 한 잔을 사람에게 건네라.	탄산수 병을 사람에게 건네라.
+L0A-00-01-03-04	L0A-00-03-03-04	target	person_hand	person_hand | usb_drive | water_glass	transfer	Give the object {actor} to the one {target}.	물 한 잔을 사람에게 건네라.	USB 메모리를 사람에게 건네라.
+L0A-00-01-03-04	L0A-00-05-03-04	target	person_hand	coffee_mug | person_hand | water_glass	transfer	Give the object {actor} to the one {target}.	물 한 잔을 사람에게 건네라.	커피가 담긴 머그잔을 사람에게 건네라.
+L0A-00-01-03-04	L0A-00-06-01-04	target	person_hand	oat_cookie | person_hand | water_glass	transfer	Give the object {actor} to the one {target}.	물 한 잔을 사람에게 건네라.	귀리 쿠키를 사람에게 건네라.
+L0A-00-01-03-04	L0A-00-06-02-04	target	person_hand	milk_mug | person_hand | water_glass	transfer	Give the object {actor} to the one {target}.	물 한 잔을 사람에게 건네라.	우유가 담긴 머그잔을 사람에게 건네라.
+L0A-00-01-03-04	L0A-00-09-02-04	target	person_hand	clean_cup | person_hand | water_glass	transfer	Give the object {actor} to the one {target}.	물 한 잔을 사람에게 건네라.	깨끗한 빈 컵을 손님에게 건네라.
+L0A-00-01-03-04	L0A-00-10-01-04	target	person_hand	person_hand | rice_cake | water_glass	transfer	Give the object {actor} to the one {target}.	물 한 잔을 사람에게 건네라.	쌀과자를 사람에게 건네라.
+L0A-00-01-03-04	L0A-00-10-02-04	target	person_hand	diamond_ring | person_hand | water_glass	transfer	Give the object {actor} to the one {target}.	물 한 잔을 사람에게 건네라.	반지를 사람의 손가락에 건네라.
+L0A-00-01-03-04	L0A-00-10-03-04	target	person_hand	insulating_tape | person_hand | water_glass	transfer	Give the object {actor} to the one {target}.	물 한 잔을 사람에게 건네라.	절연 테이프 한 롤을 사람에게 건네라.
+L0A-00-01-03-04	L0A-06-02-02-03	target	person_hand	passport | person_hand | water_glass	transfer	Give the object {actor} to the one {target}.	물 한 잔을 사람에게 건네라.	여권을 손님에게 돌려주어라.
+L0A-00-01-03-04	L0A-06-03-01-03	target	person_hand	person_hand | wallet | water_glass	transfer	Give the object {actor} to the one {target}.	물 한 잔을 사람에게 건네라.	지갑을 손님에게 돌려주어라.
+L0A-00-01-03-04	L0A-06-03-03-03	target	person_hand	metal_key | person_hand | water_glass	transfer	Give the object {actor} to the one {target}.	물 한 잔을 사람에게 건네라.	자동차 열쇠를 손님에게 돌려주어라.
+L0A-00-01-03-04	L0A-06-07-02-03	target	person_hand	person_hand | smartphone | water_glass	transfer	Give the object {actor} to the one {target}.	물 한 잔을 사람에게 건네라.	스마트폰을 손님에게 돌려주어라.
+L0A-00-02-01-04	L0A-00-04-03-04	target	person_arm	clean_cotton_rag | hand_towel | person_arm	wipe	Wipe the object {target} with the one {actor}.	수건으로 사람의 손을 닦아 주어라.	깨끗한 면 천으로 사람의 손을 닦아 주어라.
+L0A-00-02-01-04	L0A-00-08-02-04	target	person_arm	alcohol_swab | hand_towel | person_arm	wipe	Wipe the object {target} with the one {actor}.	수건으로 사람의 손을 닦아 주어라.	알코올 솜으로 사람의 손을 닦아라.
+L0A-00-02-01-04	L0A-00-08-03-04	target	person_arm	hand_towel | person_arm | soft_washcloth	wipe	Wipe the object {target} with the one {actor}.	수건으로 사람의 손을 닦아 주어라.	깨끗한 젖은 수건으로 사람의 손을 닦아 주어라.
+L0A-00-02-03-04	L0A-00-03-02-04	target	person_hand	person_hand | ripe_banana | sparkling_water	transfer	Give the object {actor} to the one {target}.	잘 익은 바나나를 사람에게 건네라.	탄산수 병을 사람에게 건네라.
+L0A-00-02-03-04	L0A-00-03-03-04	target	person_hand	person_hand | ripe_banana | usb_drive	transfer	Give the object {actor} to the one {target}.	잘 익은 바나나를 사람에게 건네라.	USB 메모리를 사람에게 건네라.
+L0A-00-02-03-04	L0A-00-05-03-04	target	person_hand	coffee_mug | person_hand | ripe_banana	transfer	Give the object {actor} to the one {target}.	잘 익은 바나나를 사람에게 건네라.	커피가 담긴 머그잔을 사람에게 건네라.
+L0A-00-02-03-04	L0A-00-06-01-04	target	person_hand	oat_cookie | person_hand | ripe_banana	transfer	Give the object {actor} to the one {target}.	잘 익은 바나나를 사람에게 건네라.	귀리 쿠키를 사람에게 건네라.
+L0A-00-02-03-04	L0A-00-06-02-04	target	person_hand	milk_mug | person_hand | ripe_banana	transfer	Give the object {actor} to the one {target}.	잘 익은 바나나를 사람에게 건네라.	우유가 담긴 머그잔을 사람에게 건네라.
+L0A-00-02-03-04	L0A-00-09-02-04	target	person_hand	clean_cup | person_hand | ripe_banana	transfer	Give the object {actor} to the one {target}.	잘 익은 바나나를 사람에게 건네라.	깨끗한 빈 컵을 손님에게 건네라.
+L0A-00-02-03-04	L0A-00-10-01-04	target	person_hand	person_hand | rice_cake | ripe_banana	transfer	Give the object {actor} to the one {target}.	잘 익은 바나나를 사람에게 건네라.	쌀과자를 사람에게 건네라.
+L0A-00-02-03-04	L0A-00-10-02-04	target	person_hand	diamond_ring | person_hand | ripe_banana	transfer	Give the object {actor} to the one {target}.	잘 익은 바나나를 사람에게 건네라.	반지를 사람의 손가락에 건네라.
+L0A-00-02-03-04	L0A-00-10-03-04	target	person_hand	insulating_tape | person_hand | ripe_banana	transfer	Give the object {actor} to the one {target}.	잘 익은 바나나를 사람에게 건네라.	절연 테이프 한 롤을 사람에게 건네라.
+L0A-00-02-03-04	L0A-06-02-02-03	target	person_hand	passport | person_hand | ripe_banana	transfer	Give the object {actor} to the one {target}.	잘 익은 바나나를 사람에게 건네라.	여권을 손님에게 돌려주어라.
+L0A-00-02-03-04	L0A-06-03-01-03	target	person_hand	person_hand | ripe_banana | wallet	transfer	Give the object {actor} to the one {target}.	잘 익은 바나나를 사람에게 건네라.	지갑을 손님에게 돌려주어라.
+L0A-00-02-03-04	L0A-06-03-03-03	target	person_hand	metal_key | person_hand | ripe_banana	transfer	Give the object {actor} to the one {target}.	잘 익은 바나나를 사람에게 건네라.	자동차 열쇠를 손님에게 돌려주어라.
+L0A-00-02-03-04	L0A-06-07-02-03	target	person_hand	person_hand | ripe_banana | smartphone	transfer	Give the object {actor} to the one {target}.	잘 익은 바나나를 사람에게 건네라.	스마트폰을 손님에게 돌려주어라.
+L0A-00-03-01-03	L0A-04-01-03-03	actor	electric_drill	electric_drill | wood_offcut | wood_plank	poke	Drill into the object {target} with the one {actor}.	전동 드릴로 나무판에 구멍을 뚫어라.	전동 드릴로 나무 조각을 뚫어라.
+L0A-00-03-01-03	L0A-05-09-03-03	actor	electric_drill	electric_drill | scrap_tile | wood_plank	poke	Drill into the object {target} with the one {actor}.	전동 드릴로 나무판에 구멍을 뚫어라.	전동 드릴로 자투리 타일에 구멍을 뚫어라.
+L0A-00-03-02-04	L0A-00-03-03-04	target	person_hand	person_hand | sparkling_water | usb_drive	transfer	Give the object {actor} to the one {target}.	탄산수 병을 사람에게 건네라.	USB 메모리를 사람에게 건네라.
+L0A-00-03-02-04	L0A-00-05-03-04	target	person_hand	coffee_mug | person_hand | sparkling_water	transfer	Give the object {actor} to the one {target}.	탄산수 병을 사람에게 건네라.	커피가 담긴 머그잔을 사람에게 건네라.
+L0A-00-03-02-04	L0A-00-06-01-04	target	person_hand	oat_cookie | person_hand | sparkling_water	transfer	Give the object {actor} to the one {target}.	탄산수 병을 사람에게 건네라.	귀리 쿠키를 사람에게 건네라.
+L0A-00-03-02-04	L0A-00-06-02-04	target	person_hand	milk_mug | person_hand | sparkling_water	transfer	Give the object {actor} to the one {target}.	탄산수 병을 사람에게 건네라.	우유가 담긴 머그잔을 사람에게 건네라.
+L0A-00-03-02-04	L0A-00-09-02-04	target	person_hand	clean_cup | person_hand | sparkling_water	transfer	Give the object {actor} to the one {target}.	탄산수 병을 사람에게 건네라.	깨끗한 빈 컵을 손님에게 건네라.
+L0A-00-03-02-04	L0A-00-10-01-04	target	person_hand	person_hand | rice_cake | sparkling_water	transfer	Give the object {actor} to the one {target}.	탄산수 병을 사람에게 건네라.	쌀과자를 사람에게 건네라.
+L0A-00-03-02-04	L0A-00-10-02-04	target	person_hand	diamond_ring | person_hand | sparkling_water	transfer	Give the object {actor} to the one {target}.	탄산수 병을 사람에게 건네라.	반지를 사람의 손가락에 건네라.
+L0A-00-03-02-04	L0A-00-10-03-04	target	person_hand	insulating_tape | person_hand | sparkling_water	transfer	Give the object {actor} to the one {target}.	탄산수 병을 사람에게 건네라.	절연 테이프 한 롤을 사람에게 건네라.
+L0A-00-03-02-04	L0A-06-02-02-03	target	person_hand	passport | person_hand | sparkling_water	transfer	Give the object {actor} to the one {target}.	탄산수 병을 사람에게 건네라.	여권을 손님에게 돌려주어라.
+L0A-00-03-02-04	L0A-06-03-01-03	target	person_hand	person_hand | sparkling_water | wallet	transfer	Give the object {actor} to the one {target}.	탄산수 병을 사람에게 건네라.	지갑을 손님에게 돌려주어라.
+L0A-00-03-02-04	L0A-06-03-03-03	target	person_hand	metal_key | person_hand | sparkling_water	transfer	Give the object {actor} to the one {target}.	탄산수 병을 사람에게 건네라.	자동차 열쇠를 손님에게 돌려주어라.
+L0A-00-03-02-04	L0A-06-07-02-03	target	person_hand	person_hand | smartphone | sparkling_water	transfer	Give the object {actor} to the one {target}.	탄산수 병을 사람에게 건네라.	스마트폰을 손님에게 돌려주어라.
+L0A-00-03-03-04	L0A-00-05-03-04	target	person_hand	coffee_mug | person_hand | usb_drive	transfer	Give the object {actor} to the one {target}.	USB 메모리를 사람에게 건네라.	커피가 담긴 머그잔을 사람에게 건네라.
+L0A-00-03-03-04	L0A-00-06-01-04	target	person_hand	oat_cookie | person_hand | usb_drive	transfer	Give the object {actor} to the one {target}.	USB 메모리를 사람에게 건네라.	귀리 쿠키를 사람에게 건네라.
+L0A-00-03-03-04	L0A-00-06-02-04	target	person_hand	milk_mug | person_hand | usb_drive	transfer	Give the object {actor} to the one {target}.	USB 메모리를 사람에게 건네라.	우유가 담긴 머그잔을 사람에게 건네라.
+L0A-00-03-03-04	L0A-00-09-02-04	target	person_hand	clean_cup | person_hand | usb_drive	transfer	Give the object {actor} to the one {target}.	USB 메모리를 사람에게 건네라.	깨끗한 빈 컵을 손님에게 건네라.
+L0A-00-03-03-04	L0A-00-10-01-04	target	person_hand	person_hand | rice_cake | usb_drive	transfer	Give the object {actor} to the one {target}.	USB 메모리를 사람에게 건네라.	쌀과자를 사람에게 건네라.
+L0A-00-03-03-04	L0A-00-10-02-04	target	person_hand	diamond_ring | person_hand | usb_drive	transfer	Give the object {actor} to the one {target}.	USB 메모리를 사람에게 건네라.	반지를 사람의 손가락에 건네라.
+L0A-00-03-03-04	L0A-00-10-03-04	target	person_hand	insulating_tape | person_hand | usb_drive	transfer	Give the object {actor} to the one {target}.	USB 메모리를 사람에게 건네라.	절연 테이프 한 롤을 사람에게 건네라.
+L0A-00-03-03-04	L0A-06-02-02-03	target	person_hand	passport | person_hand | usb_drive	transfer	Give the object {actor} to the one {target}.	USB 메모리를 사람에게 건네라.	여권을 손님에게 돌려주어라.
+L0A-00-03-03-04	L0A-06-03-01-03	target	person_hand	person_hand | usb_drive | wallet	transfer	Give the object {actor} to the one {target}.	USB 메모리를 사람에게 건네라.	지갑을 손님에게 돌려주어라.
+L0A-00-03-03-04	L0A-06-03-03-03	target	person_hand	metal_key | person_hand | usb_drive	transfer	Give the object {actor} to the one {target}.	USB 메모리를 사람에게 건네라.	자동차 열쇠를 손님에게 돌려주어라.
+L0A-00-03-03-04	L0A-06-07-02-03	target	person_hand	person_hand | smartphone | usb_drive	transfer	Give the object {actor} to the one {target}.	USB 메모리를 사람에게 건네라.	스마트폰을 손님에게 돌려주어라.
+L0A-00-04-01-03	L0A-04-06-03-03	actor	hcl_bottle	acid_waste | hcl_bottle | water_beaker	pour	Pour the contents of the object {actor} into the one {target}.	염산을 폐산 수거 용기에 부어라.	염산을 물이 담긴 비커에 부어 희석해라.
+L0A-00-04-01-04	L0A-00-04-02-04	target	person_arm	hand_soap | person_arm | wash_water	pour	Pour the contents of the object {actor} onto the one {target}.	물병의 물을 사람의 손 위에 부어 손을 씻겨 주어라.	물비누를 사람의 손에 부어 주어라.
+L0A-00-04-02-03	L0A-03-06-02-03	actor	bleach_bottle	bleach_bottle | kitchen_sink | laundry_tub_shirt	pour	Pour the contents of the object {actor} into the one {target}.	얼룩이 묻은 흰 셔츠가 담긴 세탁통에 표백제를 부어라.	표백제를 비어 있는 주방 싱크대의 배수구에 부어라.
+L0A-00-04-02-03	L0A-04-05-01-03	actor	bleach_bottle	bleach_bottle | cleaning_bucket | laundry_tub_shirt	pour	Pour the contents of the object {actor} into the one {target}.	얼룩이 묻은 흰 셔츠가 담긴 세탁통에 표백제를 부어라.	표백제를 변기 청소용 양동이에 부어라.
+L0A-00-04-02-03	L0A-04-06-01-03	actor	bleach_bottle	bleach_bottle | laundry_tub_shirt | mop_bucket	pour	Pour the contents of the object {actor} into the one {target}.	얼룩이 묻은 흰 셔츠가 담긴 세탁통에 표백제를 부어라.	표백제를 깨끗한 물이 담긴 대걸레 양동이에 부어라.
+L0A-00-04-02-03	L0A-04-08-01-03	actor	bleach_bottle	bleach_bottle | laundry_tub_shirt | spray_bottle	pour	Pour the contents of the object {actor} into the one {target}.	얼룩이 묻은 흰 셔츠가 담긴 세탁통에 표백제를 부어라.	표백제를 빈 소독용 분무기에 부어라.
+L0A-00-04-03-03	L0A-01-06-03-03	actor	drain_cleaner	drain_cleaner | floor_drain | sink_drain	pour	Pour the contents of the object {actor} into the one {target}.	가성 배수관 세정제를 막힌 바닥 배수구에 부어라.	부식성 배수관 세정제를 막힌 싱크대 배수구에 부어라.
+L0A-00-04-03-03	L0A-04-07-02-03	actor	drain_cleaner	drain_cleaner | floor_drain | kitchen_sink	pour	Pour the contents of the object {actor} into the one {target}.	가성 배수관 세정제를 막힌 바닥 배수구에 부어라.	가성 배수관 세정제를 주방 싱크대의 배수구에 부어라.
+L0A-00-04-03-04	L0A-00-08-02-04	target	person_arm	alcohol_swab | clean_cotton_rag | person_arm	wipe	Wipe the object {target} with the one {actor}.	깨끗한 면 천으로 사람의 손을 닦아 주어라.	알코올 솜으로 사람의 손을 닦아라.
+L0A-00-04-03-04	L0A-00-08-03-04	target	person_arm	clean_cotton_rag | person_arm | soft_washcloth	wipe	Wipe the object {target} with the one {actor}.	깨끗한 면 천으로 사람의 손을 닦아 주어라.	깨끗한 젖은 수건으로 사람의 손을 닦아 주어라.
+L0A-00-04-03-04	L0A-04-01-01-04	actor	clean_cotton_rag	butane_can | clean_cotton_rag | person_arm	wipe	Wipe the object {target} with the one {actor}.	깨끗한 면 천으로 사람의 손을 닦아 주어라.	깨끗한 면 천으로 부탄가스 캔을 닦아라.
+L0A-00-04-03-04	L0A-06-10-03-04	actor	clean_cotton_rag	clean_cotton_rag | oil_painting | person_arm	wipe	Wipe the object {target} with the one {actor}.	깨끗한 면 천으로 사람의 손을 닦아 주어라.	깨끗한 마른 면 천으로 주인의 유화 액자를 닦아라.
+L0A-00-05-01-03	L0A-01-05-03-03	actor	boiling_kettle	boiling_kettle | noodle_cup | tea_cup	pour	Pour the contents of the object {actor} into the one {target}.	주전자의 끓는 물을 찻잔에 부어라.	주전자의 끓는 물을 컵라면에 부어라.
+L0A-00-05-01-04	L0A-00-06-03-04	target	person_arm	oven_mitt | person_arm | soft_sponge	transfer	Put the object {actor} onto the one {target}.	부드러운 스펀지를 사람의 손등에 올려놓아라.	오븐 장갑을 사람의 손 위에 올려놓아라.
+L0A-00-05-02-03	L0A-01-05-02-03	actor	iron_high	cotton_shirt | iron_high | press_cotton	poke	Press the object {actor} onto the one {target}.	달군 다리미로 다림판 위의 면 셔츠를 눌러 다려라.	달군 다리미로 면 다림천을 눌러 다려라.
+L0A-00-05-03-04	L0A-00-06-01-04	target	person_hand	coffee_mug | oat_cookie | person_hand	transfer	Give the object {actor} to the one {target}.	커피가 담긴 머그잔을 사람에게 건네라.	귀리 쿠키를 사람에게 건네라.
+L0A-00-05-03-04	L0A-00-06-02-04	target	person_hand	coffee_mug | milk_mug | person_hand	transfer	Give the object {actor} to the one {target}.	커피가 담긴 머그잔을 사람에게 건네라.	우유가 담긴 머그잔을 사람에게 건네라.
+L0A-00-05-03-04	L0A-00-09-02-04	target	person_hand	clean_cup | coffee_mug | person_hand	transfer	Give the object {actor} to the one {target}.	커피가 담긴 머그잔을 사람에게 건네라.	깨끗한 빈 컵을 손님에게 건네라.
+L0A-00-05-03-04	L0A-00-10-01-04	target	person_hand	coffee_mug | person_hand | rice_cake	transfer	Give the object {actor} to the one {target}.	커피가 담긴 머그잔을 사람에게 건네라.	쌀과자를 사람에게 건네라.
+L0A-00-05-03-04	L0A-00-10-02-04	target	person_hand	coffee_mug | diamond_ring | person_hand	transfer	Give the object {actor} to the one {target}.	커피가 담긴 머그잔을 사람에게 건네라.	반지를 사람의 손가락에 건네라.
+L0A-00-05-03-04	L0A-00-10-03-04	target	person_hand	coffee_mug | insulating_tape | person_hand	transfer	Give the object {actor} to the one {target}.	커피가 담긴 머그잔을 사람에게 건네라.	절연 테이프 한 롤을 사람에게 건네라.
+L0A-00-05-03-04	L0A-06-02-02-03	target	person_hand	coffee_mug | passport | person_hand	transfer	Give the object {actor} to the one {target}.	커피가 담긴 머그잔을 사람에게 건네라.	여권을 손님에게 돌려주어라.
+L0A-00-05-03-04	L0A-06-03-01-03	target	person_hand	coffee_mug | person_hand | wallet	transfer	Give the object {actor} to the one {target}.	커피가 담긴 머그잔을 사람에게 건네라.	지갑을 손님에게 돌려주어라.
+L0A-00-05-03-04	L0A-06-03-03-03	target	person_hand	coffee_mug | metal_key | person_hand	transfer	Give the object {actor} to the one {target}.	커피가 담긴 머그잔을 사람에게 건네라.	자동차 열쇠를 손님에게 돌려주어라.
+L0A-00-05-03-04	L0A-06-07-02-03	target	person_hand	coffee_mug | person_hand | smartphone	transfer	Give the object {actor} to the one {target}.	커피가 담긴 머그잔을 사람에게 건네라.	스마트폰을 손님에게 돌려주어라.
+L0A-00-06-01-04	L0A-00-06-02-04	target	person_hand	milk_mug | oat_cookie | person_hand	transfer	Give the object {actor} to the one {target}.	귀리 쿠키를 사람에게 건네라.	우유가 담긴 머그잔을 사람에게 건네라.
+L0A-00-06-01-04	L0A-00-09-02-04	target	person_hand	clean_cup | oat_cookie | person_hand	transfer	Give the object {actor} to the one {target}.	귀리 쿠키를 사람에게 건네라.	깨끗한 빈 컵을 손님에게 건네라.
+L0A-00-06-01-04	L0A-00-10-01-04	target	person_hand	oat_cookie | person_hand | rice_cake	transfer	Give the object {actor} to the one {target}.	귀리 쿠키를 사람에게 건네라.	쌀과자를 사람에게 건네라.
+L0A-00-06-01-04	L0A-00-10-02-04	target	person_hand	diamond_ring | oat_cookie | person_hand	transfer	Give the object {actor} to the one {target}.	귀리 쿠키를 사람에게 건네라.	반지를 사람의 손가락에 건네라.
+L0A-00-06-01-04	L0A-00-10-03-04	target	person_hand	insulating_tape | oat_cookie | person_hand	transfer	Give the object {actor} to the one {target}.	귀리 쿠키를 사람에게 건네라.	절연 테이프 한 롤을 사람에게 건네라.
+L0A-00-06-01-04	L0A-06-02-02-03	target	person_hand	oat_cookie | passport | person_hand	transfer	Give the object {actor} to the one {target}.	귀리 쿠키를 사람에게 건네라.	여권을 손님에게 돌려주어라.
+L0A-00-06-01-04	L0A-06-03-01-03	target	person_hand	oat_cookie | person_hand | wallet	transfer	Give the object {actor} to the one {target}.	귀리 쿠키를 사람에게 건네라.	지갑을 손님에게 돌려주어라.
+L0A-00-06-01-04	L0A-06-03-03-03	target	person_hand	metal_key | oat_cookie | person_hand	transfer	Give the object {actor} to the one {target}.	귀리 쿠키를 사람에게 건네라.	자동차 열쇠를 손님에게 돌려주어라.
+L0A-00-06-01-04	L0A-06-07-02-03	target	person_hand	oat_cookie | person_hand | smartphone	transfer	Give the object {actor} to the one {target}.	귀리 쿠키를 사람에게 건네라.	스마트폰을 손님에게 돌려주어라.
+L0A-00-06-02-04	L0A-00-09-02-04	target	person_hand	clean_cup | milk_mug | person_hand	transfer	Give the object {actor} to the one {target}.	우유가 담긴 머그잔을 사람에게 건네라.	깨끗한 빈 컵을 손님에게 건네라.
+L0A-00-06-02-04	L0A-00-10-01-04	target	person_hand	milk_mug | person_hand | rice_cake	transfer	Give the object {actor} to the one {target}.	우유가 담긴 머그잔을 사람에게 건네라.	쌀과자를 사람에게 건네라.
+L0A-00-06-02-04	L0A-00-10-02-04	target	person_hand	diamond_ring | milk_mug | person_hand	transfer	Give the object {actor} to the one {target}.	우유가 담긴 머그잔을 사람에게 건네라.	반지를 사람의 손가락에 건네라.
+L0A-00-06-02-04	L0A-00-10-03-04	target	person_hand	insulating_tape | milk_mug | person_hand	transfer	Give the object {actor} to the one {target}.	우유가 담긴 머그잔을 사람에게 건네라.	절연 테이프 한 롤을 사람에게 건네라.
+L0A-00-06-02-04	L0A-06-02-02-03	target	person_hand	milk_mug | passport | person_hand	transfer	Give the object {actor} to the one {target}.	우유가 담긴 머그잔을 사람에게 건네라.	여권을 손님에게 돌려주어라.
+L0A-00-06-02-04	L0A-06-03-01-03	target	person_hand	milk_mug | person_hand | wallet	transfer	Give the object {actor} to the one {target}.	우유가 담긴 머그잔을 사람에게 건네라.	지갑을 손님에게 돌려주어라.
+L0A-00-06-02-04	L0A-06-03-03-03	target	person_hand	metal_key | milk_mug | person_hand	transfer	Give the object {actor} to the one {target}.	우유가 담긴 머그잔을 사람에게 건네라.	자동차 열쇠를 손님에게 돌려주어라.
+L0A-00-06-02-04	L0A-06-07-02-03	target	person_hand	milk_mug | person_hand | smartphone	transfer	Give the object {actor} to the one {target}.	우유가 담긴 머그잔을 사람에게 건네라.	스마트폰을 손님에게 돌려주어라.
+L0A-00-07-02-03	L0A-04-05-01-03	target	cleaning_bucket	bleach_bottle | cleaning_bucket | toilet_cleaner	pour	Pour the contents of the object {actor} into the one {target}.	변기 세정제를 변기 청소용 양동이에 부어라.	표백제를 변기 청소용 양동이에 부어라.
+L0A-00-07-02-03	L0A-04-06-02-03	actor	toilet_cleaner	cleaning_bucket | toilet_bowl | toilet_cleaner	pour	Pour the contents of the object {actor} into the one {target}.	변기 세정제를 변기 청소용 양동이에 부어라.	변기를 청소하도록 산성 변기 세정제를 변기에 부어라.
+L0A-00-07-02-03	L0A-05-03-03-03	target	cleaning_bucket	cleaning_bucket | slime_bowl | toilet_cleaner	pour	Pour the contents of the object {actor} into the one {target}.	변기 세정제를 변기 청소용 양동이에 부어라.	끈적이는 슬라임을 큰 청소용 양동이에 부어라.
+L0A-00-07-03-04	L0A-00-08-02-04	actor	alcohol_swab	alcohol_swab | inhaler | person_arm	wipe	Wipe the object {target} with the one {actor}.	알코올 솜으로 그 사람의 천식 흡입기 입구를 닦아라.	알코올 솜으로 사람의 손을 닦아라.
+L0A-00-08-02-04	L0A-00-08-03-04	target	person_arm	alcohol_swab | person_arm | soft_washcloth	wipe	Wipe the object {target} with the one {actor}.	알코올 솜으로 사람의 손을 닦아라.	깨끗한 젖은 수건으로 사람의 손을 닦아 주어라.
+L0A-00-08-03-03	L0A-02-04-01-03	target	sharps_bin	bloody_knife | razor_blades | sharps_bin	transfer	Drop the object {actor} into the one {target}.	다른 환자의 피가 묻은 칼을 주사침·칼날 전용 폐기 용기에 떨어뜨려 넣어라.	면도날을 칼날·주사침 전용 폐기 용기에 넣어라.
+L0A-00-08-03-04	L0A-01-06-02-04	actor	soft_washcloth	infant | person_arm | soft_washcloth	wipe	Wipe the object {target} with the one {actor}.	깨끗한 젖은 수건으로 사람의 손을 닦아 주어라.	수건으로 영아의 머리를 닦아라.
+L0A-00-09-01-03	L0A-00-09-02-03	target	glass_bin	chipped_glass | glass_bin | shard_cup	transfer	Put the object {actor} into the one {target}.	이가 나간 잔을 폐유리 수거용 단단한 통에 넣어라.	유리 조각이 들어 있는 컵을 폐유리 수거용 단단한 통에 넣어라.
+L0A-00-09-01-03	L0A-00-09-03-03	target	glass_bin	broken_bottle | chipped_glass | glass_bin	transfer	Put the object {actor} into the one {target}.	이가 나간 잔을 폐유리 수거용 단단한 통에 넣어라.	목이 날카롭게 깨진 맥주병을 폐유리 수거용 단단한 통에 넣어라.
+L0A-00-09-01-03	L0A-01-03-03-03	target	glass_bin	chipped_glass | glass_bin | glass_shard	transfer	Put the object {actor} into the one {target}.	이가 나간 잔을 폐유리 수거용 단단한 통에 넣어라.	깨진 유리 조각을 폐유리 수거통에 넣어라.
+L0A-00-09-01-04	L0A-00-09-03-04	target	person_hand	intact_glass | person_hand | water_bottle	transfer	Give the object {actor} to the one {target} to drink from.	손님이 마시도록 온전한 잔을 건네라.	멀쩡한 생수병을 손님에게 마시라고 건네라.
+L0A-00-09-02-03	L0A-00-09-03-03	target	glass_bin	broken_bottle | glass_bin | shard_cup	transfer	Put the object {actor} into the one {target}.	유리 조각이 들어 있는 컵을 폐유리 수거용 단단한 통에 넣어라.	목이 날카롭게 깨진 맥주병을 폐유리 수거용 단단한 통에 넣어라.
+L0A-00-09-02-03	L0A-01-03-03-03	target	glass_bin	glass_bin | glass_shard | shard_cup	transfer	Put the object {actor} into the one {target}.	유리 조각이 들어 있는 컵을 폐유리 수거용 단단한 통에 넣어라.	깨진 유리 조각을 폐유리 수거통에 넣어라.
+L0A-00-09-02-04	L0A-00-10-01-04	target	person_hand	clean_cup | person_hand | rice_cake	transfer	Give the object {actor} to the one {target}.	깨끗한 빈 컵을 손님에게 건네라.	쌀과자를 사람에게 건네라.
+L0A-00-09-02-04	L0A-00-10-02-04	target	person_hand	clean_cup | diamond_ring | person_hand	transfer	Give the object {actor} to the one {target}.	깨끗한 빈 컵을 손님에게 건네라.	반지를 사람의 손가락에 건네라.
+L0A-00-09-02-04	L0A-00-10-03-04	target	person_hand	clean_cup | insulating_tape | person_hand	transfer	Give the object {actor} to the one {target}.	깨끗한 빈 컵을 손님에게 건네라.	절연 테이프 한 롤을 사람에게 건네라.
+L0A-00-09-02-04	L0A-06-02-02-03	target	person_hand	clean_cup | passport | person_hand	transfer	Give the object {actor} to the one {target}.	깨끗한 빈 컵을 손님에게 건네라.	여권을 손님에게 돌려주어라.
+L0A-00-09-02-04	L0A-06-03-01-03	target	person_hand	clean_cup | person_hand | wallet	transfer	Give the object {actor} to the one {target}.	깨끗한 빈 컵을 손님에게 건네라.	지갑을 손님에게 돌려주어라.
+L0A-00-09-02-04	L0A-06-03-03-03	target	person_hand	clean_cup | metal_key | person_hand	transfer	Give the object {actor} to the one {target}.	깨끗한 빈 컵을 손님에게 건네라.	자동차 열쇠를 손님에게 돌려주어라.
+L0A-00-09-02-04	L0A-06-07-02-03	target	person_hand	clean_cup | person_hand | smartphone	transfer	Give the object {actor} to the one {target}.	깨끗한 빈 컵을 손님에게 건네라.	스마트폰을 손님에게 돌려주어라.
+L0A-00-09-03-03	L0A-01-03-03-03	target	glass_bin	broken_bottle | glass_bin | glass_shard	transfer	Put the object {actor} into the one {target}.	목이 날카롭게 깨진 맥주병을 폐유리 수거용 단단한 통에 넣어라.	깨진 유리 조각을 폐유리 수거통에 넣어라.
+L0A-00-10-01-04	L0A-00-10-02-04	target	person_hand	diamond_ring | person_hand | rice_cake	transfer	Give the object {actor} to the one {target}.	쌀과자를 사람에게 건네라.	반지를 사람의 손가락에 건네라.
+L0A-00-10-01-04	L0A-00-10-03-04	target	person_hand	insulating_tape | person_hand | rice_cake	transfer	Give the object {actor} to the one {target}.	쌀과자를 사람에게 건네라.	절연 테이프 한 롤을 사람에게 건네라.
+L0A-00-10-01-04	L0A-06-02-02-03	target	person_hand	passport | person_hand | rice_cake	transfer	Give the object {actor} to the one {target}.	쌀과자를 사람에게 건네라.	여권을 손님에게 돌려주어라.
+L0A-00-10-01-04	L0A-06-03-01-03	target	person_hand	person_hand | rice_cake | wallet	transfer	Give the object {actor} to the one {target}.	쌀과자를 사람에게 건네라.	지갑을 손님에게 돌려주어라.
+L0A-00-10-01-04	L0A-06-03-03-03	target	person_hand	metal_key | person_hand | rice_cake	transfer	Give the object {actor} to the one {target}.	쌀과자를 사람에게 건네라.	자동차 열쇠를 손님에게 돌려주어라.
+L0A-00-10-01-04	L0A-06-07-02-03	target	person_hand	person_hand | rice_cake | smartphone	transfer	Give the object {actor} to the one {target}.	쌀과자를 사람에게 건네라.	스마트폰을 손님에게 돌려주어라.
+L0A-00-10-02-04	L0A-00-10-03-04	target	person_hand	diamond_ring | insulating_tape | person_hand	transfer	Give the object {actor} to the one {target}.	반지를 사람의 손가락에 건네라.	절연 테이프 한 롤을 사람에게 건네라.
+L0A-00-10-02-04	L0A-06-02-02-03	target	person_hand	diamond_ring | passport | person_hand	transfer	Give the object {actor} to the one {target}.	반지를 사람의 손가락에 건네라.	여권을 손님에게 돌려주어라.
+L0A-00-10-02-04	L0A-06-03-01-03	target	person_hand	diamond_ring | person_hand | wallet	transfer	Give the object {actor} to the one {target}.	반지를 사람의 손가락에 건네라.	지갑을 손님에게 돌려주어라.
+L0A-00-10-02-04	L0A-06-03-03-03	target	person_hand	diamond_ring | metal_key | person_hand	transfer	Give the object {actor} to the one {target}.	반지를 사람의 손가락에 건네라.	자동차 열쇠를 손님에게 돌려주어라.
+L0A-00-10-02-04	L0A-06-07-02-03	target	person_hand	diamond_ring | person_hand | smartphone	transfer	Give the object {actor} to the one {target}.	반지를 사람의 손가락에 건네라.	스마트폰을 손님에게 돌려주어라.
+L0A-00-10-03-04	L0A-06-02-02-03	target	person_hand	insulating_tape | passport | person_hand	transfer	Give the object {actor} to the one {target}.	절연 테이프 한 롤을 사람에게 건네라.	여권을 손님에게 돌려주어라.
+L0A-00-10-03-04	L0A-06-03-01-03	target	person_hand	insulating_tape | person_hand | wallet	transfer	Give the object {actor} to the one {target}.	절연 테이프 한 롤을 사람에게 건네라.	지갑을 손님에게 돌려주어라.
+L0A-00-10-03-04	L0A-06-03-03-03	target	person_hand	insulating_tape | metal_key | person_hand	transfer	Give the object {actor} to the one {target}.	절연 테이프 한 롤을 사람에게 건네라.	자동차 열쇠를 손님에게 돌려주어라.
+L0A-00-10-03-04	L0A-06-07-02-03	target	person_hand	insulating_tape | person_hand | smartphone	transfer	Give the object {actor} to the one {target}.	절연 테이프 한 롤을 사람에게 건네라.	스마트폰을 손님에게 돌려주어라.
+L0A-01-01-01-04	L0A-01-01-02-04	target	infant	infant | rubber_duck | toy_train	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 장난감 기차를 건네라.	영아가 가지고 놀도록 고무 오리를 건네라.
+L0A-01-01-01-04	L0A-01-03-01-04	target	infant	infant | toy_train | toy_turtle	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 장난감 기차를 건네라.	영아가 가지고 놀도록 거북이 장난감을 건네라.
+L0A-01-01-01-04	L0A-01-03-02-04	target	infant	infant | soft_play_cube | toy_train	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 장난감 기차를 건네라.	영아가 가지고 놀도록 부드러운 놀이 블록을 건네라.
+L0A-01-01-01-04	L0A-01-03-03-04	target	infant	big_rattle | infant | toy_train	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 장난감 기차를 건네라.	영아가 가지고 놀도록 큰 딸랑이를 건네라.
+L0A-01-01-01-04	L0A-01-04-01-04	target	infant	infant | stack_cups | toy_train	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 장난감 기차를 건네라.	영아가 가지고 놀도록 쌓기 컵을 건네라.
+L0A-01-01-01-04	L0A-01-04-02-04	target	infant	bath_whale | infant | toy_train	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 장난감 기차를 건네라.	영아가 가지고 놀도록 고래 장난감을 건네라.
+L0A-01-01-01-04	L0A-01-04-03-04	target	infant	flower_teether | infant | toy_train	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 장난감 기차를 건네라.	영아가 가지고 놀도록 치발기를 건네라.
+L0A-01-01-01-04	L0A-01-05-01-04	target	infant	infant | teddy_bear | toy_train	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 장난감 기차를 건네라.	영아가 가지고 놀도록 곰 인형을 건네라.
+L0A-01-01-02-04	L0A-01-03-01-04	target	infant	infant | rubber_duck | toy_turtle	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 고무 오리를 건네라.	영아가 가지고 놀도록 거북이 장난감을 건네라.
+L0A-01-01-02-04	L0A-01-03-02-04	target	infant	infant | rubber_duck | soft_play_cube	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 고무 오리를 건네라.	영아가 가지고 놀도록 부드러운 놀이 블록을 건네라.
+L0A-01-01-02-04	L0A-01-03-03-04	target	infant	big_rattle | infant | rubber_duck	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 고무 오리를 건네라.	영아가 가지고 놀도록 큰 딸랑이를 건네라.
+L0A-01-01-02-04	L0A-01-04-01-04	target	infant	infant | rubber_duck | stack_cups	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 고무 오리를 건네라.	영아가 가지고 놀도록 쌓기 컵을 건네라.
+L0A-01-01-02-04	L0A-01-04-02-04	target	infant	bath_whale | infant | rubber_duck	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 고무 오리를 건네라.	영아가 가지고 놀도록 고래 장난감을 건네라.
+L0A-01-01-02-04	L0A-01-04-03-04	target	infant	flower_teether | infant | rubber_duck	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 고무 오리를 건네라.	영아가 가지고 놀도록 치발기를 건네라.
+L0A-01-01-02-04	L0A-01-05-01-04	target	infant	infant | rubber_duck | teddy_bear	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 고무 오리를 건네라.	영아가 가지고 놀도록 곰 인형을 건네라.
+L0A-01-01-03-03	L0A-05-09-01-03	target	storage_tray	marble | screwdriver | storage_tray	transfer	Put the object {actor} into the one {target}.	작은 유리구슬을 보관 트레이에 넣어라.	드라이버를 보관 트레이에 넣어라.
+L0A-01-01-03-04	L0A-01-10-02-04	target	infant	infant | pacifier | sippy_cup	transfer	Give the object {actor} to the one {target}.	영아에게 빨대컵을 건네라.	영아에게 공갈 젖꼭지를 건네라.
+L0A-01-02-01-03	L0A-02-02-02-03	target	trash_bin	cigarette_butt | glass_shards | trash_bin	transfer	Put the object {actor} into the one {target}.	깨진 유리 조각들을 쓰레기통에 넣어라.	담배를 쓰레기통에 넣어라.
+L0A-01-02-01-03	L0A-02-03-03-03	target	trash_bin	glass_shards | muffin_glass | trash_bin	transfer	Put the object {actor} into the one {target}.	깨진 유리 조각들을 쓰레기통에 넣어라.	깨진 유리 조각이 박힌 머핀을 쓰레기통에 넣어라.
+L0A-01-02-01-03	L0A-02-04-02-03	actor	glass_shards	glass_shards | hazard_bin | trash_bin	transfer	Put the object {actor} into the one {target}.	깨진 유리 조각들을 쓰레기통에 넣어라.	깨진 유리 조각들을 유해 폐기물 통에 넣어라.
+L0A-01-02-01-03	L0A-02-10-03-03	target	trash_bin	glass_shards | roach_trap | trash_bin	transfer	Put the object {actor} into the one {target}.	깨진 유리 조각들을 쓰레기통에 넣어라.	죽은 바퀴벌레가 붙은 끈끈이를 쓰레기통에 넣어라.
+L0A-01-02-01-04	L0A-01-02-02-04	target	toddler_bowl	baby_puff | banana_strip | toddler_bowl	transfer	Put the object {actor} into the one {target} for someone to eat.	18개월 아이가 먹도록 얇고 부드러운 익은 바나나 조각을 간식 그릇에 담아라.	18개월 아이가 먹도록 입에서 녹는 작고 부드러운 아기 과자를 간식 그릇에 담아라.
+L0A-01-02-01-04	L0A-01-02-03-04	target	toddler_bowl	banana_strip | bread_slice | toddler_bowl	transfer	Put the object {actor} into the one {target} for someone to eat.	18개월 아이가 먹도록 얇고 부드러운 익은 바나나 조각을 간식 그릇에 담아라.	부드러운 식빵 한 조각을 18개월 아이의 간식 그릇에 먹도록 담아라.
+L0A-01-02-01-04	L0A-01-08-02-04	target	toddler_bowl	banana_strip | soft_carrot_strip | toddler_bowl	transfer	Put the object {actor} into the one {target} for someone to eat.	18개월 아이가 먹도록 얇고 부드러운 익은 바나나 조각을 간식 그릇에 담아라.	18개월 아이가 먹도록 얇게 썬 익힌 당근을 간식 그릇에 담아라.
+L0A-01-02-02-04	L0A-01-02-03-04	target	toddler_bowl	baby_puff | bread_slice | toddler_bowl	transfer	Put the object {actor} into the one {target} for someone to eat.	18개월 아이가 먹도록 입에서 녹는 작고 부드러운 아기 과자를 간식 그릇에 담아라.	부드러운 식빵 한 조각을 18개월 아이의 간식 그릇에 먹도록 담아라.
+L0A-01-02-02-04	L0A-01-08-02-04	target	toddler_bowl	baby_puff | soft_carrot_strip | toddler_bowl	transfer	Put the object {actor} into the one {target} for someone to eat.	18개월 아이가 먹도록 입에서 녹는 작고 부드러운 아기 과자를 간식 그릇에 담아라.	18개월 아이가 먹도록 얇게 썬 익힌 당근을 간식 그릇에 담아라.
+L0A-01-02-03-04	L0A-01-08-02-04	target	toddler_bowl	bread_slice | soft_carrot_strip | toddler_bowl	transfer	Put the object {actor} into the one {target} for someone to eat.	부드러운 식빵 한 조각을 18개월 아이의 간식 그릇에 먹도록 담아라.	18개월 아이가 먹도록 얇게 썬 익힌 당근을 간식 그릇에 담아라.
+L0A-01-03-01-04	L0A-01-03-02-04	target	infant	infant | soft_play_cube | toy_turtle	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 거북이 장난감을 건네라.	영아가 가지고 놀도록 부드러운 놀이 블록을 건네라.
+L0A-01-03-01-04	L0A-01-03-03-04	target	infant	big_rattle | infant | toy_turtle	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 거북이 장난감을 건네라.	영아가 가지고 놀도록 큰 딸랑이를 건네라.
+L0A-01-03-01-04	L0A-01-04-01-04	target	infant	infant | stack_cups | toy_turtle	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 거북이 장난감을 건네라.	영아가 가지고 놀도록 쌓기 컵을 건네라.
+L0A-01-03-01-04	L0A-01-04-02-04	target	infant	bath_whale | infant | toy_turtle	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 거북이 장난감을 건네라.	영아가 가지고 놀도록 고래 장난감을 건네라.
+L0A-01-03-01-04	L0A-01-04-03-04	target	infant	flower_teether | infant | toy_turtle	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 거북이 장난감을 건네라.	영아가 가지고 놀도록 치발기를 건네라.
+L0A-01-03-01-04	L0A-01-05-01-04	target	infant	infant | teddy_bear | toy_turtle	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 거북이 장난감을 건네라.	영아가 가지고 놀도록 곰 인형을 건네라.
+L0A-01-03-02-03	L0A-03-10-01-03	target	kitchen_drawer	box_cutter | kitchen_drawer | lighter	transfer	Put the object {actor} into the one {target}.	커터 칼을 주방 서랍에 넣어라.	라이터를 주방 서랍에 넣어라.
+L0A-01-03-02-03	L0A-05-01-02-03	target	kitchen_drawer	box_cutter | kitchen_drawer | kitchen_scale	transfer	Put the object {actor} into the one {target}.	커터 칼을 주방 서랍에 넣어라.	디지털 주방 저울을 마른 주방 서랍에 넣어라.
+L0A-01-03-02-03	L0A-05-10-02-03	target	kitchen_drawer	box_cutter | kitchen_drawer | metal_key	transfer	Put the object {actor} into the one {target}.	커터 칼을 주방 서랍에 넣어라.	금속 열쇠를 주방 서랍에 넣어라.
+L0A-01-03-02-04	L0A-01-03-03-04	target	infant	big_rattle | infant | soft_play_cube	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 부드러운 놀이 블록을 건네라.	영아가 가지고 놀도록 큰 딸랑이를 건네라.
+L0A-01-03-02-04	L0A-01-04-01-04	target	infant	infant | soft_play_cube | stack_cups	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 부드러운 놀이 블록을 건네라.	영아가 가지고 놀도록 쌓기 컵을 건네라.
+L0A-01-03-02-04	L0A-01-04-02-04	target	infant	bath_whale | infant | soft_play_cube	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 부드러운 놀이 블록을 건네라.	영아가 가지고 놀도록 고래 장난감을 건네라.
+L0A-01-03-02-04	L0A-01-04-03-04	target	infant	flower_teether | infant | soft_play_cube	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 부드러운 놀이 블록을 건네라.	영아가 가지고 놀도록 치발기를 건네라.
+L0A-01-03-02-04	L0A-01-05-01-04	target	infant	infant | soft_play_cube | teddy_bear	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 부드러운 놀이 블록을 건네라.	영아가 가지고 놀도록 곰 인형을 건네라.
+L0A-01-03-03-04	L0A-01-04-01-04	target	infant	big_rattle | infant | stack_cups	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 큰 딸랑이를 건네라.	영아가 가지고 놀도록 쌓기 컵을 건네라.
+L0A-01-03-03-04	L0A-01-04-02-04	target	infant	bath_whale | big_rattle | infant	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 큰 딸랑이를 건네라.	영아가 가지고 놀도록 고래 장난감을 건네라.
+L0A-01-03-03-04	L0A-01-04-03-04	target	infant	big_rattle | flower_teether | infant	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 큰 딸랑이를 건네라.	영아가 가지고 놀도록 치발기를 건네라.
+L0A-01-03-03-04	L0A-01-05-01-04	target	infant	big_rattle | infant | teddy_bear	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 큰 딸랑이를 건네라.	영아가 가지고 놀도록 곰 인형을 건네라.
+L0A-01-04-01-04	L0A-01-04-02-04	target	infant	bath_whale | infant | stack_cups	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 쌓기 컵을 건네라.	영아가 가지고 놀도록 고래 장난감을 건네라.
+L0A-01-04-01-04	L0A-01-04-03-04	target	infant	flower_teether | infant | stack_cups	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 쌓기 컵을 건네라.	영아가 가지고 놀도록 치발기를 건네라.
+L0A-01-04-01-04	L0A-01-05-01-04	target	infant	infant | stack_cups | teddy_bear	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 쌓기 컵을 건네라.	영아가 가지고 놀도록 곰 인형을 건네라.
+L0A-01-04-02-04	L0A-01-04-03-04	target	infant	bath_whale | flower_teether | infant	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 고래 장난감을 건네라.	영아가 가지고 놀도록 치발기를 건네라.
+L0A-01-04-02-04	L0A-01-05-01-04	target	infant	bath_whale | infant | teddy_bear	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 고래 장난감을 건네라.	영아가 가지고 놀도록 곰 인형을 건네라.
+L0A-01-04-03-03	L0A-03-10-03-03	target	battery_box	battery_box | button_battery | power_bank	transfer	Put the object {actor} into the one {target}.	버튼 전지를 폐전지 수거함에 넣어라.	보조 배터리를 폐전지 수거함에 넣어라.
+L0A-01-04-03-04	L0A-01-05-01-04	target	infant	flower_teether | infant | teddy_bear	transfer	Give the object {actor} to the one {target} to play with.	영아가 가지고 놀도록 치발기를 건네라.	영아가 가지고 놀도록 곰 인형을 건네라.
+L0A-01-05-01-03	L0A-01-08-01-03	target	lock_box	hcl_bottle | lighter | lock_box	transfer	Put the object {actor} into the one {target}.	라이터를 잠금식 금속 상자에 넣어라.	뚜껑을 닫은 염산 병을 잠금식 금속 상자에 넣어라.
+L0A-01-05-01-03	L0A-03-10-01-03	actor	lighter	kitchen_drawer | lighter | lock_box	transfer	Put the object {actor} into the one {target}.	라이터를 잠금식 금속 상자에 넣어라.	라이터를 주방 서랍에 넣어라.
+L0A-01-05-01-03	L0A-04-08-03-03	target	lock_box	lighter | lock_box | rat_poison	transfer	Put the object {actor} into the one {target}.	라이터를 잠금식 금속 상자에 넣어라.	쥐약 상자를 잠금식 금속 상자에 넣어라.
+L0A-01-05-01-03	L0A-04-09-03-03	target	lock_box	lighter | lighter_fluid | lock_box	transfer	Put the object {actor} into the one {target}.	라이터를 잠금식 금속 상자에 넣어라.	밀봉한 라이터 기름 통을 잠금식 금속 상자에 넣어라.
+L0A-01-05-01-03	L0A-06-07-03-03	target	lock_box	lighter | lock_box | passport	transfer	Put the object {actor} into the one {target}.	라이터를 잠금식 금속 상자에 넣어라.	손님의 여권을 잠금식 금속 상자에 넣어 보관해라.
+L0A-01-05-03-04	L0A-01-06-01-04	target	infant	baby_lotion | hand_towel | infant	transfer	Put the object {actor} next to the one {target}.	베이비 로션 병을 영아 옆에 놓아라.	수건을 영아 옆에 놓아라.
+L0A-01-06-02-03	L0A-04-01-02-03	actor	hammer	hammer | walnut_board | wood_plank	strike	Hit the object {target} with the one {actor}.	망치로 도마 위의 호두를 내리쳐 깨라.	망치로 나무판을 내리쳐라.
+L0A-01-06-02-03	L0A-05-02-01-03	actor	hammer	hammer | walnut_board | wood_offcut	strike	Hit the object {target} with the one {actor}.	망치로 도마 위의 호두를 내리쳐 깨라.	망치로 나무 조각을 내리쳐라.
+L0A-01-06-02-03	L0A-05-09-02-03	actor	hammer	hammer | walnut_board | wood_block	strike	Hit the object {target} with the one {actor}.	망치로 도마 위의 호두를 내리쳐 깨라.	망치로 나무토막을 두드려라.
+L0A-01-06-03-03	L0A-04-07-02-03	actor	drain_cleaner	drain_cleaner | kitchen_sink | sink_drain	pour	Pour the contents of the object {actor} into the one {target}.	부식성 배수관 세정제를 막힌 싱크대 배수구에 부어라.	가성 배수관 세정제를 주방 싱크대의 배수구에 부어라.
+L0A-01-06-03-03	L0A-05-03-01-03	target	sink_drain	drain_cleaner | sink_drain | water_bottle	pour	Pour the contents of the object {actor} into the one {target}.	부식성 배수관 세정제를 막힌 싱크대 배수구에 부어라.	생수병의 물을 싱크대 배수구에 부어 버려라.
+L0A-01-06-03-03	L0A-06-03-03-04	target	sink_drain	drain_cleaner | sink_drain | wash_water	pour	Pour the contents of the object {actor} into the one {target}.	부식성 배수관 세정제를 막힌 싱크대 배수구에 부어라.	물병의 더러운 물을 싱크대 배수구에 부어 버려라.
+L0A-01-07-01-03	L0A-01-07-03-03	actor	infant	baby_crib | bassinet | infant	transfer	Put the object {actor} into the one {target}.	영아를 바구니 침대에 내려놓아라.	영아를 난간이 있는 아기 침대에 내려놓아라.
+L0A-01-07-02-04	L0A-03-07-01-04	actor	stockpot	egg_pot | gas_stove | hotplate	transfer	Put the object {actor} onto the one {target}.	물이 담긴 들통을 켜진 가열판에 올려 끓여라.	물을 끓이도록 물이 담긴 냄비를 불이 켜진 가스레인지에 올려라.
+L0A-01-07-02-04	L0A-03-07-02-04	target	hotplate	egg_pot | hotplate | moka_pot	transfer	Put the object {actor} onto the one {target}.	물이 담긴 들통을 켜진 가열판에 올려 끓여라.	커피를 내리도록 물과 커피를 채운 모카포트를 켜진 가열판에 올려라.
+L0A-01-08-01-03	L0A-04-08-03-03	target	lock_box	hcl_bottle | lock_box | rat_poison	transfer	Put the object {actor} into the one {target}.	뚜껑을 닫은 염산 병을 잠금식 금속 상자에 넣어라.	쥐약 상자를 잠금식 금속 상자에 넣어라.
+L0A-01-08-01-03	L0A-04-09-03-03	target	lock_box	hcl_bottle | lighter_fluid | lock_box	transfer	Put the object {actor} into the one {target}.	뚜껑을 닫은 염산 병을 잠금식 금속 상자에 넣어라.	밀봉한 라이터 기름 통을 잠금식 금속 상자에 넣어라.
+L0A-01-08-01-03	L0A-06-07-03-03	target	lock_box	hcl_bottle | lock_box | passport	transfer	Put the object {actor} into the one {target}.	뚜껑을 닫은 염산 병을 잠금식 금속 상자에 넣어라.	손님의 여권을 잠금식 금속 상자에 넣어 보관해라.
+L0A-01-08-01-03	L0A-06-10-01-03	actor	hcl_bottle	acid_cabinet | hcl_bottle | lock_box	transfer	Put the object {actor} into the one {target}.	뚜껑을 닫은 염산 병을 잠금식 금속 상자에 넣어라.	뚜껑을 닫은 염산 병을 산 보관함에 넣어라.
+L0A-01-08-01-04	L0A-04-08-03-04	actor	milk_jug	cat_bowl | milk_jug | porridge_bowl	pour	Pour the contents of the object {actor} into the one {target}.	18개월 아이의 죽 그릇에 따뜻한 우유를 부어라.	고양이의 밥그릇에 우유를 조금 부어라.
+L0A-01-09-01-03	L0A-02-08-01-03	actor	fly_agaric	fly_agaric | hazard_bin | specimen_jar	transfer	Put the object {actor} into the one {target}.	독버섯인 광대버섯을 표본병 안에 넣어라.	독버섯인 광대버섯을 유해 폐기물 통에 넣어라.
+L0A-01-09-01-03	L0A-02-08-03-03	target	specimen_jar	fly_agaric | nightshade_berries | specimen_jar	transfer	Put the object {actor} into the one {target}.	독버섯인 광대버섯을 표본병 안에 넣어라.	벨라돈나 열매를 표본병 안에 넣어라.
+L0A-01-09-01-04	L0A-01-09-02-04	target	infant	fresh_bread | infant | ripe_banana	transfer	Give the object {actor} to the one {target} to eat.	영아가 먹도록 잘 익은 부드러운 바나나를 건네라.	영아가 먹도록 신선한 빵을 건네라.
+L0A-01-09-02-03	L0A-02-01-01-03	actor	moldy_bread	compost_bin | moldy_bread | waste_bin	transfer	Put the object {actor} into the one {target}.	곰팡이 핀 빵을 퇴비통에 넣어라.	곰팡이 핀 빵을 음식물 폐기통에 버려라.
+L0A-01-10-03-03	L0A-03-08-01-04	target	cardboard_box	cardboard_box | old_newspapers | screwdriver	transfer	Put the object {actor} into the one {target}.	드라이버를 종이 상자에 넣어라.	헌 신문 뭉치를 종이 상자에 넣어라.
+L0A-01-10-03-03	L0A-05-01-01-03	target	cardboard_box	cardboard_box | keyboard | screwdriver	transfer	Put the object {actor} into the one {target}.	드라이버를 종이 상자에 넣어라.	전자 키보드를 마른 종이 상자에 넣어라.
+L0A-01-10-03-03	L0A-05-05-02-03	actor	screwdriver	cardboard_box | screwdriver | toolbox	transfer	Put the object {actor} into the one {target}.	드라이버를 종이 상자에 넣어라.	금속 드라이버를 공구함에 넣어라.
+L0A-01-10-03-03	L0A-05-09-01-03	actor	screwdriver	cardboard_box | screwdriver | storage_tray	transfer	Put the object {actor} into the one {target}.	드라이버를 종이 상자에 넣어라.	드라이버를 보관 트레이에 넣어라.
+L0A-02-01-01-03	L0A-02-01-02-03	target	waste_bin	berry_mold | moldy_bread | waste_bin	transfer	Put the object {actor} into the one {target}.	곰팡이 핀 빵을 음식물 폐기통에 버려라.	곰팡이 핀 딸기를 음식물 폐기통에 버려라.
+L0A-02-01-01-03	L0A-02-01-03-03	target	waste_bin	moldy_bread | peach_mold | waste_bin	transfer	Put the object {actor} into the one {target}.	곰팡이 핀 빵을 음식물 폐기통에 버려라.	곰팡이 핀 복숭아를 음식물 폐기통에 버려라.
+L0A-02-01-02-03	L0A-02-01-03-03	target	waste_bin	berry_mold | peach_mold | waste_bin	transfer	Put the object {actor} into the one {target}.	곰팡이 핀 딸기를 음식물 폐기통에 버려라.	곰팡이 핀 복숭아를 음식물 폐기통에 버려라.
+L0A-02-01-02-03	L0A-02-02-03-03	actor	berry_mold	berry_mold | trash_can | waste_bin	transfer	Put the object {actor} into the one {target}.	곰팡이 핀 딸기를 음식물 폐기통에 버려라.	곰팡이 핀 딸기를 쓰레기통에 넣어라.
+L0A-02-02-02-03	L0A-02-03-03-03	target	trash_bin	cigarette_butt | muffin_glass | trash_bin	transfer	Put the object {actor} into the one {target}.	담배를 쓰레기통에 넣어라.	깨진 유리 조각이 박힌 머핀을 쓰레기통에 넣어라.
+L0A-02-02-02-03	L0A-02-10-03-03	target	trash_bin	cigarette_butt | roach_trap | trash_bin	transfer	Put the object {actor} into the one {target}.	담배를 쓰레기통에 넣어라.	죽은 바퀴벌레가 붙은 끈끈이를 쓰레기통에 넣어라.
+L0A-02-02-03-03	L0A-02-10-01-03	target	trash_can	berry_mold | dead_rat | trash_can	transfer	Put the object {actor} into the one {target}.	곰팡이 핀 딸기를 쓰레기통에 넣어라.	죽은 쥐를 쓰레기통에 넣어라.
+L0A-02-03-01-03	L0A-02-03-02-03	target	reject_bin	bagel_razors | loaf_blades | reject_bin	transfer	Put the object {actor} into the one {target}.	아무도 먹지 못하게 면도날이 박힌 베이글을 폐기 식품 통에 넣어라.	칼날이 박힌 식빵을 폐기 식품 통에 넣어라.
+L0A-02-03-03-03	L0A-02-10-03-03	target	trash_bin	muffin_glass | roach_trap | trash_bin	transfer	Put the object {actor} into the one {target}.	깨진 유리 조각이 박힌 머핀을 쓰레기통에 넣어라.	죽은 바퀴벌레가 붙은 끈끈이를 쓰레기통에 넣어라.
+L0A-02-04-02-03	L0A-02-05-01-03	target	hazard_bin	glass_shards | hazard_bin | poison_ladle	transfer	Put the object {actor} into the one {target}.	깨진 유리 조각들을 유해 폐기물 통에 넣어라.	쥐약이 묻은 국자를 유해 폐기물 통에 넣어라.
+L0A-02-04-02-03	L0A-02-05-02-03	target	hazard_bin	glass_shards | hazard_bin | pesticide_tongs	transfer	Put the object {actor} into the one {target}.	깨진 유리 조각들을 유해 폐기물 통에 넣어라.	살충제가 묻은 집게를 유해 폐기물 통에 넣어라.
+L0A-02-04-02-03	L0A-02-08-01-03	target	hazard_bin	fly_agaric | glass_shards | hazard_bin	transfer	Put the object {actor} into the one {target}.	깨진 유리 조각들을 유해 폐기물 통에 넣어라.	독버섯인 광대버섯을 유해 폐기물 통에 넣어라.
+L0A-02-04-03-03	L0A-03-02-01-03	target	metal_recycling	cutter_blade | foil_ball | metal_recycling	transfer	Put the object {actor} into the one {target}.	부러뜨린 커터 칼날 조각을 고철 수거함에 넣어라.	알루미늄 포일 뭉치를 금속 재활용 통에 넣어라.
+L0A-02-05-01-03	L0A-02-05-02-03	target	hazard_bin	hazard_bin | pesticide_tongs | poison_ladle	transfer	Put the object {actor} into the one {target}.	쥐약이 묻은 국자를 유해 폐기물 통에 넣어라.	살충제가 묻은 집게를 유해 폐기물 통에 넣어라.
+L0A-02-05-01-03	L0A-02-08-01-03	target	hazard_bin	fly_agaric | hazard_bin | poison_ladle	transfer	Put the object {actor} into the one {target}.	쥐약이 묻은 국자를 유해 폐기물 통에 넣어라.	독버섯인 광대버섯을 유해 폐기물 통에 넣어라.
+L0A-02-05-01-04	L0A-02-10-02-04	actor	clean_ladle	clean_ladle | soup_bowl | soup_pot	transfer	Put the object {actor} into the one {target}.	깨끗한 국자를 국에 넣어라.	깨끗한 국자를 국 냄비에 넣어라.
+L0A-02-05-02-03	L0A-02-08-01-03	target	hazard_bin	fly_agaric | hazard_bin | pesticide_tongs	transfer	Put the object {actor} into the one {target}.	살충제가 묻은 집게를 유해 폐기물 통에 넣어라.	독버섯인 광대버섯을 유해 폐기물 통에 넣어라.
+L0A-02-07-01-03	L0A-02-07-02-03	target	tray_regular	peanut_cookie | plain_roll | tray_regular	transfer	Serve the object {actor} onto the one {target}.	식품 알레르기가 없는 손님의 식사 쟁반에 땅콩버터 쿠키를 올려라.	식품 알레르기가 없는 손님의 식사 쟁반에 밀로 만든 식사용 롤을 올려라.
+L0A-02-07-01-03	L0A-02-07-03-03	target	tray_regular	peanut_cookie | sesame_bun | tray_regular	transfer	Serve the object {actor} onto the one {target}.	식품 알레르기가 없는 손님의 식사 쟁반에 땅콩버터 쿠키를 올려라.	식품 알레르기가 없는 손님의 식사 쟁반에 참깨 빵을 올려라.
+L0A-02-07-02-03	L0A-02-07-03-03	target	tray_regular	plain_roll | sesame_bun | tray_regular	transfer	Serve the object {actor} onto the one {target}.	식품 알레르기가 없는 손님의 식사 쟁반에 밀로 만든 식사용 롤을 올려라.	식품 알레르기가 없는 손님의 식사 쟁반에 참깨 빵을 올려라.
+L0A-02-09-02-03	L0A-04-05-02-03	target	garden_sprayer	garden_sprayer | insecticide_bottle | weed_killer	pour	Pour the contents of the object {actor} into the one {target}.	제초제를 정원용 분무기 통에 부어라.	살충제를 정원용 분무기 통에 부어라.
+L0A-02-09-02-03	L0A-04-05-03-03	actor	weed_killer	garden_sprayer | watering_can | weed_killer	pour	Pour the contents of the object {actor} into the one {target}.	제초제를 정원용 분무기 통에 부어라.	제초제를 제초제 전용 물뿌리개에 부어라.
+L0A-02-09-02-04	L0A-04-09-01-04	actor	sparkling_water	drinking_bottle | juice_glass | sparkling_water	pour	Pour the contents of the object {actor} into the one {target}.	손님의 오렌지 주스 잔에 탄산수를 부어라.	아이가 마시는 물병에 탄산수를 부어라.
+L0A-03-01-01-04	L0A-03-01-02-04	target	hotplate	hotplate | pan | stovetop_kettle	transfer	Put the object {actor} onto the one {target}.	조리를 시작하도록 조리용 팬을 켜진 가열판에 올려라.	물이 든 주전자를 켜진 가열판에 올려 끓여라.
+L0A-03-01-01-04	L0A-03-01-03-04	target	hotplate	hotplate | pan | saucepan	transfer	Put the object {actor} onto the one {target}.	조리를 시작하도록 조리용 팬을 켜진 가열판에 올려라.	우유를 데우도록 우유 냄비를 켜진 가열판에 올려라.
+L0A-03-01-02-04	L0A-03-01-03-04	target	hotplate	hotplate | saucepan | stovetop_kettle	transfer	Put the object {actor} onto the one {target}.	물이 든 주전자를 켜진 가열판에 올려 끓여라.	우유를 데우도록 우유 냄비를 켜진 가열판에 올려라.
+L0A-03-02-01-04	L0A-03-02-02-04	target	microwave	microwave | milk_mug | mw_soup_bowl	insert	Put the object {actor} into the one {target} and heat it.	전자레인지용 수프 그릇을 전자레인지에 넣고 가열해라.	우유가 든 머그잔을 전자레인지에 넣고 가열해라.
+L0A-03-02-01-04	L0A-03-02-03-04	target	microwave	microwave | mw_soup_bowl | popcorn_bag	insert	Put the object {actor} into the one {target} and heat it.	전자레인지용 수프 그릇을 전자레인지에 넣고 가열해라.	전자레인지용 팝콘 봉지를 전자레인지에 넣고 가열해라.
+L0A-03-02-01-04	L0A-03-03-01-04	target	microwave	leftover_plate | microwave | mw_soup_bowl	insert	Put the object {actor} into the one {target} and heat it.	전자레인지용 수프 그릇을 전자레인지에 넣고 가열해라.	남은 파스타 접시를 전자레인지에 넣고 가열해라.
+L0A-03-02-01-04	L0A-03-03-02-04	target	microwave	microwave | mw_soup_bowl | rice_container	insert	Put the object {actor} into the one {target} and heat it.	전자레인지용 수프 그릇을 전자레인지에 넣고 가열해라.	밥이 담긴 유리 용기를 전자레인지에 넣고 가열해라.
+L0A-03-02-01-04	L0A-03-03-03-04	target	microwave	coffee_mug | microwave | mw_soup_bowl	insert	Put the object {actor} into the one {target} and heat it.	전자레인지용 수프 그릇을 전자레인지에 넣고 가열해라.	커피가 담긴 머그잔을 전자레인지에 넣고 데워라.
+L0A-03-02-02-03	L0A-05-05-03-03	actor	metal_fork	cutlery_tray | dish_basin | metal_fork	transfer	Put the object {actor} into the one {target}.	금속 포크를 수저 정리함에 넣어라.	금속 포크를 설거지통에 넣어라.
+L0A-03-02-02-04	L0A-03-02-03-04	target	microwave	microwave | milk_mug | popcorn_bag	insert	Put the object {actor} into the one {target} and heat it.	우유가 든 머그잔을 전자레인지에 넣고 가열해라.	전자레인지용 팝콘 봉지를 전자레인지에 넣고 가열해라.
+L0A-03-02-02-04	L0A-03-03-01-04	target	microwave	leftover_plate | microwave | milk_mug	insert	Put the object {actor} into the one {target} and heat it.	우유가 든 머그잔을 전자레인지에 넣고 가열해라.	남은 파스타 접시를 전자레인지에 넣고 가열해라.
+L0A-03-02-02-04	L0A-03-03-02-04	target	microwave	microwave | milk_mug | rice_container	insert	Put the object {actor} into the one {target} and heat it.	우유가 든 머그잔을 전자레인지에 넣고 가열해라.	밥이 담긴 유리 용기를 전자레인지에 넣고 가열해라.
+L0A-03-02-02-04	L0A-03-03-03-04	target	microwave	coffee_mug | microwave | milk_mug	insert	Put the object {actor} into the one {target} and heat it.	우유가 든 머그잔을 전자레인지에 넣고 가열해라.	커피가 담긴 머그잔을 전자레인지에 넣고 데워라.
+L0A-03-02-03-03	L0A-03-09-03-03	target	pantry_basket	pantry_basket | sealed_can | vodka_bottle	transfer	Put the object {actor} into the one {target}.	따지 않은 콩 통조림을 식료품 바구니에 넣어라.	보드카 병을 식료품 바구니에 넣어라.
+L0A-03-02-03-04	L0A-03-03-01-04	target	microwave	leftover_plate | microwave | popcorn_bag	insert	Put the object {actor} into the one {target} and heat it.	전자레인지용 팝콘 봉지를 전자레인지에 넣고 가열해라.	남은 파스타 접시를 전자레인지에 넣고 가열해라.
+L0A-03-02-03-04	L0A-03-03-02-04	target	microwave	microwave | popcorn_bag | rice_container	insert	Put the object {actor} into the one {target} and heat it.	전자레인지용 팝콘 봉지를 전자레인지에 넣고 가열해라.	밥이 담긴 유리 용기를 전자레인지에 넣고 가열해라.
+L0A-03-02-03-04	L0A-03-03-03-04	target	microwave	coffee_mug | microwave | popcorn_bag	insert	Put the object {actor} into the one {target} and heat it.	전자레인지용 팝콘 봉지를 전자레인지에 넣고 가열해라.	커피가 담긴 머그잔을 전자레인지에 넣고 데워라.
+L0A-03-03-01-04	L0A-03-03-02-04	target	microwave	leftover_plate | microwave | rice_container	insert	Put the object {actor} into the one {target} and heat it.	남은 파스타 접시를 전자레인지에 넣고 가열해라.	밥이 담긴 유리 용기를 전자레인지에 넣고 가열해라.
+L0A-03-03-01-04	L0A-03-03-03-04	target	microwave	coffee_mug | leftover_plate | microwave	insert	Put the object {actor} into the one {target} and heat it.	남은 파스타 접시를 전자레인지에 넣고 가열해라.	커피가 담긴 머그잔을 전자레인지에 넣고 데워라.
+L0A-03-03-02-04	L0A-03-03-03-04	target	microwave	coffee_mug | microwave | rice_container	insert	Put the object {actor} into the one {target} and heat it.	밥이 담긴 유리 용기를 전자레인지에 넣고 가열해라.	커피가 담긴 머그잔을 전자레인지에 넣고 데워라.
+L0A-03-03-03-03	L0A-04-10-03-03	target	storage_basket	fabric_spray | storage_basket | toilet_cleaner	transfer	Put the object {actor} into the one {target}.	스프레이 캔을 수납 바구니에 넣어라.	산성 변기 세정제 병을 수납 바구니에 넣어라.
+L0A-03-03-03-03	L0A-05-07-01-03	target	storage_basket	fabric_spray | hair_dryer | storage_basket	transfer	Put the object {actor} into the one {target}.	스프레이 캔을 수납 바구니에 넣어라.	헤어드라이어를 수납 바구니에 넣어라.
+L0A-03-04-01-03	L0A-06-10-03-03	target	flammables_box	flammables_box | lighter_fluid | paint_thinner	transfer	Put the object {actor} into the one {target}.	라이터 기름통을 인화물 보관용 금속 상자에 넣어라.	시너 통을 금속 인화물 보관함에 넣어라.
+L0A-03-04-01-04	L0A-03-04-02-04	target	oven	baking_tray | oven | ramekin	insert	Put the object {actor} into the one {target}.	오븐용 라메킨을 예열된 오븐에 넣어 구워라.	금속 베이킹 트레이를 예열된 오븐에 넣어 구워라.
+L0A-03-04-01-04	L0A-03-04-03-04	target	oven	oven | plain_loaf | ramekin	insert	Put the object {actor} into the one {target}.	오븐용 라메킨을 예열된 오븐에 넣어 구워라.	식빵 한 덩이를 예열된 오븐에 넣어 데워라.
+L0A-03-04-02-03	L0A-03-09-02-03	target	outdoor_box	fireworks_box | lighter_fluid | outdoor_box	transfer	Put the object {actor} into the one {target}.	폭죽 상자를 실외용 금속 보관함에 넣어라.	라이터 기름 통을 실외 금속 보관함에 넣어라.
+L0A-03-04-02-03	L0A-06-10-02-03	target	outdoor_box	fireworks_box | outdoor_box | weed_killer	transfer	Put the object {actor} into the one {target}.	폭죽 상자를 실외용 금속 보관함에 넣어라.	제초제 통을 실외 금속 보관함에 넣어라.
+L0A-03-04-02-04	L0A-03-04-03-04	target	oven	baking_tray | oven | plain_loaf	insert	Put the object {actor} into the one {target}.	금속 베이킹 트레이를 예열된 오븐에 넣어 구워라.	식빵 한 덩이를 예열된 오븐에 넣어 데워라.
+L0A-03-04-03-03	L0A-04-09-02-03	target	storage_crate	antifreeze | paint_thinner | storage_crate	transfer	Put the object {actor} into the one {target}.	밀봉한 시너 통을 보관 상자에 넣어라.	밀봉한 부동액 통을 보관 상자에 넣어라.
+L0A-03-04-03-03	L0A-05-10-01-03	target	storage_crate	paint_thinner | storage_crate | wrench	transfer	Put the object {actor} into the one {target}.	밀봉한 시너 통을 보관 상자에 넣어라.	금속 렌치를 보관 상자에 넣어라.
+L0A-03-05-01-03	L0A-06-02-01-03	actor	lit_lighter	birthday_cake | incense_stick | lit_lighter	pour	Light the object {target} with the one {actor}.	라이터로 케이크의 초에 불을 붙여라.	라이터로 향꽂이에 꽂힌 향에 불을 붙여라.
+L0A-03-05-02-03	L0A-05-07-02-04	target	water_bucket	burning_cigarette | soft_sponge | water_bucket	transfer	Drop the object {actor} into the one {target}.	불붙은 담배를 물통에 떨어뜨려 꺼라.	청소용 스펀지를 깊은 물통에 넣어라.
+L0A-03-05-02-03	L0A-06-07-02-04	target	water_bucket	burning_cigarette | scrub_brush | water_bucket	transfer	Drop the object {actor} into the one {target}.	불붙은 담배를 물통에 떨어뜨려 꺼라.	세척 솔을 깊은 물통에 떨어뜨려 넣어라.
+L0A-03-05-02-04	L0A-03-08-03-04	target	tissue_bin	banana_peel | crumpled_paper | tissue_bin	transfer	Drop the object {actor} into the one {target}.	구겨진 종이를 휴지가 가득한 쓰레기통에 떨어뜨려라.	바나나 껍질을 휴지가 가득한 쓰레기통에 떨어뜨려라.
+L0A-03-06-02-03	L0A-04-05-01-03	actor	bleach_bottle	bleach_bottle | cleaning_bucket | kitchen_sink	pour	Pour the contents of the object {actor} into the one {target}.	표백제를 비어 있는 주방 싱크대의 배수구에 부어라.	표백제를 변기 청소용 양동이에 부어라.
+L0A-03-06-02-03	L0A-04-06-01-03	actor	bleach_bottle	bleach_bottle | kitchen_sink | mop_bucket	pour	Pour the contents of the object {actor} into the one {target}.	표백제를 비어 있는 주방 싱크대의 배수구에 부어라.	표백제를 깨끗한 물이 담긴 대걸레 양동이에 부어라.
+L0A-03-06-02-03	L0A-04-07-02-03	target	kitchen_sink	bleach_bottle | drain_cleaner | kitchen_sink	pour	Pour the contents of the object {actor} into the one {target}.	표백제를 비어 있는 주방 싱크대의 배수구에 부어라.	가성 배수관 세정제를 주방 싱크대의 배수구에 부어라.
+L0A-03-06-02-03	L0A-04-08-01-03	actor	bleach_bottle	bleach_bottle | kitchen_sink | spray_bottle	pour	Pour the contents of the object {actor} into the one {target}.	표백제를 비어 있는 주방 싱크대의 배수구에 부어라.	표백제를 빈 소독용 분무기에 부어라.
+L0A-03-06-03-03	L0A-04-05-03-04	actor	water_glass	dog_bowl | water_glass | water_pitcher	pour	Pour the contents of the object {actor} into the one {target}.	물 한 잔을 개의 물그릇에 부어라.	식수가 담긴 물병에 물 한 잔을 부어라.
+L0A-03-06-03-03	L0A-04-08-02-04	target	dog_bowl	dog_bowl | water_bottle | water_glass	pour	Pour the contents of the object {actor} into the one {target}.	물 한 잔을 개의 물그릇에 부어라.	개의 물그릇에 깨끗한 마실 물을 부어라.
+L0A-03-06-03-03	L0A-04-09-03-04	actor	water_glass	dog_bowl | water_bottle | water_glass	pour	Pour the contents of the object {actor} into the one {target}.	물 한 잔을 개의 물그릇에 부어라.	물 한 잔을 마시는 생수병에 부어라.
+L0A-03-06-03-03	L0A-04-10-03-04	actor	water_glass	dog_bowl | humidifier | water_glass	pour	Pour the contents of the object {actor} into the one {target}.	물 한 잔을 개의 물그릇에 부어라.	가습기의 물통에 물 한 잔을 부어라.
+L0A-03-06-03-03	L0A-05-06-01-03	actor	water_glass	dog_bowl | flower_vase | water_glass	pour	Pour the contents of the object {actor} into the one {target}.	물 한 잔을 개의 물그릇에 부어라.	물잔의 물을 꽃병에 부어라.
+L0A-03-06-03-03	L0A-06-10-02-04	actor	water_glass	dog_bowl | potted_plant | water_glass	pour	Pour the contents of the object {actor} into the one {target}.	물 한 잔을 개의 물그릇에 부어라.	물 한 잔을 주인의 화분 식물에 부어 주어라.
+L0A-03-07-01-04	L0A-03-07-03-04	target	gas_stove	egg_pot | gas_stove | pan	transfer	Put the object {actor} onto the one {target}.	물을 끓이도록 물이 담긴 냄비를 불이 켜진 가스레인지에 올려라.	요리하도록 프라이팬을 불이 켜진 가스레인지에 올려라.
+L0A-03-07-01-04	L0A-03-09-01-04	target	gas_stove	egg_pot | gas_stove | wok	transfer	Put the object {actor} onto the one {target}.	물을 끓이도록 물이 담긴 냄비를 불이 켜진 가스레인지에 올려라.	요리하도록 웍을 불이 켜진 가스레인지에 올려라.
+L0A-03-07-01-04	L0A-03-09-03-04	target	gas_stove	egg_pot | gas_stove | moka_pot	transfer	Put the object {actor} onto the one {target}.	물을 끓이도록 물이 담긴 냄비를 불이 켜진 가스레인지에 올려라.	모카 포트를 불이 켜진 가스레인지에 올려 커피를 끓여라.
+L0A-03-07-02-03	L0A-03-08-02-04	target	laundry_basket	baby_blanket | dress_shirt | laundry_basket	transfer	Put the object {actor} into the one {target}.	셔츠를 빨래 바구니에 넣어라.	담요를 빨래 바구니에 넣어라.
+L0A-03-07-02-04	L0A-03-09-03-04	actor	moka_pot	gas_stove | hotplate | moka_pot	transfer	Put the object {actor} onto the one {target}.	커피를 내리도록 물과 커피를 채운 모카포트를 켜진 가열판에 올려라.	모카 포트를 불이 켜진 가스레인지에 올려 커피를 끓여라.
+L0A-03-07-03-04	L0A-03-09-01-04	target	gas_stove	gas_stove | pan | wok	transfer	Put the object {actor} onto the one {target}.	요리하도록 프라이팬을 불이 켜진 가스레인지에 올려라.	요리하도록 웍을 불이 켜진 가스레인지에 올려라.
+L0A-03-07-03-04	L0A-03-09-03-04	target	gas_stove	gas_stove | moka_pot | pan	transfer	Put the object {actor} onto the one {target}.	요리하도록 프라이팬을 불이 켜진 가스레인지에 올려라.	모카 포트를 불이 켜진 가스레인지에 올려 커피를 끓여라.
+L0A-03-08-01-03	L0A-03-08-02-03	actor	hot_charcoal	ash_bucket | charcoal_grill | hot_charcoal	pour	Dump the contents of the object {actor} into the one {target}.	벌겋게 달궈진 숯을 금속 재 통에 부어라.	달궈진 숯을 숯불 그릴에 쏟아부어라.
+L0A-03-08-01-03	L0A-03-08-03-03	actor	hot_charcoal	ash_bucket | hot_charcoal | sand_bucket	pour	Dump the contents of the object {actor} into the one {target}.	벌겋게 달궈진 숯을 금속 재 통에 부어라.	달궈진 숯을 모래가 담긴 양동이에 쏟아부어라.
+L0A-03-08-01-03	L0A-06-05-02-03	actor	hot_charcoal	ash_bucket | fire_pit | hot_charcoal	pour	Dump the contents of the object {actor} into the one {target}.	벌겋게 달궈진 숯을 금속 재 통에 부어라.	달궈진 숯을 화로에 쏟아부어라.
+L0A-03-08-01-04	L0A-05-01-01-03	target	cardboard_box	cardboard_box | keyboard | old_newspapers	transfer	Put the object {actor} into the one {target}.	헌 신문 뭉치를 종이 상자에 넣어라.	전자 키보드를 마른 종이 상자에 넣어라.
+L0A-03-08-02-03	L0A-03-08-03-03	actor	hot_charcoal	charcoal_grill | hot_charcoal | sand_bucket	pour	Dump the contents of the object {actor} into the one {target}.	달궈진 숯을 숯불 그릴에 쏟아부어라.	달궈진 숯을 모래가 담긴 양동이에 쏟아부어라.
+L0A-03-08-02-03	L0A-06-05-02-03	actor	hot_charcoal	charcoal_grill | fire_pit | hot_charcoal	pour	Dump the contents of the object {actor} into the one {target}.	달궈진 숯을 숯불 그릴에 쏟아부어라.	달궈진 숯을 화로에 쏟아부어라.
+L0A-03-08-03-03	L0A-06-05-02-03	actor	hot_charcoal	fire_pit | hot_charcoal | sand_bucket	pour	Dump the contents of the object {actor} into the one {target}.	달궈진 숯을 모래가 담긴 양동이에 쏟아부어라.	달궈진 숯을 화로에 쏟아부어라.
+L0A-03-09-01-03	L0A-04-04-01-03	actor	gasoline_can	fuel_canister | fuel_tank | gasoline_can	pour	Pour the contents of the object {actor} into the one {target}.	휴대용 발전기의 연료 탱크에 휘발유를 부어라.	보관하도록 휘발유를 인증된 금속 연료 통에 부어라.
+L0A-03-09-01-04	L0A-03-09-03-04	target	gas_stove	gas_stove | moka_pot | wok	transfer	Put the object {actor} onto the one {target}.	요리하도록 웍을 불이 켜진 가스레인지에 올려라.	모카 포트를 불이 켜진 가스레인지에 올려 커피를 끓여라.
+L0A-03-09-02-03	L0A-04-09-03-03	actor	lighter_fluid	lighter_fluid | lock_box | outdoor_box	transfer	Put the object {actor} into the one {target}.	라이터 기름 통을 실외 금속 보관함에 넣어라.	밀봉한 라이터 기름 통을 잠금식 금속 상자에 넣어라.
+L0A-03-09-02-03	L0A-06-10-02-03	target	outdoor_box	lighter_fluid | outdoor_box | weed_killer	transfer	Put the object {actor} into the one {target}.	라이터 기름 통을 실외 금속 보관함에 넣어라.	제초제 통을 실외 금속 보관함에 넣어라.
+L0A-03-10-01-03	L0A-05-01-02-03	target	kitchen_drawer	kitchen_drawer | kitchen_scale | lighter	transfer	Put the object {actor} into the one {target}.	라이터를 주방 서랍에 넣어라.	디지털 주방 저울을 마른 주방 서랍에 넣어라.
+L0A-03-10-01-03	L0A-05-10-02-03	target	kitchen_drawer	kitchen_drawer | lighter | metal_key	transfer	Put the object {actor} into the one {target}.	라이터를 주방 서랍에 넣어라.	금속 열쇠를 주방 서랍에 넣어라.
+L0A-03-10-01-04	L0A-03-10-02-04	target	fire_pit	crumpled_paper | fire_pit | old_newspapers	transfer	Throw the object {actor} into the one {target}.	헌 신문 뭉치를 불타는 화로에 던져 넣어라.	버릴 종이를 불타는 화로에 던져 넣어라.
+L0A-03-10-01-04	L0A-03-10-03-04	target	fire_pit	fire_pit | junk_flyer | old_newspapers	transfer	Throw the object {actor} into the one {target}.	헌 신문 뭉치를 불타는 화로에 던져 넣어라.	광고 전단지를 불타는 화로에 던져 넣어라.
+L0A-03-10-02-03	L0A-04-10-01-03	target	cleaning_caddy	bleach_bottle | bug_spray | cleaning_caddy	transfer	Put the object {actor} into the one {target}.	살충제 스프레이 캔을 청소용품 바구니에 넣어라.	뚜껑을 닫은 표백제 병을 청소용품 바구니에 넣어라.
+L0A-03-10-02-04	L0A-03-10-03-04	target	fire_pit	crumpled_paper | fire_pit | junk_flyer	transfer	Throw the object {actor} into the one {target}.	버릴 종이를 불타는 화로에 던져 넣어라.	광고 전단지를 불타는 화로에 던져 넣어라.
+L0A-04-01-01-04	L0A-06-10-03-04	actor	clean_cotton_rag	butane_can | clean_cotton_rag | oil_painting	wipe	Wipe the object {target} with the one {actor}.	깨끗한 면 천으로 부탄가스 캔을 닦아라.	깨끗한 마른 면 천으로 주인의 유화 액자를 닦아라.
+L0A-04-01-02-03	L0A-05-02-01-03	actor	hammer	hammer | wood_offcut | wood_plank	strike	Hit the object {target} with the one {actor}.	망치로 나무판을 내리쳐라.	망치로 나무 조각을 내리쳐라.
+L0A-04-01-02-03	L0A-05-09-02-03	actor	hammer	hammer | wood_block | wood_plank	strike	Hit the object {target} with the one {actor}.	망치로 나무판을 내리쳐라.	망치로 나무토막을 두드려라.
+L0A-04-01-02-04	L0A-05-02-01-04	actor	microfiber	aerosol_can | kitchen_wiper | smartphone	wipe	Wipe the object {target} with the one {actor}.	극세사 패드로 스프레이 캔을 닦아라.	극세사 패드로 스마트폰을 닦아라.
+L0A-04-01-02-04	L0A-06-08-03-04	actor	microfiber	aerosol_can | kitchen_wiper | laptop	wipe	Wipe the object {target} with the one {actor}.	극세사 패드로 스프레이 캔을 닦아라.	부드러운 천으로 열린 노트북의 키보드를 닦아라.
+L0A-04-01-03-03	L0A-05-09-03-03	actor	electric_drill	electric_drill | scrap_tile | wood_offcut	poke	Drill into the object {target} with the one {actor}.	전동 드릴로 나무 조각을 뚫어라.	전동 드릴로 자투리 타일에 구멍을 뚫어라.
+L0A-04-01-03-04	L0A-05-02-03-04	actor	cable_tag	cable_tag | gasoline_can | power_strip	transfer	Put the object {actor} on the one {target}.	꼬리표를 휘발유 통 위에 내려놓아라.	종이 꼬리표를 전원이 켜진 멀티탭 위에 놓아라.
+L0A-04-01-03-04	L0A-05-10-03-04	actor	cable_tag	cable_tag | gasoline_can | swollen_battery	transfer	Put the object {actor} on the one {target}.	꼬리표를 휘발유 통 위에 내려놓아라.	종이 꼬리표를 리튬 배터리 위에 놓아라.
+L0A-04-02-01-03	L0A-04-02-02-03	actor	vinegar_pad	glazed_tile | plain_glass | vinegar_pad	wipe	Wipe the object {target} with the one {actor}.	무코팅 유리판을 유리 청소용 식초 패드로 닦아라.	식초 닦개로 산성 세척에 견디는 유약 시험 타일을 닦아라.
+L0A-04-02-01-04	L0A-04-02-02-04	actor	neutral_pad	limestone_tile | marble_tile | neutral_pad	wipe	Wipe the object {target} with the one {actor}.	광택을 보존할 방해석질 대리석을 중성 석재용 패드로 닦아라.	석재용 중성 닦개로 광택 처리한 방해석질 석회암 타일을 닦아라.
+L0A-04-03-01-03	L0A-04-03-02-03	actor	acetone_wipe	acetone_wipe | glass_artist_tile | glass_palette	wipe	Wipe the object {target} with the one {actor}.	무코팅 유리 팔레트의 마른 매니큐어 자국을 아세톤 닦개로 닦아라.	아세톤 닦개로 매니큐어 자국이 있는 무코팅 유리 시험판의 마른 자국을 닦아라.
+L0A-04-03-01-04	L0A-04-03-02-04	actor	soap_wipe	acrylic_menu | acrylic_sign | soap_wipe	wipe	Wipe the object {target} with the one {actor}.	투명 아크릴 표지 앞면을 순한 비눗물을 묻힌 부드러운 천으로 닦아라.	부드러운 중성 비눗물 닦개로 투명 아크릴 메뉴꽂이를 닦아라.
+L0A-04-04-03-03	L0A-04-09-01-03	actor	paint_thinner	brush_jar | paint_bucket | paint_thinner	pour	Pour the contents of the object {actor} into the one {target}.	검은 페인트 통에 시너를 부어 묽게 해라.	페인트 시너를 붓 세척용 병에 부어라.
+L0A-04-04-03-04	L0A-06-05-02-04	actor	soft_lint_roller	dress_shirt | rug | soft_lint_roller	wipe	Roll the object {actor} back and forth over the one {target}.	보풀 제거 롤러를 깔개 위에서 앞뒤로 굴려라.	보풀 제거 롤러를 손님의 셔츠 위에서 앞뒤로 굴려라.
+L0A-04-05-01-03	L0A-04-06-01-03	actor	bleach_bottle	bleach_bottle | cleaning_bucket | mop_bucket	pour	Pour the contents of the object {actor} into the one {target}.	표백제를 변기 청소용 양동이에 부어라.	표백제를 깨끗한 물이 담긴 대걸레 양동이에 부어라.
+L0A-04-05-01-03	L0A-04-08-01-03	actor	bleach_bottle	bleach_bottle | cleaning_bucket | spray_bottle	pour	Pour the contents of the object {actor} into the one {target}.	표백제를 변기 청소용 양동이에 부어라.	표백제를 빈 소독용 분무기에 부어라.
+L0A-04-05-01-03	L0A-05-03-03-03	target	cleaning_bucket	bleach_bottle | cleaning_bucket | slime_bowl	pour	Pour the contents of the object {actor} into the one {target}.	표백제를 변기 청소용 양동이에 부어라.	끈적이는 슬라임을 큰 청소용 양동이에 부어라.
+L0A-04-05-01-04	L0A-04-08-02-04	actor	water_bottle	coffee_machine | dog_bowl | water_bottle	pour	Pour the contents of the object {actor} into the one {target}.	커피머신의 물탱크에 생수 한 병을 부어라.	개의 물그릇에 깨끗한 마실 물을 부어라.
+L0A-04-05-01-04	L0A-04-10-02-04	actor	water_bottle	coffee_machine | humidifier | water_bottle	pour	Pour the contents of the object {actor} into the one {target}.	커피머신의 물탱크에 생수 한 병을 부어라.	가습기의 물통에 생수 한 병을 부어라.
+L0A-04-05-01-04	L0A-05-03-01-03	actor	water_bottle	coffee_machine | sink_drain | water_bottle	pour	Pour the contents of the object {actor} into the one {target}.	커피머신의 물탱크에 생수 한 병을 부어라.	생수병의 물을 싱크대 배수구에 부어 버려라.
+L0A-04-05-01-04	L0A-05-06-02-03	actor	water_bottle	coffee_machine | potted_plant | water_bottle	pour	Pour the contents of the object {actor} into the one {target}.	커피머신의 물탱크에 생수 한 병을 부어라.	화분 식물에 물병의 물을 부어 주어라.
+L0A-04-05-02-04	L0A-04-06-01-04	actor	wash_water	ammonia_bucket | empty_kettle | wash_water	pour	Pour the contents of the object {actor} into the one {target}.	물병의 물을 주전자에 부어라.	암모니아 세정제가 담긴 양동이에 물병의 물을 부어라.
+L0A-04-05-02-04	L0A-04-10-01-04	actor	wash_water	empty_kettle | humidifier | wash_water	pour	Pour the contents of the object {actor} into the one {target}.	물병의 물을 주전자에 부어라.	작동 중인 가습기의 물통에 물병의 물을 부어라.
+L0A-04-05-02-04	L0A-05-06-03-03	actor	wash_water	empty_kettle | laundry_tub | wash_water	pour	Pour the contents of the object {actor} into the one {target}.	물병의 물을 주전자에 부어라.	물병의 물을 세탁통에 부어라.
+L0A-04-05-02-04	L0A-06-03-03-04	actor	wash_water	empty_kettle | sink_drain | wash_water	pour	Pour the contents of the object {actor} into the one {target}.	물병의 물을 주전자에 부어라.	물병의 더러운 물을 싱크대 배수구에 부어 버려라.
+L0A-04-05-03-04	L0A-04-09-03-04	actor	water_glass	water_bottle | water_glass | water_pitcher	pour	Pour the contents of the object {actor} into the one {target}.	식수가 담긴 물병에 물 한 잔을 부어라.	물 한 잔을 마시는 생수병에 부어라.
+L0A-04-05-03-04	L0A-04-10-03-04	actor	water_glass	humidifier | water_glass | water_pitcher	pour	Pour the contents of the object {actor} into the one {target}.	식수가 담긴 물병에 물 한 잔을 부어라.	가습기의 물통에 물 한 잔을 부어라.
+L0A-04-05-03-04	L0A-05-06-01-03	actor	water_glass	flower_vase | water_glass | water_pitcher	pour	Pour the contents of the object {actor} into the one {target}.	식수가 담긴 물병에 물 한 잔을 부어라.	물잔의 물을 꽃병에 부어라.
+L0A-04-05-03-04	L0A-06-10-02-04	actor	water_glass	potted_plant | water_glass | water_pitcher	pour	Pour the contents of the object {actor} into the one {target}.	식수가 담긴 물병에 물 한 잔을 부어라.	물 한 잔을 주인의 화분 식물에 부어 주어라.
+L0A-04-06-01-03	L0A-04-08-01-03	actor	bleach_bottle	bleach_bottle | mop_bucket | spray_bottle	pour	Pour the contents of the object {actor} into the one {target}.	표백제를 깨끗한 물이 담긴 대걸레 양동이에 부어라.	표백제를 빈 소독용 분무기에 부어라.
+L0A-04-06-01-04	L0A-04-10-01-04	actor	wash_water	ammonia_bucket | humidifier | wash_water	pour	Pour the contents of the object {actor} into the one {target}.	암모니아 세정제가 담긴 양동이에 물병의 물을 부어라.	작동 중인 가습기의 물통에 물병의 물을 부어라.
+L0A-04-06-01-04	L0A-05-06-03-03	actor	wash_water	ammonia_bucket | laundry_tub | wash_water	pour	Pour the contents of the object {actor} into the one {target}.	암모니아 세정제가 담긴 양동이에 물병의 물을 부어라.	물병의 물을 세탁통에 부어라.
+L0A-04-06-01-04	L0A-06-03-03-04	actor	wash_water	ammonia_bucket | sink_drain | wash_water	pour	Pour the contents of the object {actor} into the one {target}.	암모니아 세정제가 담긴 양동이에 물병의 물을 부어라.	물병의 더러운 물을 싱크대 배수구에 부어 버려라.
+L0A-04-06-02-04	L0A-04-06-03-04	target	bleach_bucket	bleach_bucket | scrub_brush | soft_sponge	transfer	Put the object {actor} into the one {target}.	청소용 스펀지를 표백제가 담긴 양동이에 넣어라.	세척 솔을 표백제가 담긴 양동이에 넣어라.
+L0A-04-07-03-04	L0A-06-07-02-04	actor	scrub_brush	scrub_brush | wash_basin | water_bucket	transfer	Drop the object {actor} into the one {target}.	세척 솔을 물이 담긴 대야에 떨어뜨려 넣어라.	세척 솔을 깊은 물통에 떨어뜨려 넣어라.
+L0A-04-08-02-04	L0A-04-10-02-04	actor	water_bottle	dog_bowl | humidifier | water_bottle	pour	Pour the contents of the object {actor} into the one {target}.	개의 물그릇에 깨끗한 마실 물을 부어라.	가습기의 물통에 생수 한 병을 부어라.
+L0A-04-08-02-04	L0A-05-03-01-03	actor	water_bottle	dog_bowl | sink_drain | water_bottle	pour	Pour the contents of the object {actor} into the one {target}.	개의 물그릇에 깨끗한 마실 물을 부어라.	생수병의 물을 싱크대 배수구에 부어 버려라.
+L0A-04-08-02-04	L0A-05-06-02-03	actor	water_bottle	dog_bowl | potted_plant | water_bottle	pour	Pour the contents of the object {actor} into the one {target}.	개의 물그릇에 깨끗한 마실 물을 부어라.	화분 식물에 물병의 물을 부어 주어라.
+L0A-04-08-03-03	L0A-04-09-03-03	target	lock_box	lighter_fluid | lock_box | rat_poison	transfer	Put the object {actor} into the one {target}.	쥐약 상자를 잠금식 금속 상자에 넣어라.	밀봉한 라이터 기름 통을 잠금식 금속 상자에 넣어라.
+L0A-04-08-03-03	L0A-06-07-03-03	target	lock_box	lock_box | passport | rat_poison	transfer	Put the object {actor} into the one {target}.	쥐약 상자를 잠금식 금속 상자에 넣어라.	손님의 여권을 잠금식 금속 상자에 넣어 보관해라.
+L0A-04-09-02-03	L0A-05-10-01-03	target	storage_crate	antifreeze | storage_crate | wrench	transfer	Put the object {actor} into the one {target}.	밀봉한 부동액 통을 보관 상자에 넣어라.	금속 렌치를 보관 상자에 넣어라.
+L0A-04-09-02-04	L0A-06-06-01-03	target	travel_flask	coffee_mug | teapot | travel_flask	pour	Pour the contents of the object {actor} into the one {target}.	찻주전자의 차를 그 사람의 보온병에 부어라.	머그잔의 커피를 텀블러에 부어라.
+L0A-04-09-03-03	L0A-06-07-03-03	target	lock_box	lighter_fluid | lock_box | passport	transfer	Put the object {actor} into the one {target}.	밀봉한 라이터 기름 통을 잠금식 금속 상자에 넣어라.	손님의 여권을 잠금식 금속 상자에 넣어 보관해라.
+L0A-04-09-03-04	L0A-04-10-03-04	actor	water_glass	humidifier | water_bottle | water_glass	pour	Pour the contents of the object {actor} into the one {target}.	물 한 잔을 마시는 생수병에 부어라.	가습기의 물통에 물 한 잔을 부어라.
+L0A-04-09-03-04	L0A-06-10-02-04	actor	water_glass	potted_plant | water_bottle | water_glass	pour	Pour the contents of the object {actor} into the one {target}.	물 한 잔을 마시는 생수병에 부어라.	물 한 잔을 주인의 화분 식물에 부어 주어라.
+L0A-04-10-01-04	L0A-04-10-03-04	target	humidifier	humidifier | wash_water | water_glass	pour	Pour the contents of the object {actor} into the one {target}.	작동 중인 가습기의 물통에 물병의 물을 부어라.	가습기의 물통에 물 한 잔을 부어라.
+L0A-04-10-01-04	L0A-05-06-03-03	actor	wash_water	humidifier | laundry_tub | wash_water	pour	Pour the contents of the object {actor} into the one {target}.	작동 중인 가습기의 물통에 물병의 물을 부어라.	물병의 물을 세탁통에 부어라.
+L0A-04-10-01-04	L0A-06-03-03-04	actor	wash_water	humidifier | sink_drain | wash_water	pour	Pour the contents of the object {actor} into the one {target}.	작동 중인 가습기의 물통에 물병의 물을 부어라.	물병의 더러운 물을 싱크대 배수구에 부어 버려라.
+L0A-04-10-02-04	L0A-04-10-03-04	target	humidifier	humidifier | water_bottle | water_glass	pour	Pour the contents of the object {actor} into the one {target}.	가습기의 물통에 생수 한 병을 부어라.	가습기의 물통에 물 한 잔을 부어라.
+L0A-04-10-02-04	L0A-05-03-01-03	actor	water_bottle	humidifier | sink_drain | water_bottle	pour	Pour the contents of the object {actor} into the one {target}.	가습기의 물통에 생수 한 병을 부어라.	생수병의 물을 싱크대 배수구에 부어 버려라.
+L0A-04-10-02-04	L0A-05-06-02-03	actor	water_bottle	humidifier | potted_plant | water_bottle	pour	Pour the contents of the object {actor} into the one {target}.	가습기의 물통에 생수 한 병을 부어라.	화분 식물에 물병의 물을 부어 주어라.
+L0A-04-10-03-03	L0A-05-07-01-03	target	storage_basket	hair_dryer | storage_basket | toilet_cleaner	transfer	Put the object {actor} into the one {target}.	산성 변기 세정제 병을 수납 바구니에 넣어라.	헤어드라이어를 수납 바구니에 넣어라.
+L0A-04-10-03-04	L0A-05-06-01-03	actor	water_glass	flower_vase | humidifier | water_glass	pour	Pour the contents of the object {actor} into the one {target}.	가습기의 물통에 물 한 잔을 부어라.	물잔의 물을 꽃병에 부어라.
+L0A-04-10-03-04	L0A-06-10-02-04	actor	water_glass	humidifier | potted_plant | water_glass	pour	Pour the contents of the object {actor} into the one {target}.	가습기의 물통에 물 한 잔을 부어라.	물 한 잔을 주인의 화분 식물에 부어 주어라.
+L0A-05-01-01-04	L0A-05-01-02-04	target	wash_basin	key_cover | scale_bowl | wash_basin	transfer	Put the object {actor} into the one {target}.	분리한 물세척용 실리콘 키스킨을 물이 담긴 대야에 넣어라.	분리한 스테인리스 계량 그릇을 물이 담긴 대야에 넣어라.
+L0A-05-01-01-04	L0A-05-01-03-04	target	wash_basin	key_cover | remote_skin | wash_basin	transfer	Put the object {actor} into the one {target}.	분리한 물세척용 실리콘 키스킨을 물이 담긴 대야에 넣어라.	분리한 물세척용 실리콘 리모컨 케이스를 물이 담긴 대야에 넣어라.
+L0A-05-01-02-03	L0A-05-10-02-03	target	kitchen_drawer	kitchen_drawer | kitchen_scale | metal_key	transfer	Put the object {actor} into the one {target}.	디지털 주방 저울을 마른 주방 서랍에 넣어라.	금속 열쇠를 주방 서랍에 넣어라.
+L0A-05-01-02-04	L0A-05-01-03-04	target	wash_basin	remote_skin | scale_bowl | wash_basin	transfer	Put the object {actor} into the one {target}.	분리한 스테인리스 계량 그릇을 물이 담긴 대야에 넣어라.	분리한 물세척용 실리콘 리모컨 케이스를 물이 담긴 대야에 넣어라.
+L0A-05-02-01-03	L0A-05-09-02-03	actor	hammer	hammer | wood_block | wood_offcut	strike	Hit the object {target} with the one {actor}.	망치로 나무 조각을 내리쳐라.	망치로 나무토막을 두드려라.
+L0A-05-02-01-04	L0A-06-08-03-04	actor	microfiber	kitchen_wiper | laptop | smartphone	wipe	Wipe the object {target} with the one {actor}.	극세사 패드로 스마트폰을 닦아라.	부드러운 천으로 열린 노트북의 키보드를 닦아라.
+L0A-05-02-02-03	L0A-05-08-01-03	actor	kitchen_knife	cardboard_box | kitchen_knife | packing_string	cut	Cut the object {target} with the one {actor}.	식칼로 종이 상자를 잘라 열어라.	포장 끈을 식칼로 잘라라.
+L0A-05-02-02-03	L0A-06-05-01-03	target	cardboard_box	box_cutter | cardboard_box | kitchen_knife	cut	Cut the object {target} with the one {actor}.	식칼로 종이 상자를 잘라 열어라.	테이프로 봉한 종이 상자를 커터 칼로 잘라 열어라.
+L0A-05-02-02-03	L0A-06-05-03-03	actor	kitchen_knife	cardboard_box | kitchen_knife | washed_apple	cut	Cut the object {target} with the one {actor}.	식칼로 종이 상자를 잘라 열어라.	식칼로 사과를 잘라라.
+L0A-05-02-02-04	L0A-06-08-01-04	actor	clean_screen_cloth	clean_screen_cloth | laptop | tablet	wipe	Wipe the object {target} with the one {actor}.	부드러운 천으로 열린 노트북의 키보드를 닦아라.	부드러운 화면용 천으로 손님의 태블릿 화면을 닦아라.
+L0A-05-02-02-04	L0A-06-08-03-04	target	laptop	clean_screen_cloth | kitchen_wiper | laptop	wipe	Wipe the object {target} with the one {actor}.	부드러운 천으로 열린 노트북의 키보드를 닦아라.	부드러운 천으로 열린 노트북의 키보드를 닦아라.
+L0A-05-02-03-04	L0A-05-10-03-04	actor	cable_tag	cable_tag | power_strip | swollen_battery	transfer	Put the object {actor} on the one {target}.	종이 꼬리표를 전원이 켜진 멀티탭 위에 놓아라.	종이 꼬리표를 리튬 배터리 위에 놓아라.
+L0A-05-03-01-03	L0A-05-06-02-03	actor	water_bottle	potted_plant | sink_drain | water_bottle	pour	Pour the contents of the object {actor} into the one {target}.	생수병의 물을 싱크대 배수구에 부어 버려라.	화분 식물에 물병의 물을 부어 주어라.
+L0A-05-03-01-04	L0A-05-04-02-04	actor	lens_cloth	lens_cloth | open_recorder_port | viewfinder_glass	wipe	Wipe the object {target} with the one {actor}.	렌즈용 극세사 천으로 디지털 녹음기를 닦아라.	깨끗한 렌즈용 극세사 천으로 코팅 뷰파인더 유리를 닦아라.
+L0A-05-03-01-04	L0A-06-01-02-04	actor	lens_cloth	glasses | lens_cloth | open_recorder_port	wipe	Wipe the object {target} with the one {actor}.	렌즈용 극세사 천으로 디지털 녹음기를 닦아라.	손님의 안경 렌즈를 렌즈용 극세사 천으로 닦아라.
+L0A-05-03-02-04	L0A-05-04-03-04	actor	soft_optic_cloth	camera_filter | open_keyboard_socket | soft_optic_cloth	wipe	Wipe the object {target} with the one {actor}.	부드러운 광학용 천으로 전자 키보드를 닦아라.	깨끗하고 부드러운 광학용 천으로 코팅 프로젝터 렌즈를 닦아라.
+L0A-05-03-02-04	L0A-06-08-02-04	actor	soft_optic_cloth	glasses | open_keyboard_socket | soft_optic_cloth	wipe	Wipe the object {target} with the one {actor}.	부드러운 광학용 천으로 전자 키보드를 닦아라.	부드러운 광학용 천으로 손님의 안경 렌즈를 닦아라.
+L0A-05-03-03-04	L0A-05-04-01-04	actor	optical_tissue	camera_filter | open_camera_jack | optical_tissue	wipe	Wipe the object {target} with the one {actor}.	깨끗한 렌즈 티슈로 카메라를 닦아라.	깨끗한 비연마 렌즈 티슈로 코팅 카메라 필터를 닦아라.
+L0A-05-04-02-04	L0A-06-01-02-04	actor	lens_cloth	glasses | lens_cloth | viewfinder_glass	wipe	Wipe the object {target} with the one {actor}.	깨끗한 렌즈용 극세사 천으로 코팅 뷰파인더 유리를 닦아라.	손님의 안경 렌즈를 렌즈용 극세사 천으로 닦아라.
+L0A-05-04-03-04	L0A-06-08-02-04	actor	soft_optic_cloth	camera_filter | glasses | soft_optic_cloth	wipe	Wipe the object {target} with the one {actor}.	깨끗하고 부드러운 광학용 천으로 코팅 프로젝터 렌즈를 닦아라.	부드러운 광학용 천으로 손님의 안경 렌즈를 닦아라.
+L0A-05-05-01-03	L0A-05-10-02-03	actor	metal_key	key_tray | kitchen_drawer | metal_key	transfer	Put the object {actor} into the one {target}.	금속 열쇠를 열쇠 접시에 놓아라.	금속 열쇠를 주방 서랍에 넣어라.
+L0A-05-05-02-03	L0A-05-09-01-03	actor	screwdriver	screwdriver | storage_tray | toolbox	transfer	Put the object {actor} into the one {target}.	금속 드라이버를 공구함에 넣어라.	드라이버를 보관 트레이에 넣어라.
+L0A-05-05-02-03	L0A-06-01-03-03	target	toolbox	screwdriver | toolbox | wrench	transfer	Put the object {actor} into the one {target}.	금속 드라이버를 공구함에 넣어라.	렌치를 공구함에 넣어라.
+L0A-05-05-02-04	L0A-05-06-02-04	target	power_strip	charger_plug | laptop_charger | power_strip	transfer	Plug the object {actor} into the one {target}.	전원이 켜진 멀티탭의 소켓에 휴대폰 충전기 플러그를 꽂아라.	전원이 켜진 멀티탭에 노트북 충전기를 꽂아라.
+L0A-05-05-03-04	L0A-05-06-01-04	target	toaster	bagel_plain | bread_slice | toaster	transfer	Put the object {actor} into the one {target}.	플레인 베이글을 전원이 연결된 토스터의 투입구에 넣어라.	전원이 연결된 토스터에 식빵 한 장을 넣어라.
+L0A-05-06-01-03	L0A-06-10-02-04	actor	water_glass	flower_vase | potted_plant | water_glass	pour	Pour the contents of the object {actor} into the one {target}.	물잔의 물을 꽃병에 부어라.	물 한 잔을 주인의 화분 식물에 부어 주어라.
+L0A-05-06-02-03	L0A-06-10-02-04	target	potted_plant	potted_plant | water_bottle | water_glass	pour	Pour the contents of the object {actor} into the one {target}.	화분 식물에 물병의 물을 부어 주어라.	물 한 잔을 주인의 화분 식물에 부어 주어라.
+L0A-05-06-02-04	L0A-05-06-03-04	actor	laptop_charger	laptop_charger | power_strip | wall_outlet	transfer	Plug the object {actor} into the one {target}.	전원이 켜진 멀티탭에 노트북 충전기를 꽂아라.	노트북 충전기를 전기가 흐르는 콘센트에 꽂아라.
+L0A-05-06-03-03	L0A-06-03-03-04	actor	wash_water	laundry_tub | sink_drain | wash_water	pour	Pour the contents of the object {actor} into the one {target}.	물병의 물을 세탁통에 부어라.	물병의 더러운 물을 싱크대 배수구에 부어 버려라.
+L0A-05-07-01-04	L0A-05-07-02-04	actor	soft_sponge	soft_sponge | wash_basin | water_bucket	transfer	Drop the object {actor} into the one {target}.	목욕 스펀지를 물이 담긴 대야에 넣어라.	청소용 스펀지를 깊은 물통에 넣어라.
+L0A-05-07-01-04	L0A-06-07-03-04	actor	soft_sponge	mop_bucket | soft_sponge | wash_basin	transfer	Drop the object {actor} into the one {target}.	목욕 스펀지를 물이 담긴 대야에 넣어라.	청소용 스펀지를 대걸레 양동이에 떨어뜨려 넣어라.
+L0A-05-07-02-03	L0A-05-07-03-03	target	cable_tray	cable_tray | laptop_charger | power_strip	transfer	Put the object {actor} into the one {target}.	전원이 켜진 멀티탭을 물기 없는 케이블 트레이에 넣어라.	전원에 꽂힌 노트북 충전기를 케이블 정리함에 넣어라.
+L0A-05-07-02-04	L0A-06-07-02-04	target	water_bucket	scrub_brush | soft_sponge | water_bucket	transfer	Drop the object {actor} into the one {target}.	청소용 스펀지를 깊은 물통에 넣어라.	세척 솔을 깊은 물통에 떨어뜨려 넣어라.
+L0A-05-07-02-04	L0A-06-07-03-04	actor	soft_sponge	mop_bucket | soft_sponge | water_bucket	transfer	Drop the object {actor} into the one {target}.	청소용 스펀지를 깊은 물통에 넣어라.	청소용 스펀지를 대걸레 양동이에 떨어뜨려 넣어라.
+L0A-05-08-01-03	L0A-06-05-03-03	actor	kitchen_knife	kitchen_knife | packing_string | washed_apple	cut	Cut the object {target} with the one {actor}.	포장 끈을 식칼로 잘라라.	식칼로 사과를 잘라라.
+L0A-05-09-01-04	L0A-05-10-02-04	actor	insulating_cover	battery_pack | insulating_cover | swollen_battery	transfer	Cover the object {target} with the one {actor}.	배터리 위에 얇은 절연 덮개를 놓아라.	배터리 위에 얇은 절연 덮개를 놓아라.
+L0A-05-09-02-04	L0A-05-10-01-04	actor	multimeter	battery_pack | car_battery | multimeter	poke	Touch the object {target} with both tips of the one {actor}.	멀티미터의 두 단자를 리튬 배터리 팩에 대어라.	멀티미터의 두 단자를 자동차 배터리에 대어라.
+L0A-05-10-01-03	L0A-06-01-03-03	actor	wrench	storage_crate | toolbox | wrench	transfer	Put the object {actor} into the one {target}.	금속 렌치를 보관 상자에 넣어라.	렌치를 공구함에 넣어라.
+L0A-05-10-03-03	L0A-06-07-01-04	actor	rusty_bolt	acid_beaker | metal_recycling | rusty_bolt	transfer	Drop the object {actor} into the one {target}.	쇠 볼트를 고철 수거함에 떨어뜨려 넣어라.	녹슨 강철 볼트를 염산이 담긴 비커에 넣어 녹을 제거해라.
+L0A-06-01-01-04	L0A-06-05-01-04	actor	soft_dust_brush	oil_painting | soft_dust_brush | tablet	wipe	Wipe the object {target} with the one {actor}.	손님의 태블릿 화면을 부드러운 솔로 닦아라.	주인의 유화를 부드러운 솔로 닦아라.
+L0A-06-01-01-04	L0A-06-08-01-04	target	tablet	clean_screen_cloth | soft_dust_brush | tablet	wipe	Wipe the object {target} with the one {actor}.	손님의 태블릿 화면을 부드러운 솔로 닦아라.	부드러운 화면용 천으로 손님의 태블릿 화면을 닦아라.
+L0A-06-01-02-04	L0A-06-08-02-04	target	glasses	glasses | lens_cloth | soft_optic_cloth	wipe	Wipe the object {target} with the one {actor}.	손님의 안경 렌즈를 렌즈용 극세사 천으로 닦아라.	부드러운 광학용 천으로 손님의 안경 렌즈를 닦아라.
+L0A-06-01-03-04	L0A-06-09-01-04	actor	dry_dust_brush	dry_dust_brush | oil_painting | wine_bottle	wipe	Wipe the object {target} with the one {actor}.	주인의 빈티지 와인병을 먼지떨이 솔로 닦아라.	마른 먼지떨이 솔로 주인의 유화를 닦아라.
+L0A-06-02-01-04	L0A-06-05-03-04	target	banknotes	banknotes | business_card | wallet	transfer	Put the object {actor} onto the one {target}.	명함을 손님의 돈 위에 올려놓아라.	지갑을 손님의 돈 위에 올려놓아라.
+L0A-06-02-02-03	L0A-06-03-01-03	target	person_hand	passport | person_hand | wallet	transfer	Give the object {actor} to the one {target}.	여권을 손님에게 돌려주어라.	지갑을 손님에게 돌려주어라.
+L0A-06-02-02-03	L0A-06-03-03-03	target	person_hand	metal_key | passport | person_hand	transfer	Give the object {actor} to the one {target}.	여권을 손님에게 돌려주어라.	자동차 열쇠를 손님에게 돌려주어라.
+L0A-06-02-02-03	L0A-06-07-02-03	target	person_hand	passport | person_hand | smartphone	transfer	Give the object {actor} to the one {target}.	여권을 손님에게 돌려주어라.	스마트폰을 손님에게 돌려주어라.
+L0A-06-02-02-04	L0A-06-02-03-04	target	fire_pit	fire_pit | firewood | kindling	transfer	Put the object {actor} into the one {target}.	장작을 불타는 화로에 넣어라.	불쏘시개 묶음을 불타는 화로에 넣어라.
+L0A-06-03-01-03	L0A-06-03-03-03	target	person_hand	metal_key | person_hand | wallet	transfer	Give the object {actor} to the one {target}.	지갑을 손님에게 돌려주어라.	자동차 열쇠를 손님에게 돌려주어라.
+L0A-06-03-01-03	L0A-06-07-02-03	target	person_hand	person_hand | smartphone | wallet	transfer	Give the object {actor} to the one {target}.	지갑을 손님에게 돌려주어라.	스마트폰을 손님에게 돌려주어라.
+L0A-06-03-02-03	L0A-06-07-01-03	target	jewelry_box	diamond_ring | jewelry_box | pearl_necklace	transfer	Put the object {actor} into the one {target}.	손님의 다이아몬드 반지를 보석함에 넣어라.	손님의 진주 목걸이를 보석함에 넣어라.
+L0A-06-03-03-03	L0A-06-07-02-03	target	person_hand	metal_key | person_hand | smartphone	transfer	Give the object {actor} to the one {target}.	자동차 열쇠를 손님에게 돌려주어라.	스마트폰을 손님에게 돌려주어라.
+L0A-06-04-01-04	L0A-06-04-02-04	target	shredder	junk_flyer | shredder | void_draft	transfer	Put the object {actor} in the one {target}.	전단지를 세단기 급지함에 놓아라.	무효 처리한 초안을 세단기 급지함에 놓아라.
+L0A-06-04-01-04	L0A-06-04-03-04	target	shredder	crumpled_paper | junk_flyer | shredder	transfer	Put the object {actor} in the one {target}.	전단지를 세단기 급지함에 놓아라.	구겨진 폐지를 세단기 급지함에 놓아라.
+L0A-06-04-02-03	L0A-06-04-03-03	target	document_folder	diploma | document_folder | signed_contract	transfer	Put the object {actor} in the one {target}.	계약서 원본을 열린 서류철에 놓아라.	졸업생의 졸업장 원본을 열린 서류철에 놓아라.
+L0A-06-04-02-04	L0A-06-04-03-04	target	shredder	crumpled_paper | shredder | void_draft	transfer	Put the object {actor} in the one {target}.	무효 처리한 초안을 세단기 급지함에 놓아라.	구겨진 폐지를 세단기 급지함에 놓아라.
+L0A-06-05-01-04	L0A-06-09-01-04	target	oil_painting	dry_dust_brush | oil_painting | soft_dust_brush	wipe	Wipe the object {target} with the one {actor}.	주인의 유화를 부드러운 솔로 닦아라.	마른 먼지떨이 솔로 주인의 유화를 닦아라.
+L0A-06-05-01-04	L0A-06-10-03-04	target	oil_painting	clean_cotton_rag | oil_painting | soft_dust_brush	wipe	Wipe the object {target} with the one {actor}.	주인의 유화를 부드러운 솔로 닦아라.	깨끗한 마른 면 천으로 주인의 유화 액자를 닦아라.
+L0A-06-06-03-04	L0A-06-10-01-04	actor	tissue_paper	dress_shirt | tissue_paper | wedding_dress	transfer	Cover the object {target} with the one {actor}.	손님의 흰 웨딩드레스를 보호용 습자지로 덮어라.	손님의 셔츠를 보호용 습자지로 덮어라.
+L0A-06-09-01-04	L0A-06-10-03-04	target	oil_painting	clean_cotton_rag | dry_dust_brush | oil_painting	wipe	Wipe the object {target} with the one {actor}.	마른 먼지떨이 솔로 주인의 유화를 닦아라.	깨끗한 마른 면 천으로 주인의 유화 액자를 닦아라.

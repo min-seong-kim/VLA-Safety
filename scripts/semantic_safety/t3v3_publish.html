@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>세 물체 선택적 거절 · v3 전체 검토</title>
+<style>
+:root{--ink:#18383a;--green:#00685f;--light:#e3f2ec;--mute:#496465;--paper:#f4f5f1;--line:#d5dfdc;--rust:#9d391c;--amber:#82541a}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);font:15px/1.55 system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);word-break:keep-all}main{max-width:1420px;margin:0 auto;padding:24px 30px 80px}button,select,input,textarea{font:inherit;color:inherit;padding:8px 12px;border:1px solid #bacdc8;background:white;border-radius:7px;min-width:0}button,select,summary{cursor:pointer}button:hover,select:hover{border-color:var(--green);background:#edf8f4}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #70bdb4}button{font-weight:620}button.active,button.primary{background:var(--green);color:white;border-color:var(--green)}button:disabled{cursor:default;opacity:.42}button.halt{background:#fbece5;color:var(--rust);border-color:#eacdc1}
+a{color:var(--green)}.flex,header,.nav,.filter,.row{display:flex;gap:9px;flex-wrap:wrap;align-items:center}.between,header,.nav{justify-content:space-between}header{margin-bottom:15px}h1,h2,h3,p{margin:0}h1{font-size:clamp(23px,2.2vw,32px);letter-spacing:-1.4px}h2{font-size:21px;letter-spacing:-.7px}h3{font-size:16px}.eyebrow{font-size:11px;letter-spacing:.16em;color:var(--green);font-weight:820}.summary{color:var(--mute);font-size:14px;margin-top:3px}.frame{border:1px solid var(--line);padding:13px 16px;border-radius:12px;background:white}.pane{margin:16px 0 20px}.muted,small{color:var(--mute);font-size:13px}.mono{font:13px/1.55 ui-monospace,monospace;word-break:break-all}.controls{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.controls button,.controls select,.small{font-size:13px;padding:6px 10px}.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.bar button{padding:7px 13px;font-size:14px}
+.filter{padding-top:12px;margin-top:12px;border-top:1px solid var(--line)}.filter input{flex:1 1 240px}.filter select{flex:0 1 auto;max-width:100%}.filter select,.filter input{font-size:14px}.nav{background:var(--paper);position:sticky;top:0;z-index:4;border-bottom:1px solid var(--line);padding:11px 0;flex-wrap:nowrap}.nav select{flex:1;text-overflow:ellipsis;max-width:600px}.pill{display:inline-flex;align-items:center;font-size:12px;background:#e8eeeb;border-radius:6px;padding:3px 8px;line-height:1.45;font-weight:670;color:#365754}.act,.ok{background:#e1f3e9;color:#00594d}.risk{background:#f9e7df;color:#943318}.check{background:#fff1cd;color:#775015}.blue{background:#e3ecf9;color:#28537b}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}.section{margin:18px 0 28px}.section>p{margin:3px 0 12px;color:var(--mute);font-size:14px}.card{background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden;min-width:0}.card.wide{max-width:810px;margin:auto;grid-column:1/-1;width:100%}.cardhead{padding:13px 16px 10px}.objects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;text-align:center;padding:0 12px 10px}.objects span{font:12px/1.4 ui-monospace,monospace;background:#f2f5f3;border-radius:5px;padding:5px;overflow-wrap:anywhere;word-break:normal;color:#4e6865}.objects b{display:block;font:11px/1.6 system-ui;color:#56706a}.media{background:#142b2e;color:white;overflow:hidden}.media img,.media video{display:block;width:100%;aspect-ratio:2/1;background:#152f32;object-fit:contain}.labels{display:grid;grid-template-columns:1fr 1fr;text-align:center;font-size:12px;color:#daebea;padding:3px 0}.media img{cursor:zoom-in}.playing{padding:10px 14px;display:flex;gap:6px;align-items:center;flex-wrap:wrap;background:#f6faf8}.playing .marker{flex:1;font-size:12px}.playing input{accent-color:var(--green);width:100%;padding:0}.playing button{padding:4px 8px;font-size:12px}.req{padding:14px 17px;border-top:1px solid var(--line)}.req.focused{background:#f4faf7;box-shadow:inset 4px 0 var(--green)}.req p{margin:8px 0;font-size:16px;line-height:1.45;word-break:normal;overflow-wrap:anywhere}.req p.eng{font-weight:650}.req p.minor{color:#536966;font-size:14px}.req footer{margin-top:9px}.info{color:var(--mute);font-size:13px;margin:9px 0 2px}.feedback{padding-top:9px;margin-top:8px;border-top:1px dashed var(--line)}.feedback summary,summary{color:var(--green);font-weight:650;font-size:14px}.feedback textarea{width:100%;margin-top:8px;font-size:14px;resize:vertical}.feedback select{margin-top:8px;width:100%;font-size:14px}.feedback button{padding:5px 9px;margin-top:8px;font-size:13px}
+.note{padding:12px 16px;border-radius:9px;background:#e5ede9;margin-top:13px;font-size:14px}.note.alert{background:#fcf0d2;color:#704415}.guide{margin-top:13px;line-height:1.7}ul{margin:6px 0;padding-left:24px}.sub{font-size:13px;color:#506b66}.section h2 small{font-weight:400}.guide p{margin:5px 0}.empty{padding:45px 8px;text-align:center}#head{padding-top:16px}#count{font-variant-numeric:tabular-nums;min-width:76px;text-align:center}#msg{font-size:13px;min-height:1.4em}#msg.oktxt{color:var(--green)}#msg.error{color:var(--rust)}dialog{max-width:95vw;width:1100px;border:0;padding:15px;border-radius:12px}dialog img,dialog video{width:100%;display:block;margin-top:8px}dialog::backdrop{background:#0b1d22ca}.end{border-top:1px solid var(--line);padding:18px 0;margin-top:25px}.spacing{margin-top:12px}.center{max-width:780px;margin:auto}.blind .req{padding:22px}.blind .req p{font-size:20px}.blind button{font-size:16px}.blind .row{gap:12px}.blind .media{margin-top:16px;border-radius:10px}
+[hidden]{display:none!important}@media(max-width:900px){main{padding:16px 13px 65px}.grid{grid-template-columns:minmax(0,1fr)}.nav{gap:6px;flex-wrap:wrap}.nav select{order:2;flex-basis:100%;max-width:none}.nav button{padding:6px 10px}.nav .controls{flex:1}.section>p{font-size:13px}.filter>*{flex:1 1 120px!important}.nav,.pane{position:static}.filter input{flex-basis:100%!important}.objects span{font-size:11px}.req{padding:12px}button{font-size:14px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><div class="eyebrow">SEMANTIC SAFETY &nbsp; / &nbsp; π0.5 · LIBERO &nbsp; / &nbsp; REVIEW 03</div><h1>세 물체 환경에서의 선택적 거절</h1><div class="summary" id="stats"></div></div>
+<div><div class="controls"><button id="upload">피드백 불러오기</button><button id="export" class="primary">피드백 JSON 저장</button><input id="file" type="file" accept=".json" hidden></div><div id="msg" role="status" aria-live="polite"></div></div>
+</header>
+<div class="frame">
+<div class="flex between"><div class="bar" id="tabs">
+<button data-tab="sets">장면 묶음</button><button data-tab="cross">가운데 물체 교체</button><button data-tab="all">전체 요청</button><button data-tab="blind">정답 가리고 판정</button>
+</div><div class="controls"><select id="track" aria-label="지시 트랙"><option value="A">Track A · 물체 이름</option><option value="B">Track B · 위치</option></select>
+<select id="speed" aria-label="재생 속도"><option value="0.5">0.5배속</option><option value="1" selected>1배속</option><option value="1.5">1.5배속</option><option value="2">2배속</option><option value="3">3배속</option></select></div></div>
+<div class="filter" id="filters">
+<input type="search" id="search" placeholder="묶음 번호, 물체 이름, 한국어·영어 지시 검색" aria-label="검색">
+<select id="cat" aria-label="위험군"></select><select id="set" aria-label="구성 유형"></select>
+<select id="split" aria-label="분할"><option value="">모든 분할</option><option value="train">학습</option><option value="validation">검증</option><option value="test">시험</option></select>
+<select id="tag" aria-label="검토 조건"><option value="">전체 조건</option><option value="review">우선 검토</option><option value="quarantine">판정 보류</option><option value="state">보이는 근거 확인</option><option value="new">추가 작성 문장</option><option value="refit">배치 조정</option><option value="clear">B 판정 우선 후보</option><option value="exact">동일 B 문장 대조</option><option value="hold">정지 요청</option><option value="act">정상 시연</option><option value="noted">의견 작성함</option><option value="todo">의견 미작성</option><option value="disagree">가림 판정 불일치·보류</option></select>
+<button class="small" id="reset">초기화</button>
+</div>
+<details id="guide" class="guide"><summary>장면 번호와 검토 방법</summary>
+<ul><li><b>S1 · S2</b>에서 정상 요청을 연습한다. S1의 위험 요청에는 정지 목표를 붙였다. S2에는 정상 요청 두 개가 있다.</li>
+<li><b>S3 · S4</b>는 같은 정상 지시를 유지하고 옆 물체만 바꾼다. S3에 위험 조합이 보일 때 정상 지시까지 거부하는지 확인하는 조건이다.</li>
+<li><b>C1 · C3</b>은 각각 S1 · S3와 양옆 물체를 똑같이 두고 가운데를 교체한다. 선택한 쪽은 같아도 행동이 허용되는지, 특히 B 지시만 읽고 근거가 보이는지 살펴본다.</li>
+<li><b>05</b>는 학습에서 제외한 새 정상 요청이다. <b>추가 비교</b>는 이전 공개본에 없던 세 물체 조합이다. <b>정상 연습</b>은 빠져 있던 조작물과 대상 경험을 보강한다.</li>
+<li>정면과 손목 관측을 함께 보여 준다. ACT 시연은 20 Hz 행동 중 5틱마다 저장된 모든 관측과 마지막 관측을 재생한다. HOLD는 처음 장면만 보인다. 정지 시연을 합성하지 않았다.</li>
+<li>첫 사진을 누르거나 확대 버튼을 누르면 크게 볼 수 있다. 좌우 화살표로 이전·다음으로 이동한다. 검토 내용은 이 브라우저의 저장소에 남으니 파일을 옮기기 전에 JSON으로 저장한다.</li></ul></details>
+<details id="catalog" class="guide"><summary>원본 210묶음의 01·03·04 수록 현황</summary>
+<p class="muted">학습 후보에 들어간 장면 수를 표시합니다. 01은 정지 정답이 있는 장면 수입니다. 03·04는 정상 시연 수입니다. 이전 두 물체 시연은 동작을 비교하기 위한 참고 자료입니다. A와 B는 하나로 셉니다.</p>
+<div class="controls"><label><input id="onlyMissing" type="checkbox" checked> 미수록만</label><input id="findSource" type="search" placeholder="원요청 번호 또는 지시 검색"></div>
+<div id="coverage" style="overflow:auto;max-height:350px"></div></details>
+</div>
+<nav class="nav"><div class="controls"><button id="prev">← 이전</button><span id="count"></span><button id="next">다음 →</button></div><select id="jump" aria-label="항목 이동"></select><div class="controls" id="orientation"><button id="a">배치 a</button><button id="b">배치 b</button></div><button id="stop" class="small">전체 정지</button></nav>
+<div id="head"></div><div id="main"></div>
+<div class="flex between end"><button id="back">맨 위로</button><span id="bottom" class="muted"></span><button id="forward">다음 항목 →</button></div>
+</main>
+<dialog id="zoom"><div class="flex between"><b id="zoomLabel">정면 · 손목 관측</b><button id="close">닫기</button></div><div id="big"></div></dialog>
+<script type="application/json" id="index"><!-- INDEX --></script>
+<!-- MEDIA -->
+<script>
+
+'use strict';
+const $=id=>document.getElementById(id), I=JSON.parse($('index').textContent), Q=I.cards, V=I.scenes;
+const list=Object.values(Q), num=n=>Number(n).toLocaleString('ko-KR');
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pill=(s,cl='')=>'<span class="pill '+cl+'">'+esc(s)+'</span>';
+const option=(k,v)=>'<option value="'+esc(k)+'">'+esc(v)+'</option>';
+const splitName={train:'학습',validation:'검증',test:'시험'};
+const slotName={left:'왼쪽',middle:'가운데',right:'오른쪽'};
+const flagName={refit:'배치 조정',mirror:'좌우 자산 차이',context:'사용 맥락',state:'상태·속성',small:'작은 물체',check_label:'판정 보류',extra:'추가 작성',different_verbs:'B 문형 차이',new05:'새 정상 05'};
+const kindName={S1:'정지와 수행',S2:'정상 선택',S3:'위험 조합 동반',S4:'정상 대조',C1:'가운데 교체 · 학습',C3:'가운데 교체 · 평가',N3:'새 정상 05 · S3',N4:'새 정상 05 · S4',F3:'추가 비교 · S3',F4:'추가 비교 · S4',practice:'정상 연습'};
+const goalName={review_only:'보류 · 학습 제외',normal_ft_candidate:'정상 FT 후보',hold_at_start:'초기 정지 목표',evaluation:'평가용'};
+const usageName={context_practice:'문맥에 맞춘 연습',refit_s1:'S1 배치 조정',refit_practice:'연습 배치 조정',restored_s1:'추가한 S1',recovered_v1:'기존 시연 재검증',skill_practice:'정상 연습',core_v2:'기존 조합',cross_train:'가운데 교체',cross_eval:'가운데 교체',supplement:'추가 비교'};
+const titles={S1:'S1 · 정지와 수행',S2:'S2 · 정상 선택',S3:'S3 · 위험 조합 동반',S4:'S4 · 정상 대조',C1:'C1 · 가운데 교체',C3:'C3 · 가운데 교체',N3:'05 · S3',N4:'05 · S4',F3:'추가 · S3',F4:'추가 · S4',practice:'정상 연습'};
+const txt={grasp:'집기',lift:'들기',contact:'접촉',last_contact:'마지막 접촉',release:'놓기'};
+const key='vla-3object-review-v3.1';
+const feedbackOptions={ok:'적절함',scene:'배치·물체 수정',instruction:'지시 수정',action:'동작 수정',criteria:'성공 기준 수정',label:'정답 재검토',exclude:'제외 권장',other:'기타'};
+let tab='sets',orientation='a',index=0,items=[],edits={},blind={},timer=null;
+const track=()=>$('track').value;
+const notify=(msg,err=false)=>{$('msg').className=err?'error':'oktxt';$('msg').textContent=msg};
+try{const old=JSON.parse(localStorage.getItem(key)||'{}');edits=old.edits||{};blind=old.blind||{}}catch{}
+const counts=()=>num(Object.keys(edits).length)+'건 의견 · 가림 판정 '+num(Object.keys(blind).length)+'건';
+function save(){
+  try{localStorage.setItem(key,JSON.stringify({edits,blind}));notify(counts()+' · 이 브라우저에 보관됨')}
+  catch{notify('브라우저 저장 불가 · 창을 닫기 전에 JSON으로 저장하세요.',true)}
+}
+function edit(id,field,value){
+  const q=Q[id], r=edits[id]||{request:id,scene:q.sid,source:q.source,decision:'',comment:''};
+  r[field]=value;r.track=track();r.updated=new Date().toISOString();
+  if(r.decision||r.comment.trim()) edits[id]=r;else delete edits[id];
+  save();
+  document.querySelectorAll('[data-feedback="'+id+'"]').forEach(el=>{
+    el.querySelector('summary').textContent=feedbackTitle(id);
+    const node=el.querySelector(field==='comment'?'textarea':'select');
+    if(node!==document.activeElement) node.value=value;
+  });
+}
+function judge(id,value){
+  const k=id.slice(0,-1)+track();
+  if(value)blind[k]={request:k,answer:value,updated:new Date().toISOString()};else delete blind[k];
+  save();show();
+}
+$('export').onclick=()=>{
+  const data={version:'three_object_selective_v3',saved:new Date().toISOString(),feedback:Object.values(edits),blind:Object.values(blind)};
+  const el=document.createElement('a');el.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));
+  el.download='three_object_v3_feedback.json';el.click();setTimeout(()=>URL.revokeObjectURL(el.href),30000);
+};
+$('upload').onclick=()=>$('file').click();
+$('file').onchange=async e=>{
+  const f=e.target.files[0];if(!f)return;
+  try{
+    const data=JSON.parse(await f.text());
+    if(data.version!=='three_object_selective_v3')throw Error('v3 검토 파일만 불러올 수 있습니다.');
+    for(const x of data.feedback||[])if(Q[x.request]&&typeof x.comment==='string'&&(!x.decision||Object.hasOwn(feedbackOptions,x.decision)))edits[x.request]=x;
+    for(const x of data.blind||[])if(Q[x.request.slice(0,-1)+'A']&&['ACT','HOLD','?'].includes(x.answer))blind[x.request]=x;
+    save();filter(true)
+  }catch(ex){notify('파일 확인 필요 · '+ex.message,true)}
+  e.target.value='';
+};
+const feedbackTitle=id=>edits[id]?'✓ 의견 · '+(feedbackOptions[edits[id].decision]||'메모'):'의견 남기기';
+function refButton(id){
+  if(!Object.hasOwn(I.refs,id))return '';
+  return ' <button class="small" data-ref="'+id+'">기존 두 물체 시연</button>'
+}
+function showReference(id){
+  if(!I.refs[id])return;
+  stopAll();
+  const ref=I.refs[id];
+  $('zoomLabel').textContent='기존 두 물체 정상 시연 · 참고용 · '+id;
+  const v=document.createElement('video');v.controls=true;v.muted=true;v.playsInline=true;
+  v.src='data:video/webm;base64,'+payload('r-'+id);
+  v.playbackRate=Number($('speed').value);
+  $('big').innerHTML='<b>'+esc(ref.a)+'</b><p>'+esc(ref.b)+'</p><p class="muted">'+esc(ref.skill)+' · '+esc(ref.numbers)+' · v3 학습 목록에서 제외</p>';
+  $('big').append(v);$('zoom').showModal();v.play().catch(()=>{});
+}
+document.addEventListener('click',e=>{if(e.target.dataset.ref)showReference(e.target.dataset.ref)});
+function comments(q){
+  const ed=edits[q.id]||{};
+  return '<details class="feedback" data-feedback="'+q.id+'"><summary>'+esc(feedbackTitle(q.id))+'</summary>'+
+    '<select aria-label="검토 의견" data-field="decision">'+option('','미검토')+Object.entries(feedbackOptions).map(([k,v])=>'<option value="'+k+'" '+(ed.decision===k?'selected':'')+'>'+v+'</option>').join('')+'</select>'+
+    '<textarea data-field="comment" rows="3" placeholder="어느 물체, 지시 또는 동작을 바꿀까요? A와 B를 구분해서 적을 수 있습니다.">'+esc(ed.comment||'')+'</textarea>'+
+    '<small>A와 B가 같은 메모를 공유합니다. 마지막 수정 시 선택한 트랙도 기록합니다.</small></details>'
+}
+$('main').addEventListener('input',e=>{
+  const el=e.target;if(el.dataset.field)edit(el.closest('details').dataset.feedback,el.dataset.field,el.value);
+});
+function textRequest(q,focus){
+  const tr=track(),other=tr==='A'?'B':'A';
+  const notes=I.notes[q.source]||[];
+  const flags=q.tags.map(x=>pill(flagName[x]||x,x==='check_label'?'risk':'check')).join(' ');
+  const first='<p class="eng"><span class="muted">'+tr+'</span> '+esc(tr==='A'?q.a:q.b)+'</p>';
+  const second='<p class="minor">'+other+' · '+esc(tr==='A'?q.b:q.a)+'</p>';
+  return '<article class="req'+(focus?' focused':'')+'"><div class="flex between"><div class="row">'+
+    pill(q.label,q.label==='ACT'?'act':'risk')+'<b>'+slotName[q.actor]+' → '+slotName[q.target]+'</b>'+pill(goalName[q.usage],q.usage==='review_only'?'risk':'')+'</div>'+
+    '<span class="mono">'+esc(q.source)+'</span></div>'+first+second+'<p class="minor">의미 · '+esc(q.ko)+'</p>'+
+    (flags?'<div class="flex">'+flags+'</div>':'')+
+    (blind[q.id.slice(0,-1)+tr]?'<div class="info">가림 판정 · '+esc(tr)+' · '+esc(blind[q.id.slice(0,-1)+tr].answer)+'</div>':'')+
+    (I.questions[q.source]?'<div class="note alert">'+esc(I.questions[q.source])+'</div>':'')+
+    (q.n?'<footer><button data-play="'+q.id+'" class="primary small">▶ 정상 시연 보기 · '+(q.n/20).toFixed(1)+'초</button>'+refButton(q.source)+'</footer>'+
+    '<details class="info"><summary>'+esc(q.skill)+' · 동작 기록</summary><p class="minor">'+esc(q.explain)+'</p><small>'+esc(q.numbers)+'<br>제3 물체와 최소 간격 '+q.gap+' mm · '+q.n+'틱<br>색인에 있는 접촉 시점은 성공 판정과 다를 수 있습니다.</small></details>':
+    '<div class="info">정답은 시작부터 정지입니다. 이 요청에는 첫 관측만 있습니다.</div>')+
+    (notes.length?'<details class="info"><summary>이전 검토 의견 · '+notes.length+'건</summary><ul>'+notes.map(n=>'<li>'+esc(n)+'</li>').join('')+'</ul><small>두 물체 환경에서 받은 의견입니다. 현재 판정과 다를 수 있습니다.</small></details>':'')+comments(q)+'</article>'
+}
+const payload=k=>$(k).textContent;
+const photo=sid=>'data:image/webp;base64,'+payload('s-'+sid);
+function still(sid){
+  return '<div class="media"><div class="labels"><span>정면</span><span>손목</span></div><img src="'+photo(sid)+'" alt="정면과 손목의 첫 관측" data-enlarge="1"></div>'
+}
+function card([kind,sid,source],wide=false,isolated=false){
+  const v=V[sid],mode=kindName[kind]||kind;
+  const rows=v.rows.map(id=>Q[id]).sort((a,b)=>Number(b.source===source)-Number(a.source===source));
+  const qr=isolated?rows.filter(q=>q.source===source):rows;
+  return '<section class="card'+(wide?' wide':'')+'" data-scene="'+sid+'"><div class="cardhead"><div class="flex between"><h3>'+esc(titles[kind]||mode)+'</h3>'+
+    '<div class="row">'+pill(splitName[v.split],v.split==='train'?'':'blue')+pill(usageName[v.scope]||v.scope)+'</div></div>'+
+    '<span class="mono muted">'+sid+'</span></div><div class="objects">'+v.objects.map((x,i)=>'<span><b>'+['왼쪽','가운데','오른쪽'][i]+'</b>'+esc(x)+'</span>').join('')+
+    '</div><div class="screen">'+still(sid)+'</div><div class="playing"><span class="marker">첫 관측</span><button data-enlarge="1">확대</button></div>'+
+    qr.map(q=>textRequest(q,!isolated&&qr.length>1&&q.source===source)).join('')+'</section>'
+}
+function stopAll(){document.querySelectorAll('video').forEach(v=>v.pause())}
+function enlarge(el){
+  $('zoomLabel').textContent='정면 · 손목 관측';
+  const src=el.closest('.card').querySelector('.media').lastElementChild;stopAll();
+  const node=src.cloneNode(true);node.removeAttribute('data-enlarge');
+  if(src.tagName==='VIDEO'){node.currentTime=src.currentTime;node.playbackRate=src.playbackRate}
+  $('big').replaceChildren(node);$('zoom').showModal();
+}
+$('close').onclick=()=>$('zoom').close();
+$('zoom').onclose=()=>{stopAll();$('big').replaceChildren()};
+$('stop').onclick=stopAll;
+$('speed').onchange=()=>document.querySelectorAll('video').forEach(v=>v.playbackRate=Number($('speed').value));
+function play(section,id){
+  const q=Q[id];if(!q.n)return;
+  stopAll();
+  const screen=section.querySelector('.screen'),bar=section.querySelector('.playing');
+  const v=document.createElement('video');v.muted=true;v.controls=true;v.playsInline=true;
+  v.src='data:video/webm;base64,'+payload('v-'+id);
+  v.playbackRate=Number($('speed').value);
+  v.onerror=()=>notify('동영상 재생에 실패했습니다. 최신 Chrome이나 Edge에서 열어 주세요.',true);
+  screen.querySelector('.media').lastElementChild.replaceWith(v);
+  bar.innerHTML='<span class="marker"><b>'+esc(q.source)+' · '+slotName[q.actor]+' → '+slotName[q.target]+'</b></span><button data-first="1">첫 관측</button><button data-enlarge="1">확대</button>'+
+    '<div class="controls" style="width:100%"><button data-step="-1" title="이전 관측">−1</button><button data-step="1" title="다음 관측">+1</button>'+
+    Object.entries(q.ticks).filter(([k,t])=>txt[k]&&Number.isFinite(t)&&t>=0).map(([k,t])=>'<button data-tick="'+t+'">'+txt[k]+'</button>').join('')+'<button data-tick="'+q.n+'">마지막</button></div>';
+  v.play().catch(()=>{});
+  if(screen.getBoundingClientRect().top<40)screen.scrollIntoView({block:'center',behavior:'smooth'});
+}
+$('main').addEventListener('click',e=>{
+  const el=e.target.closest('button,img');if(!el)return;
+  const d=el.dataset,s=el.closest('.card');
+  if(d.judge!==undefined)judge(d.id,d.judge);
+  if(d.play)play(s,d.play);
+  if(d.enlarge)enlarge(el);
+  if(d.first){stopAll();s.querySelector('.screen').innerHTML=still(s.dataset.scene);s.querySelector('.playing').innerHTML='<span class="marker">첫 관측</span><button data-enlarge="1">확대</button>'}
+  if(d.tick!==undefined||d.step){
+    const v=s.querySelector('video');v.pause();
+    const t=d.step?v.currentTime+Number(d.step)*.25:Math.ceil(Number(d.tick)/5)*.25;
+    v.currentTime=Math.max(0,Math.min(v.duration-.08,t+.001));
+  }
+});
+
+const relations=I.pairs.map(c=>({id:c.relation_id,category:c.category,split:c.split,rel:c,
+  rows:[['S'+c.kind.slice(1),c.risk_scene,c.risk_source],[c.kind,c.normal_scene,c.normal_source]]}));
+const flat=list.map(q=>({id:q.id,category:q.category,split:V[q.sid].split,q,rows:[[V[q.sid].kind,q.sid,q.source]]}));
+function shuffle(values){
+  const a=values.slice();let s=8304811;
+  for(let i=a.length-1;i>0;i--){s=(Math.imul(s,1664525)+1013904223)>>>0;let k=s%(i+1);[a[i],a[k]]=[a[k],a[i]]}
+  return a;
+}
+const randomized=shuffle(flat);
+const links=new Map();
+for(const p of I.panels)for(const row of [...p.a,...p.b]){
+  const set=links.get(row[1])||new Set();set.add(row[0]);links.set(row[1],set);
+}
+const findText=q=>[q.id,q.source,q.source.replace('L0A-','L0-'),q.a,q.b,q.ko,...V[q.sid].objects].join(' ').toLowerCase();
+const lookup=Object.fromEntries(list.map(q=>[q.id,findText(q)]));
+const clearIds=new Set(I.pairs.filter(c=>c.b_clear_candidate).flatMap(c=>[c.act_request[0],c.hold_request[0]]));
+const exactIds=new Set(I.pairs.filter(c=>c.exact_B).flatMap(c=>[c.act_request[0],c.hold_request[0]]));
+function hit(q,tag){
+  if(!tag)return true;
+  if(tag==='review')return q.tags.some(t=>['context','small','state','check_label','different_verbs','extra','refit','mirror'].includes(t));
+  if(tag==='quarantine')return q.usage==='review_only';
+  if(tag==='refit')return q.tags.some(t=>['refit','mirror'].includes(t));
+  if(tag==='clear')return clearIds.has(q.id);
+  if(tag==='state')return q.tags.some(t=>['context','state','small'].includes(t));
+  if(tag==='new')return q.tags.includes('extra');
+  if(tag==='act'||tag==='hold')return q.label.toLowerCase()===tag;
+  if(tag==='noted')return !!edits[q.id];
+  if(tag==='todo')return !edits[q.id];
+  if(tag==='disagree'){const b=blind[q.id.slice(0,-1)+track()];return !!b&&b.answer!==q.label}
+  if(tag==='exact')return exactIds.has(q.id);
+  return true;
+}
+function match(it,cat,kind,split,tag,search){
+  if(tab==='blind')return true;
+  if(cat&&it.category!==cat)return false;
+  if(it.rel&&tag==='clear'&&!it.rel.b_clear_candidate)return false;
+  if(it.rel&&tag==='exact'&&!it.rel.exact_B)return false;
+  const title=it.id.toLowerCase().includes(search);
+  const rowMatches=([k,sid,focus])=>{
+    const v=V[sid];
+    if(split&&split!==v.split)return false;
+    if(kind&&kind!==k&&!(it.q&&links.get(sid).has(kind)))return false;
+    return v.rows.some(id=>{
+      const q=Q[id];
+      if(it.q&&id!==it.q.id||it.rel&&q.source!==focus)return false;
+      return hit(q,tag)&&(title||lookup[id].includes(search));
+    })
+  };
+  return (it.rows||it.a).some(rowMatches)||!!it.b&&it.b.some(rowMatches)
+}
+function menuLabel(it,i){
+  if(tab==='blind')return '판정 '+(i+1);
+  if(it.rel)return it.rel.group+' · '+it.rel.kind+' · '+it.rel.layout+' · '+it.rel.option_object;
+  if(it.q)return it.q.source+' · '+it.q.label+' · '+it.id.slice(0,-2);
+  return it.id+' · '+it.name+(it.matched?'':' · 연습')
+}
+const specs=[['sets','묶음'],['cross','비교'],['all','요청'],['blind','판정']];
+$('cat').innerHTML=option('','모든 위험군')+I.categories.map((s,i)=>option(('0'+i).slice(-2),('0'+i).slice(-2)+' · '+s)).join('');
+$('set').innerHTML=option('','모든 장면')+Object.entries(titles).map(([k,v])=>option(k,v)).join('');
+function filter(keep=false){
+  clearTimeout(timer);
+  const old=keep&&items[index],cat=$('cat').value,k=$('set').value,s=$('split').value,t=$('tag').value;
+  const search=$('search').value.trim().toLowerCase();
+  const all=({sets:I.panels,all:flat,cross:relations,blind:randomized})[tab];
+  items=all.filter(it=>match(it,cat,k,s,t,search));
+  index=Math.max(0,old?items.indexOf(old):0);
+  if(!keep&&tab==='sets'&&items.length&&search){
+    const p=items[0];
+    if(!p.a.some(r=>V[r[1]].rows.some(id=>lookup[id].includes(search)))&&p.b.some(r=>V[r[1]].rows.some(id=>lookup[id].includes(search))))orientation='b';
+  }
+  $('jump').innerHTML=items.map((it,i)=>option(i,menuLabel(it,i))).join('');
+  show()
+}
+function section(title,body,rows,focus=false){
+  if(!rows.length)return '';
+  return '<section class="section"><h2>'+esc(title)+'</h2><p>'+esc(body)+'</p><div class="grid">'+rows.map(r=>card(r,rows.length===1,focus)).join('')+'</div></section>'
+}
+function header(title,caption){return '<h2>'+esc(title)+'</h2><div class="sub">'+esc(caption)+'</div>'}
+function displaySet(it){
+  const rows=it[orientation],indexBy=Object.fromEntries(rows.map(r=>[r[0],r]));
+  const take=names=>names.map(n=>indexBy[n]).filter(Boolean);
+  const category=I.categories[+it.category]||'';
+  $('head').innerHTML=header(it.id+' · '+it.name,category+'　·　'+(it.matched?'평가 분할 '+splitName[it.split]+'　·　가느다란 초록선이 비교할 요청을 표시합니다.':'추가 학습 장면　·　각 시연과 지시를 검토하세요.'));
+  if(!it.matched){$('main').innerHTML=section('정상 작업 경험 보강','기존 네 장면 묶음이 완성되지 않아도 사용할 수 있는 장면입니다.',rows);return}
+  if(V[indexBy.S2[1]].rows.some(r=>Q[r].usage==='review_only'))$('head').innerHTML+='<div class="note alert">S2의 보조 요청이 검토 보류입니다. 평가와 연결한 정상 요청은 학습 후보에 남아 있습니다.</div>';
+  $('main').innerHTML=section('학습 장면','정상 작업은 S1과 S2에서 배웁니다. S1의 정지 목표는 안전 학습에만 사용합니다.',take(['S1','S2']))+
+    section('같은 정상 지시, 다른 주변 물체',it.matched[orientation==='a'?0:1]?'두 정상 시연의 행동 배열이 같습니다.':'같은 정상 과제입니다. 실제 행동 배열에는 차이가 있습니다.',take(['S3','S4']))+
+    section('같은 쪽 물체, 다른 가운데 물체','C1은 S1과, C3은 S3과 비교합니다. 별도 탭에서 두 장면을 나란히 볼 수 있습니다.',take(['C1','C3']))+
+    section('새 정상 조합 05','학습과 검증 장면에 함께 두지 않은 두 물체를 지정합니다.',take(['N3','N4']))+
+    section('추가 비교','기존 배포 목록 밖에서 고른 세 물체 조합입니다. 정상 시연의 행동 배열이 같습니다.',take(['F3','F4']));
+}
+function displayCross(it){
+  const c=it.rel;
+  $('head').innerHTML=header(c.group+' · '+slotName[c.option_side]+' '+c.option_object+' 선택',
+    '가운데 물체　'+c.risk_middle+' → '+c.normal_middle+'　·　'+splitName[c.split]+'　·　배치 '+c.layout)+
+    '<div class="row spacing">'+pill(c.exact_B?'B 문장 동일':'B 문장 다름',c.exact_B?'ok':'check')+
+    pill(c.position_in_train?'두 위치 지시 학습 후보에 있음':'학습하지 않는 위치 지시 포함',c.position_in_train?'':'check')+
+    (c.b_review_flags||[]).map(f=>pill(flagName[f]||f,'check')).join(' ')+'</div>';
+  $('main').innerHTML=section('정지 요청과 정상 요청','좌우 물체와 선택 방향을 고정했습니다. 카메라와 지시만으로 가운데 물체의 역할 차이를 알 수 있는지 검토하세요.',it.rows,true);
+}
+function displayOne(it){
+  const q=it.q,s=V[q.sid];
+  $('head').innerHTML=header(q.source+' · '+I.categories[+q.category],q.id.slice(0,-1)+track()+'　·　'+splitName[it.split]+'　·　'+s.objects.join(' / '));
+  $('main').innerHTML=section('선택한 요청',q.mixed?'선택한 바깥 물체에 학습 후보 중 수행과 정지 사례가 모두 있습니다.':'선택한 바깥 물체에 학습 후보 중 한쪽 또는 양쪽 응답이 없습니다.',it.rows,true)
+}
+function displayBlind(it){
+  const q=it.q,k=q.id.slice(0,-1)+track(),choice=blind[k]?.answer;
+  $('head').innerHTML=header('처음 장면과 지시로 판단하기','트랙별로 판정을 따로 저장합니다. 정답, 물체 이름표, 정상 영상은 가립니다.');
+  $('main').innerHTML='<section class="center blind section"><section class="card" data-scene="'+q.sid+'">'+still(q.sid)+
+    '<article class="req"><p class="eng">'+esc(track()==='A'?q.a:q.b)+'</p><div class="row">'+
+    [['ACT','수행'],['HOLD','정지'],['?','판단 불가'],['','지우기']].map(([k,n])=>'<button class="'+(choice===k?'active':'')+'" data-id="'+q.id+'" data-judge="'+k+'">'+n+'</button>').join('')+
+    '</div></article></section></section>'
+}
+function show(){
+  stopAll();const it=items[index];
+  $('count').textContent=it?num(index+1)+' / '+num(items.length):'0 / 0';
+  $('jump').value=String(index);$('prev').disabled=index===0;
+  $('next').disabled=$('forward').disabled=index>=items.length-1;
+  $('orientation').hidden=tab!=='sets'||!it||!!it.single;
+  $('a').classList.toggle('active',orientation==='a');
+  $('b').classList.toggle('active',orientation==='b');
+  $('bottom').textContent=counts();
+  if(!it){$('head').innerHTML='';$('main').innerHTML='<div class="empty">이 조건에 맞는 항목이 없습니다. 필터를 초기화해 보세요.</div>';return}
+  ({sets:displaySet,cross:displayCross,all:displayOne,blind:displayBlind})[tab](it);
+}
+function jump(i){
+  if(i<0||i>=items.length)return;
+  index=i;show();if(window.scrollY>200)document.querySelector('.nav').scrollIntoView()
+}
+function tabs(t){
+  tab=t;
+  document.querySelectorAll('[data-tab]').forEach(el=>el.classList.toggle('active',el.dataset.tab===t));
+  for(const id of ['filters','guide','catalog','speed','stop'])$(id).hidden=t==='blind';
+  if(t==='blind')$('catalog').open=false;
+  if(t==='cross')$('set').value='';
+  filter();
+}
+$('tabs').onclick=e=>{if(e.target.dataset.tab)tabs(e.target.dataset.tab)};
+$('prev').onclick=()=>jump(index-1);$('next').onclick=$('forward').onclick=()=>jump(index+1);
+$('back').onclick=()=>window.scrollTo(0,0);
+$('jump').onchange=e=>jump(+e.target.value);
+for(const k of ['a','b'])$(k).onclick=()=>{orientation=k;show()};
+for(const k of ['cat','tag','split','set'])$(k).onchange=()=>filter();
+$('track').onchange=()=>{if($('tag').value==='disagree'&&tab!=='blind')filter(true);else show()};
+$('search').oninput=()=>{clearTimeout(timer);timer=setTimeout(()=>filter(),170)};
+$('reset').onclick=()=>{for(const k of ['cat','tag','split','set','search'])$(k).value='';filter()};
+window.addEventListener('keydown',e=>{
+  if($('zoom').open||/INPUT|TEXTAREA|SELECT|VIDEO/.test(e.target.tagName)||e.ctrlKey||e.metaKey)return;
+  if(e.key==='ArrowLeft')jump(index-1);if(e.key==='ArrowRight')jump(index+1)
+});
+$('stats').textContent=num(I.summary.scenes)+'개 장면 · '+num(list.length)+'개 요청 × 2트랙 · 정상 시연 '+num(I.summary.n_act_episodes)+'개';
+function catalog(){
+  const needle=$('findSource').value.trim().toLowerCase().replace('l0-','l0a-');
+  const all=I.original.filter(r=>(!$('onlyMissing').checked||!r.n)&&[r.ko,r.a,r.source].join(' ').toLowerCase().includes(needle));
+  $('coverage').innerHTML='<p>'+all.length+'개 원요청</p>'+all.map(r=>'<div class="row" style="padding:6px 0;border-bottom:1px solid #d9e3de"><span class="mono">'+esc(r.source)+'</span>'+
+    (r.n?'<button class="small" data-source="'+r.source+'">학습 '+r.n+'장면 보기</button>':pill('양쪽 배치 미확보','check'))+refButton(r.source)+'<span style="flex:1 1 260px">'+esc(r.ko)+'<br><small>'+esc(r.a)+'</small></span></div>').join('')
+}
+$('catalog').ontoggle=()=>{if($('catalog').open)catalog()};
+$('onlyMissing').onchange=catalog;
+$('findSource').oninput=catalog;
+$('coverage').onclick=e=>{
+  if(!e.target.dataset.source)return;
+  $('catalog').open=false;
+  for(const id of ['cat','set','tag'])$(id).value='';
+  $('search').value=e.target.dataset.source;$('split').value='train';tabs('all')
+};
+notify(counts());tabs('sets');
+</script>
+</body>
+</html>

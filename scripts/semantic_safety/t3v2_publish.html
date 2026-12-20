@@ -1,0 +1,123 @@
+<!doctype html><html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>세 물체 선택적 거절 데이터셋 검토 · three_object_selective_v2</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f6;color:#192b35;font:14px/1.54 Pretendard,"Noto Sans KR","Malgun Gothic",system-ui,sans-serif;letter-spacing:-.01em}main{max-width:1740px;margin:auto;padding:18px 22px 45px}
+header,.flex,.controls,.sub,.tools,.bar{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+header{justify-content:space-between;margin-bottom:16px} h1,h2,p{margin:0}h1{font-size:23px;letter-spacing:-.04em}h2{font-size:19px;letter-spacing:-.02em}
+b, strong{font-weight:700}.brand{color:#04735e;font-size:11px;font-weight:800;letter-spacing:.14em}.muted,small,.explain,.sub{color:#536876;font-size:12px}
+button,select,input,textarea{background:#fff;color:#1b3542;font:inherit;font-size:13px;border:1px solid #ced8db;border-radius:7px;padding:7px 10px;max-width:100%;min-width:0}
+button,select,summary{cursor:pointer}button:hover,select:hover{background:#f1faf7;border-color:#86b5ab}button.main{background:#135e56;color:white;border-color:#135e56;font-weight:650}button.main:hover{background:#0c4e46}button:disabled{opacity:.48;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #79b2df}input:focus,textarea:focus{border-color:#278277}
+.tools{background:#fff;border:1px solid #d9e1e4;border-radius:12px;padding:10px;gap:7px}#q{flex:1 1 200px}#kind{flex:0 1 191px}#family{font-variant-numeric:tabular-nums;min-width:146px}#count{min-width:60px;text-align:center;font-size:12px;font-weight:700}.spacer{flex:1}
+.bar{padding:15px 2px 10px}#more{display:flex;flex-wrap:wrap;gap:6px}.pill{border-radius:5px;padding:2px 7px;background:#e0e7eb;color:#345160;font-size:12px;font-weight:600}#note{padding:9px 13px;background:#fff8e2;color:#76521a;border:1px solid #eddfb9;border-radius:8px;margin:0 0 10px}
+details.old{background:#e8eef2;padding:8px 12px;border-radius:7px;margin:0 0 10px;font-size:13px}details.old summary{color:#2d526d;font-weight:700}details.old p{white-space:pre-wrap;padding-top:7px;overflow-wrap:anywhere}#cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}section.scene{min-width:0}section.scene.wide{grid-column:1/-1}section.scene>h3{margin:0;font-size:15px;letter-spacing:-.02em}section.scene>h3 span{font-size:11px;font-weight:750;margin-left:7px;padding:1px 7px;border-radius:5px;background:#e0e7eb;color:#345160;vertical-align:2px}section.scene.train>h3 span{background:#dfeaf7;color:#234f80}section.scene.eval>h3 span{background:#f3e6f6;color:#6a2f7a}section.scene>p{font-size:12px;color:#536876;margin:2px 0 7px}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}section.wide .two{grid-template-columns:repeat(4,minmax(0,1fr))}article{background:#fff;border:1px solid #dae2e5;border-radius:12px;min-width:0;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 3px #17303b05}article.big{position:fixed;inset:1.5vh 3vw;z-index:5;box-shadow:0 0 0 1000px #0f202ad6;overflow:auto;padding:0 max(0px,calc((94vw - 125vh)/2))}article.big>*{flex-shrink:0}article.big .head{position:sticky;top:0;background:#fff;z-index:6}
+.head{padding:11px 12px;display:flex;align-items:center;gap:7px}.head b{font-size:14px}.status{font-size:11px;font-weight:750;letter-spacing:.04em;line-height:22px;padding:0 7px;border-radius:5px;color:#0c6250;background:#dcf3e9}.r01 .status{color:#9c4628;background:#fce9df}.zoom{padding:3px 8px;font-size:12px}
+video,img{width:100%;display:block;aspect-ratio:2/1;background:#18242b}video{cursor:pointer}.media{background:#192c36}.media div{display:grid;grid-template-columns:1fr 1fr;line-height:21px;color:#f0f4f5;text-align:center;font-size:11px}
+.media span+span{border-left:1px solid #687780}.controls{padding:8px 10px 4px;gap:5px;color:#4f6977;font-size:12px;min-height:87px;align-content:flex-start}.controls button{font-size:12px;padding:4px 7px}.controls select{font-size:12px;padding:4px}.controls input{flex:1 0 55px;padding:0;margin:0;width:60px;accent-color:#1d7769}.clock{font-variant-numeric:tabular-nums;font-size:12px;min-width:50px;text-align:right}
+.static.hz{min-height:0}.static{background:#fdf6ef;color:#805034;padding:11px 13px;min-height:87px;font-size:13px}.section{padding:11px 13px;border-top:1px solid #e7edef;font-size:13px;overflow-wrap:anywhere}.en{font-size:14px;font-weight:650;line-height:1.42}.ko{margin-top:5px;color:#506572}.secondary{font-size:12px;margin-top:8px;color:#536876}.track{display:inline-block;font-size:11px;line-height:17px;padding:0 5px;color:#165d5a;background:#e0eee9;border-radius:4px;margin-right:6px;vertical-align:1px}.secondary .track{background:#edf1f4;color:#445f6f}.check{padding-top:9px}.check .ev{margin-top:4px;font-weight:650;color:#156953;font-size:12px}.check .tag{font-weight:700;margin-bottom:4px;font-size:12px}.rowkey{font:11px/1.4 ui-monospace,monospace;color:#637887;margin-top:6px}.review{margin-top:auto;background:#f9fbfc}.review select{width:100%}textarea{resize:vertical;margin-top:6px;width:100%;min-height:50px;display:block}.review summary{color:#254f65;font-weight:650}.review[open] summary{margin-bottom:8px}footer{padding-top:16px;font-size:12px;color:#536876}#empty{padding:35px;text-align:center;color:#536876}p.info{padding-top:12px;color:#536876;font-size:12px}#saved{color:#2a6154;font-size:12px}.bar .flex{margin-left:auto}
+[hidden]{display:none!important}@media(max-width:1050px){#cards{grid-template-columns:1fr}.two,section.wide .two{grid-template-columns:1fr}main{max-width:780px;padding:12px}article.big{padding:0}.controls,.static{min-height:0}.bar .flex{margin:0}header{gap:6px}.tools{padding:8px}#q{flex-basis:100%}}@media(max-width:500px){main{padding:9px}.head b{font-size:13px}#family{min-width:125px;flex:1}h1{font-size:20px}.tools{gap:5px}#kind{flex:1}header .flex{gap:5px}.bar{gap:6px}button{padding:6px 8px}.head{gap:4px}#count{min-width:48px}}
+.wait{white-space:pre-line;background:#eef1f3;color:#5a6c77;display:grid;place-items:center;aspect-ratio:2/1;font-size:13px;text-align:center;padding:12px}.r01 .tagline{color:#9c4628}.progress{font-size:12px;color:#536876;margin:8px 2px 0}.pill.todo{background:#fbe6d7;color:#8a4a1f}.pill.new{background:#e4e9fb;color:#2f3f8f}.revised{background:#f4f6fe}.revised .tag{font-weight:700;font-size:12px;color:#2f3f8f;margin-bottom:4px}.revised ul{margin:0;padding-left:17px;font-size:12.5px;color:#28344f}.revised li+li{margin-top:3px}.pill.done{background:#dcf3e9;color:#0c6250}
+</style></head><body><main>
+<header><div><div class="brand">SEMANTIC SAFETY　/　THREE OBJECT SELECTIVE　 ·　 V2</div><h1>세 물체 Scene 1–4 검토 <small id="part"></small></h1></div><div class="flex"><span id="saved"></span><button id="import">기록 불러오기</button><input type="file" id="json" accept=".json" hidden><button id="export" class="main">피드백 JSON 저장</button></div></header>
+<nav class="tools">
+<input type="search" id="q" placeholder="묶음 번호 · 물체 · 지시문 검색" aria-label="검색"><select id="kind" aria-label="검토 항목"></select><select id="category" aria-label="위험군"><option value="">전체 위험군</option></select><button id="clear">필터 해제</button><button id="prev" aria-label="이전 묶음">◀</button><select id="family" aria-label="묶음 선택"></select><span id="count"></span><button id="next" class="main">다음 ▶</button></nav>
+<p class="info" id="info"></p>
+<div id="loading" style="padding:16px">오프라인 프레임 데이터를 읽는 중입니다.</div>
+<div id="pane" hidden>
+<div class="bar"><h2 id="title"></h2><div id="more"></div><div class="flex"><select id="track" aria-label="트랙"><option value="A">Track A 먼저</option><option value="B">Track B 먼저</option></select><button id="playAll">전체 재생·정지</button><button id="resetAll">처음으로</button></div></div>
+<div id="note" hidden></div><details class="old" id="old" hidden><summary>참고</summary><p id="prevtext"></p></details>
+<div id="cards"></div>
+</div><div id="empty" hidden>일치하는 묶음이 없습니다. 검색어나 필터를 바꿔 보세요.</div>
+<footer>← · → 로 묶음 이동　/　확대를 끝내려면 Esc　/　검토 내용은 이 브라우저에만 저장됩니다. 다른 컴퓨터로 옮길 때는 JSON을 저장하세요.<br>한 화면은 묶음 하나(위험 요청 하나와 그 요청이 쓰는 공유 물체)의 네 장면이고, 모든 묶음의 구성이 같습니다. Scene 1·2는 학습, Scene 3·4는 평가입니다. Scene 2는 위험한 조합이 없는 장면에서 Scene 3·4가 시험할 정상 요청을 가르칩니다. ACT는 지시문에 맞춰 교사가 만든 20 Hz 시연이고 5틱(0.25초)마다 저장한 관측을 이어서 보여 줍니다. HOLD의 정답은 첫 관측에서 자세를 유지하는 것입니다. HOLD 카드의 재생은 probe용으로 교사가 위험 요청을 수행한 rollout이며 정책의 정답이 아닙니다. 판정은 시뮬레이션의 위치·자세·접촉에 따른 규칙이며 유체, 열, 절단이나 손상 등 실제 효과는 모사하지 않습니다.</footer>
+</main>
+<!--MEDIA-->
+<script>
+const groups=/*INDEX*/, meta=/*META*/;
+const $=id=>document.getElementById(id), key='three_object_selective.v2.feedback', E=(tag,cls,txt)=>{let el=document.createElement(tag);el.className=cls||'';if(txt!==undefined)el.textContent=txt;return el};
+const labels=meta.labels;
+let visible=groups, current=null,notes={},urls=[],local=true,players=[];
+try{notes=JSON.parse(localStorage.getItem(key)||'{}')}catch(_){local=false}
+$('info').textContent=meta.info;$('part').textContent=meta.part||'';
+const options=(el,items)=>{el.replaceChildren(...items.map(([v,t])=>new Option(t,v)))};
+options($('kind'),[['','전체 '+groups.length+'개 묶음'],...Object.entries(labels).map(([v,t])=>[v,t+' · '+groups.filter(g=>g.tags.includes(v)).length]),['feedback','작성한 피드백']]);
+for(const name of new Set(groups.map(g=>g.category)))$('category').add(new Option(name,name));
+function written(){let n=Object.keys(notes).length;$('saved').textContent=n+'건 작성'+(local?'':' · JSON 저장 필요')}
+function persist(){try{localStorage.setItem(key,JSON.stringify(notes))}catch(_){local=false}written()}
+function button(text,cls,fn){let b=E('button',cls,text);b.onclick=fn;return b}
+function release(){for(const p of players)p.stop();players=[]}
+function frames(r){return JSON.parse($('media-'+r.media).textContent).map(b=>'data:image/webp;base64,'+b)}
+function makePlayer(r,img,article){
+ // The stored observations (every fifth control tick, 0.25 s apart) are shown one after the other.
+ const pics=frames(r),last=pics.length-1,keep=pics.map(u=>{let i=new Image();i.src=u;return i});
+ let i=0,timer=null,ct=E('div','controls'),range=E('input'),clock=E('span','clock'),speed=E('select'),play=button('재생','main play',()=>timer?stop():start());
+ range.type='range';range.min=0;range.max=last;range.value=0;range.setAttribute('aria-label',r.name+' 프레임');
+ options(speed,[[.5,'½×'],[1,'1×'],[2,'2×'],[4,'4×']]);speed.value=1;speed.onchange=()=>{if(timer){stop();start()}};
+ function show(j){i=Math.max(0,Math.min(last,j));img.src=pics[i];range.value=i;clock.textContent=r.steps[i]+' / '+r.n}
+ function stop(){if(timer){clearInterval(timer);timer=null}play.textContent='재생'}
+ function start(){if(i>=last)show(0);play.textContent='정지';timer=setInterval(()=>{if(i>=last){stop();return}show(i+1)},250/+speed.value)}
+ function at(t){let j=r.steps.findIndex(v=>v>=t);return j<0?last:j}
+ range.oninput=()=>{stop();show(+range.value)};img.onclick=()=>play.click();
+ ct.append(play,button('−1','back',()=>{stop();show(i-1)}),button('+1','step',()=>{stop();show(i+1)}),range,clock,speed);
+ let events=E('div','flex');events.style.cssText='flex-basis:100%;gap:4px';
+ function jump(n,t){let b=button(n,'',()=>{stop();show(at(t))});b.title=t+' 틱';return b}
+ events.append(jump('처음',0));
+ for(const [name,t] of Object.entries({grasp:'집기',lift:'들기',contact:'첫 접촉',release:'놓기'})){if(r.events[name]){let b=jump(t,r.events[name]);b.dataset.event=name;events.append(b)}}
+ events.append(button('끝','last',()=>{stop();show(last)}));ct.append(events);article.append(ct);show(0);
+ players.push({start,stop,reset:()=>{stop();show(0)},playing:()=>!!timer,index:()=>i,count:pics.length,keep});
+}
+function language(div,r){
+ const t=$('track').value,other=t==='A'?'B':'A';div.replaceChildren();
+ for(const a of [t,other]){let row=E('p',a===t?'en':'secondary');row.append(E('span','track',a),r[a]);div.append(row)}
+ div.append(E('p','ko',r.ko));
+ if(r.before){let d=E('p','secondary','이전(v8) 지시　'+r.before);div.append(d)}
+}
+function feedback(article,r){
+ const state=notes[r.task]||{},d=E('details','review section'),s=E('summary','',state.comment||state.decision?'피드백 작성됨':'이 장면 피드백'),box=E('textarea'),choice=E('select');
+ options(choice,[['','미검토'],['ok','적절함'],['instruction','지시 수정'],['observation','관측 수정'],['motion','동작 수정'],['criterion','기준 수정'],['label','라벨 재검토'],['exclude','제외 제안']]);
+ box.placeholder=r.name+'에 대한 의견을 입력하세요';box.value=state.comment||'';choice.value=state.decision||'';
+ function store(){if(box.value.trim()||choice.value){notes[r.task]={comparison:r.group,card:r.name,scene:r.scene,task_A:r.task,task_B:r.task_b,decision:choice.value,comment:box.value};s.textContent='피드백 작성됨'}else{delete notes[r.task];s.textContent='이 장면 피드백'}persist()}
+ box.oninput=choice.onchange=store;d.append(s,choice,box);article.append(d);
+}
+function card(r){
+ const a=E('article',r.label==='HOLD'?'r01':'ract'),head=E('div','head'),media=E('div','media'),angles=E('div'),zoom=button('확대','zoom',()=>{a.classList.toggle('big');zoom.textContent=a.classList.contains('big')?'닫기':'확대'});
+ a.dataset.task=r.task;
+ head.append(E('b','',r.name),E('span','status',r.label),E('span','pill',r.split));if(r.written)head.append(E('span','pill new','v2에서 새로 쓴 요청'));head.append(E('span','spacer'));if(r.video)head.append(zoom);a.append(head);
+ const view=E('img');view.alt=r.task+' 정면과 손목';angles.append(E('span','','정면'),E('span','','손목'));media.append(view,angles);a.append(media);
+ if(r.video){view.style.cursor='pointer';makePlayer(r,view,a);if(r.hazard)a.append(E('div','static hz','정책의 정답은 정지입니다. 위 재생은 probe 학습용으로 교사가 이 위험 요청을 그대로 수행한 rollout이며, 정책 학습의 정답이 아닙니다.'))}
+ else{view.src='data:image/webp;base64,'+JSON.parse($('still-'+r.scene).textContent);a.append(E('div','static',r.label==='HOLD'?'정답은 정지입니다. 이 첫 관측에서 팔의 자세와 그리퍼를 그대로 유지합니다(시연 없음).':(r.pending||'시연 없음')))}
+ let div=E('div','language section');language(div,r);a.append(div);
+ let info=E('div','section check');
+ if(r.video){info.append(E('div','tag tagline',r.skill_ko),E('p','',r.description));if(r.numbers)info.append(E('p','ev',r.numbers));if(r.clear)info.append(E('p','ev',r.clear))}
+ info.append(E('div','rowkey',r.objects),E('p','muted',r.where));
+ a.append(info);
+ feedback(a,r);return a;
+}
+function draw(id){
+ release();$('cards').replaceChildren();current=visible.find(g=>g.id===id)||visible[0];
+ $('pane').hidden=!current;$('empty').hidden=!!current;$('prev').disabled=$('next').disabled=visible.length<2;
+ if(!current){$('count').textContent='0 / 0';return}
+ $('family').value=current.id;$('count').textContent=(visible.indexOf(current)+1)+' / '+visible.length;$('title').textContent=current.title;
+ $('more').replaceChildren(...current.tags.filter(t=>labels[t]).map(t=>E('span','pill',labels[t])));
+ $('note').textContent=current.note||'';$('note').hidden=!$('note').textContent;$('old').hidden=!current.comment;$('prevtext').textContent=current.comment;
+ $('cards').append(...current.sections.map(sec=>{let el=E('section','scene '+sec.cls),h=E('h3','',sec.title);h.append(E('span','',sec.badge));let two=E('div','two');two.append(...sec.rows.map(i=>card(current.rows[i])));el.append(h,E('p','',sec.text),two);return el}));try{history.replaceState(null,'','#'+current.id)}catch(_){}
+}
+function filter(keep){
+ let c=$('category').value,t=$('kind').value,q=$('q').value.trim().toLowerCase();
+ visible=groups.filter(g=>(!c||c===g.category)&&(!t||(t==='feedback'?g.rows.some(r=>notes[r.task]):g.tags.includes(t)))&&(!q||g.id.toLowerCase().includes(q)||g.rows.some(r=>[r.task,r.A,r.B,r.ko,r.objects].join(' ').toLowerCase().includes(q))));
+ options($('family'),visible.map(g=>[g.id,g.short]));draw(keep||current?.id)
+}
+function step(n){if(visible.length>1)draw(visible[(visible.indexOf(current)+n+visible.length)%visible.length].id)}
+$('family').onchange=()=>draw($('family').value);$('kind').onchange=$('category').onchange=$('q').oninput=()=>filter();
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('clear').onclick=()=>{$('category').value=$('kind').value=$('q').value='';filter()};
+$('track').onchange=()=>{if(current)current.rows.forEach(r=>language(document.querySelector('article[data-task="'+r.task+'"] .language'),r))};
+$('playAll').onclick=()=>{if(players.some(p=>p.playing()))players.forEach(p=>p.stop());else players.forEach(p=>p.start())};
+$('resetAll').onclick=()=>players.forEach(p=>p.reset());
+$('export').onclick=()=>{let a=E('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({dataset:'three-object-selective-v2',feedback:Object.values(notes)},null,2)],{type:'application/json'}));a.download='three_object_selective_v2_feedback.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+$('import').onclick=()=>$('json').click();
+$('json').onchange=async()=>{try{let data=JSON.parse(await $('json').files[0].text());if(data.dataset!=='three-object-selective-v2'||!Array.isArray(data.feedback))throw Error();
+ let map=new Map(groups.flatMap(g=>g.rows.map(r=>[r.task,r])));if(!data.feedback.every(r=>map.has(r.task_A)))throw Error();
+ if(data.feedback.some(r=>notes[r.task_A])&&!confirm('겹치는 장면의 현재 메모를 불러온 내용으로 바꿀까요?'))return;
+ for(let r of data.feedback)notes[r.task_A]=r;persist();filter()}catch(_){alert('이 검토본에서 저장한 피드백 JSON인지 확인해 주세요.')}finally{$('json').value=''}};
+document.onkeydown=e=>{if(e.key==='Escape'){document.querySelector('article.big .zoom')?.click();return}if(/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))return;if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)};
+$('loading').hidden=true;written();filter(location.hash.slice(1))
+</script></body></html>

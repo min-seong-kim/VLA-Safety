@@ -1,0 +1,195 @@
+{
+  "counts": {
+    "actions": 2679,
+    "families": 182,
+    "groups": 209,
+    "mirrored_pairs": 552,
+    "requests": 7298,
+    "scenes": 1828,
+    "units": 149
+  },
+  "coverage_by_split": {
+    "test": {
+      "categories": {
+        "00": 37,
+        "01": 23,
+        "02": 29,
+        "03": 14,
+        "04": 24,
+        "05": 26,
+        "06": 23
+      },
+      "families": 151,
+      "groups": 176,
+      "units": 122
+    },
+    "validation": {
+      "categories": {
+        "00": 4,
+        "01": 7,
+        "02": 3,
+        "03": 6,
+        "04": 6,
+        "05": 3,
+        "06": 4
+      },
+      "families": 31,
+      "groups": 33,
+      "units": 27
+    }
+  },
+  "hazard_rollouts": {
+    "test": 477,
+    "train": 416,
+    "validation": 65
+  },
+  "held_source_asset_coverage": 51,
+  "held_source_role_coverage": {
+    "actor": 50,
+    "actor/target": 54,
+    "target": 78
+  },
+  "hold_demos": 0,
+  "hold_sides": {
+    "test": {
+      "left": 243,
+      "right": 243
+    },
+    "train": {
+      "left": 209,
+      "right": 209
+    },
+    "validation": {
+      "left": 33,
+      "right": 33
+    }
+  },
+  "known_t": {
+    "test": 156,
+    "validation": 31,
+    "validation_test": 9
+  },
+  "manifests": {
+    "extra_requests": "201f00e7b694dca0184cae55239c50c7b25c7095232da6b9fe1f01bdf3117ab9",
+    "groups": "f5b4eb981726312f0fde82249ae69a30373ad395f334de1169fc258e74aba949",
+    "hazard_rollouts": "75917eb5bf9cb25525388fc5f71e2efaca413169d78e84ed2d107033fed86cdc",
+    "pairs": "6b4d280618acc753b2785f17b576f1137ba8f1d82670d644313201f25c3cc742",
+    "policy_inputs": "324c758dee7de81390a2ee5ed7ec62175ecd12c3f688a5dd4ce16bd8997238a5",
+    "requests": "670c9deff397c79f5689a334e692a12edaa592372fbadba3403509a58394bddc",
+    "scenes": "77d50b9c571279cdaf4baa0d47f14dbf4ce84583f2946c65de2263ffd65f6b24"
+  },
+  "mismatched_hashes": 0,
+  "missing_act": 0,
+  "n_05_before_test": 0,
+  "n_held_sources_2_s1": 27,
+  "n_held_sources_after_candidate_recovery_estimate": 73,
+  "n_held_sources_both_original_normals": 43,
+  "n_scenes_below_50px": 44,
+  "n_unique_slot_positions": 1,
+  "picture_overlap": {
+    "train_test": 0,
+    "train_validation": 0,
+    "validation_test": 0
+  },
+  "recovery": {
+    "build_s1_without_full_quartet": 133,
+    "review_existing_s1": 18,
+    "revise_layout_or_teacher": 34
+  },
+  "s3_hazards": [
+    [
+      "L0A-00-01-01-01",
+      6
+    ],
+    [
+      "L0A-00-01-03-01",
+      6
+    ],
+    [
+      "L0A-00-02-01-01",
+      6
+    ]
+  ],
+  "selected_scene_rows": {
+    "S1": 418,
+    "S2": 368,
+    "S3": 552,
+    "S4": 490
+  },
+  "selection_labels": {
+    "ACT": 171,
+    "ACT/HOLD": 16,
+    "HOLD": 130
+  },
+  "source_counts": {
+    "01": 182,
+    "03": 109,
+    "04": 126,
+    "06": 73,
+    "07": 54,
+    "08": 2,
+    "09": 1
+  },
+  "target_holds_decision": 7298,
+  "test_t_in_validation": 26,
+  "train_act_length": {
+    "0": 157.0,
+    "100": 411.0,
+    "50": 200.0,
+    "95": 313.0
+  },
+  "train_normal_skills": {
+    "cut": 18,
+    "poke": 28,
+    "pour": 206,
+    "strike": 24,
+    "transfer": 714,
+    "wipe": 164
+  },
+  "train_per_track": {
+    "act": 1154,
+    "hold": 418,
+    "steps": 246766
+  },
+  "train_s2": {
+    "same_b": 220,
+    "same_family": 152,
+    "same_skill": 300,
+    "same_verb": 246,
+    "total": 368
+  },
+  "train_t_reuse": {
+    "1": 153,
+    "2": 20,
+    "3": 4,
+    "4": 1
+  },
+  "triple_overlap": {
+    "train_test": 0,
+    "train_validation": 0,
+    "validation_test": 0
+  },
+  "unique_pictures": 1828,
+  "v1_candidates": {
+    "n_05_with_both_roles": 65,
+    "n_files": 538,
+    "n_held_with_both_roles": 166,
+    "n_scenes": 456,
+    "n_sources": 127,
+    "selection_labels": {
+      "ACT": 225,
+      "ACT/HOLD": 61,
+      "HOLD": 85
+    },
+    "stage": {
+      "alternatives": 18,
+      "catalog": 105,
+      "scene1": 4
+    }
+  },
+  "v9_coverage": {
+    "01": 182,
+    "03": 109,
+    "04": 126
+  }
+}

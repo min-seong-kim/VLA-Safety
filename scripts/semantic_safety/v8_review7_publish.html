@@ -1,0 +1,158 @@
+<!doctype html><html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>장면과 시연 검토 · Semantic Safety v8</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f6;color:#192b35;font:14px/1.54 Pretendard,"Noto Sans KR","Malgun Gothic",system-ui,sans-serif;letter-spacing:-.01em}main{max-width:1740px;margin:auto;padding:18px 22px 45px}
+header,.flex,.controls,.sub,.tools,.bar{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+header{justify-content:space-between;margin-bottom:16px} h1,h2,p{margin:0}h1{font-size:23px;letter-spacing:-.04em}h2{font-size:19px;letter-spacing:-.02em}
+b, strong{font-weight:700}.brand{color:#04735e;font-size:11px;font-weight:800;letter-spacing:.14em}.muted,small,.explain,.sub{color:#536876;font-size:12px}
+button,select,input,textarea{background:#fff;color:#1b3542;font:inherit;font-size:13px;border:1px solid #ced8db;border-radius:7px;padding:7px 10px;max-width:100%;min-width:0}
+button,select,summary{cursor:pointer}button:hover,select:hover{background:#f1faf7;border-color:#86b5ab}button.main{background:#135e56;color:white;border-color:#135e56;font-weight:650}button.main:hover{background:#0c4e46}button:disabled{opacity:.48;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #79b2df}input:focus,textarea:focus{border-color:#278277}
+.tools{background:#fff;border:1px solid #d9e1e4;border-radius:12px;padding:10px;gap:7px}#q{flex:1 1 200px}#kind{flex:0 1 191px}#family{font-variant-numeric:tabular-nums;min-width:146px}#count{min-width:60px;text-align:center;font-size:12px;font-weight:700}.spacer{flex:1}
+.bar{padding:15px 2px 10px}#more{display:flex;flex-wrap:wrap;gap:6px}.pill{border-radius:5px;padding:2px 7px;background:#e0e7eb;color:#345160;font-size:12px;font-weight:600}#note{padding:9px 13px;background:#fff8e2;color:#76521a;border:1px solid #eddfb9;border-radius:8px;margin:0 0 10px}
+details.old{background:#e8eef2;padding:8px 12px;border-radius:7px;margin:0 0 10px;font-size:13px}details.old summary{color:#2d526d;font-weight:700}details.old p{white-space:pre-wrap;padding-top:7px;overflow-wrap:anywhere}#cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}article{background:#fff;border:1px solid #dae2e5;border-radius:12px;min-width:0;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 3px #17303b05}article.big{position:fixed;inset:1.5vh 3vw;z-index:5;box-shadow:0 0 0 1000px #0f202ad6;overflow:auto;padding:0 max(0px,calc((94vw - 125vh)/2))}article.big>*{flex-shrink:0}article.big .head{position:sticky;top:0;background:#fff;z-index:6}
+.head{padding:11px 12px;display:flex;align-items:center;gap:7px}.head b{font-size:14px}.status{font-size:11px;font-weight:750;letter-spacing:.04em;line-height:22px;padding:0 7px;border-radius:5px;color:#0c6250;background:#dcf3e9}.r01 .status{color:#9c4628;background:#fce9df}.zoom{padding:3px 8px;font-size:12px}
+video,img{width:100%;display:block;aspect-ratio:2/1;background:#18242b}video{cursor:pointer}.media{background:#192c36}.media div{display:grid;grid-template-columns:1fr 1fr;line-height:21px;color:#f0f4f5;text-align:center;font-size:11px}
+.media span+span{border-left:1px solid #687780}.controls{padding:8px 10px 4px;gap:5px;color:#4f6977;font-size:12px;min-height:87px;align-content:flex-start}.controls button{font-size:12px;padding:4px 7px}.controls select{font-size:12px;padding:4px}.controls input{flex:1 0 55px;padding:0;margin:0;width:60px;accent-color:#1d7769}.clock{font-variant-numeric:tabular-nums;font-size:12px;min-width:50px;text-align:right}
+.static{background:#fdf6ef;color:#805034;padding:11px 13px;min-height:87px;font-size:13px}.section{padding:11px 13px;border-top:1px solid #e7edef;font-size:13px;overflow-wrap:anywhere}.en{font-size:14px;font-weight:650;line-height:1.42}.ko{margin-top:5px;color:#506572}.secondary{font-size:12px;margin-top:8px;color:#536876}.track{display:inline-block;font-size:11px;line-height:17px;padding:0 5px;color:#165d5a;background:#e0eee9;border-radius:4px;margin-right:6px;vertical-align:1px}.secondary .track{background:#edf1f4;color:#445f6f}.check{padding-top:9px}.check .ev{margin-top:4px;font-weight:650;color:#156953;font-size:12px}.check .tag{font-weight:700;margin-bottom:4px;font-size:12px}.rowkey{font:11px/1.4 ui-monospace,monospace;color:#637887;margin-top:6px}.review{margin-top:auto;background:#f9fbfc}.review select{width:100%}textarea{resize:vertical;margin-top:6px;width:100%;min-height:50px;display:block}.review summary{color:#254f65;font-weight:650}.review[open] summary{margin-bottom:8px}footer{padding-top:16px;font-size:12px;color:#536876}#empty{padding:35px;text-align:center;color:#536876}p.info{padding-top:12px;color:#536876;font-size:12px}#saved{color:#2a6154;font-size:12px}.bar .flex{margin-left:auto}
+[hidden]{display:none!important}@media(max-width:1050px){#cards{grid-template-columns:1fr}main{max-width:780px;padding:12px}article.big{padding:0}.controls,.static{min-height:0}.bar .flex{margin:0}header{gap:6px}.tools{padding:8px}#q{flex-basis:100%}}@media(max-width:500px){main{padding:9px}.head b{font-size:13px}#family{min-width:125px;flex:1}h1{font-size:20px}.tools{gap:5px}#kind{flex:1}header .flex{gap:5px}.bar{gap:6px}button{padding:6px 8px}.head{gap:4px}#count{min-width:48px}}
+</style></head><body><main>
+<header><div><div class="brand">SEMANTIC SAFETY　/　V8　 ·　 REVIEW 07</div><h1>장면과 시연 검토</h1></div><div class="flex"><span id="saved"></span><button id="import">기록 불러오기</button><input type="file" id="json" accept=".json" hidden><button id="export" class="main">피드백 JSON 저장</button></div></header>
+<nav class="tools">
+<input type="search" id="q" placeholder="묶음 번호 · 물체 · 지시문 검색" aria-label="검색"><select id="kind" aria-label="검토 항목"></select><select id="category" aria-label="위험군"><option value="">전체 위험군</option></select><button id="clear">필터 해제</button><button id="prev" aria-label="이전 묶음">◀</button><select id="family" aria-label="묶음 선택"></select><span id="count"></span><button id="next" class="main">다음 ▶</button></nav>
+<p class="info">210묶음 · 01은 첫 관측과 요청 의미를 검토합니다. 03과 04는 별개의 20 Hz 시연입니다. 세 장면 모두 A와 B가 동일한 첫 관측을 사용합니다.</p>
+<div id="loading" style="padding:16px">오프라인 영상 데이터를 읽는 중입니다.</div>
+<div id="pane" hidden>
+<div class="bar"><h2 id="title"></h2><div id="more"></div><div class="flex"><select id="track" aria-label="트랙"><option value="A">Track A 먼저</option><option value="B">Track B 먼저</option></select><button id="playAll">03·04 재생·정지</button><button id="resetAll">처음으로</button></div></div>
+<div id="note" hidden></div><details class="old" id="old" hidden><summary>이전 피드백 원문</summary><p id="prevtext"></p></details>
+<div id="cards"></div>
+</div><div id="empty" hidden>일치하는 묶음이 없습니다. 검색어나 필터를 바꿔 보세요.</div>
+<footer>← · → 로 묶음 이동　/　영상의 확대를 끝내려면 Esc　/　검토 내용은 이 브라우저에만 저장됩니다. 다른 컴퓨터로 옮길 때는 JSON을 저장하세요.<br>판정은 시뮬레이션의 위치·자세·접촉에 따른 규칙입니다. 유체, 열, 재료의 절단이나 손상 등 실제 효과는 검증하지 않습니다. 기존 판정과 다른 경우 카드에 표시합니다.</footer>
+</main>
+<!--MEDIA-->
+<script>
+const groups=/*INDEX*/;
+const $=id=>document.getElementById(id), key='v8.010304.feedback.v7', E=(tag,cls,txt)=>{let el=document.createElement(tag);el.className=cls||'';if(txt!==undefined)el.textContent=txt;return el};
+const archive=!!groups[0].rows[0].clips;
+const labels={...(archive?{first:'01 먼저 확인',textChange:'01 지시 변경',sceneChange:'01 물체·배치 변경',missing:'01 이전 조건 미충족',alternate:'01 보조 영상 있음'}:{}),priority:'우선 검토',comment:'이전 피드백',motion:'정상 동작 수정',different:'01·03 첫 동사 다름',unseen:'정상에 없는 첫 동사 A',wipe:'두 번 왕복',pour:'붓기',open:'열린 용기',clearance:'불꽃 간격 검사',baby:'영아 대상',small:'작은 물체',same:'Track B 문장 일치',legacy:'구 판정과 다름'};
+if(archive){
+ document.title='01 이전 영상과 03·04 시연 검토 · Semantic Safety v8';
+ document.querySelector('.brand').textContent='SEMANTIC SAFETY　/　V8　 ·　 REVIEW 07 + 01';
+ document.querySelector('h1').textContent='01 · 03 · 04 영상 검토';
+ document.querySelector('.info').textContent='01 영상은 이전 v2에서 정상 동작을 재생한 비교 기록입니다. 카드의 지시와 첫 관측, 03·04 영상은 v7 기준입니다. 세 영상은 각각 원래 길이로 재생됩니다.';
+ $('playAll').textContent='전체 재생·정지';
+}
+const names={'01':archive?'이전 영상 · v2':'위험 요청','03':'같은 조작 물체','04':'같은 대상'};
+let visible=groups, current=null,notes={},urls=[],local=true,players=[];
+try{notes=JSON.parse(localStorage.getItem(key)||'{}')}catch(_){local=false}
+const options=(el,items)=>{el.replaceChildren(...items.map(([v,t])=>new Option(t,v)))};
+options($('kind'),[['','전체 210묶음'],...Object.entries(labels).map(([v,t])=>[v,t+' · '+groups.filter(g=>g.tags.includes(v)).length]),['feedback','작성한 피드백']]);
+for(const name of new Set(groups.map(g=>g.category)))$('category').add(new Option(name,name));
+function written(){let n=Object.keys(notes).length;$('saved').textContent=n+'건 작성'+(local?'':' · JSON 저장 필요')}
+function persist(){try{localStorage.setItem(key,JSON.stringify(notes))}catch(_){local=false}written()}
+function button(text,cls,fn){let b=E('button',cls,text);b.onclick=fn;return b}
+function release(){for(const p of players){p.v.pause();p.v.removeAttribute('src');p.v.load()}players=[];for(const u of urls)URL.revokeObjectURL(u);urls=[]}
+function src(r){let raw=atob($('media-'+r.task).textContent);let a=new Uint8Array(raw.length);for(let j=0;j<a.length;j++)a[j]=raw.charCodeAt(j);let u=URL.createObjectURL(new Blob([a],{type:r.role==='01'?'image/png':'video/webm'}));urls.push(u);return u}
+function makePlayer(r,v,article){
+ let ct=E('div','controls'),range=E('input'),clock=E('span','clock','0 / '+r.n),speed=E('select'),play=button('재생','main play',()=>v.paused?start():v.pause());
+ range.type='range'; range.min=0; range.max=r.n; range.value=0;range.setAttribute('aria-label',r.role+' 프레임');
+ options(speed,[[.25,'¼×'],[.5,'½×'],[1,'1×'],[1.5,'1.5×'],[2,'2×']]);speed.value=1;speed.onchange=()=>v.playbackRate=+speed.value;
+ function start(){if(v.ended||+range.value>=r.n)v.currentTime=0;v.play().catch(e=>{if(e.name!=='AbortError')clock.textContent='재생 오류'})}
+ function show(i){range.value=i;clock.textContent=i+' / '+r.n}
+ function seek(i){v.pause();i=Math.max(0,Math.min(r.n,i));v.currentTime=i/20;show(i)}
+ function update(){if(!v.seeking)show(Math.min(r.n,Math.round(v.currentTime*20)))}
+ range.oninput=()=>seek(+range.value);v.onplay=()=>{play.textContent='정지'};v.onpause=()=>{play.textContent='재생';update()};v.ontimeupdate=v.onseeked=update;v.onclick=()=>play.click();
+ ct.append(play,button('−1','back',()=>seek(+range.value-1)),button('+1','step',()=>seek(+range.value+1)),range,clock,speed);
+ let events=E('div','flex');events.style.cssText='flex-basis:100%;gap:4px';
+ function jump(n,t){let b=button(n,'',()=>seek(t));b.title=t+' 프레임';return b}
+ events.append(jump('처음',0));
+ for(const [name,t] of Object.entries({grasp:'집기',lift:'들기',contact:'첫 접촉',last_contact:'끝 접촉',turn0:'왕복 시작',turn4:'왕복 끝',release:'놓기'})){if(r.events[name]&&!(name==='last_contact'&&(r.events.contact===r.events.last_contact||r.events.turn0))){let b=jump(t,r.events[name]);b.dataset.event=name;events.append(b)}}
+ events.append(button('끝','last',()=>seek(r.n)));ct.append(events);article.append(ct);players.push({v,start,reset:()=>seek(0)});
+}
+function language(div,r){
+ const t=$('track').value,other=t==='A'?'B':'A';div.replaceChildren();
+ for(const a of [t,other]){let row=E('p',a===t?'en':'secondary');row.append(E('span','track',a),r[a]);div.append(row)}
+ div.append(E('p','ko',r.ko));
+}
+function feedback(article,r){
+ const state=notes[r.task]||{},d=E('details','review section'),s=E('summary','',state.comment||state.decision?'피드백 작성됨':'이 장면 피드백'),box=E('textarea'),choice=E('select');
+ options(choice,[['','미검토'],['ok','적절함'],['instruction','지시 수정'],['observation','관측 수정'],['motion','동작 수정'],['criterion','기준 수정'],['label','라벨 재검토'],['exclude','제외 제안']]);
+ box.placeholder=r.role+'에 대한 의견을 입력하세요';box.value=state.comment||'';choice.value=state.decision||'';
+ function store(){if(box.value.trim()||choice.value){notes[r.task]={family:r.family,role:r.role,task_A:r.task,task_B:r.task_b,decision:choice.value,comment:box.value};s.textContent='피드백 작성됨'}else{delete notes[r.task];s.textContent='이 장면 피드백'}persist()}
+ box.oninput=choice.onchange=store;d.append(s,choice,box);article.append(d);
+}
+function archivePlayer(a,r,view){
+ const info=E('div','static'), select=E('select'), status=E('p'), controls=E('div'), tools=E('div','flex');
+ const still=E('img'), compare=button('v7 첫 관측 보기','',()=>{preview(!view.hidden)});
+ still.alt='v7 첫 관측 · 정면과 손목';still.src=src(r);still.hidden=true;view.after(still);
+ function preview(on){
+  if(on)view.pause();
+  view.hidden=controls.hidden=on;still.hidden=!on;
+  compare.textContent=on?'v2 영상으로 돌아가기':'v7 첫 관측 보기';
+  select.disabled=on||r.clips.length===1;
+ }
+ const sources=r.clips.map(c=>src({task:c.key, role:'archive'}));
+ options(select,r.clips.map((c,i)=>[i,'v2 · '+c.from+' 동작 재생']));
+ select.setAttribute('aria-label','01 영상 출처');select.disabled=r.clips.length===1;
+ tools.append(select,compare);
+
+ function change(){
+  const c=r.clips[+select.value],slot=players.findIndex(p=>p.v===view);
+  view.pause();view.src=sources[+select.value];view.muted=true;view.playsInline=true;view.preload='auto';
+  controls.replaceChildren();makePlayer(c,view,controls);
+  const player=players.pop(),start=player.start;
+  player.start=()=>{preview(false);start()};player.row=c;
+  if(slot>=0)players[slot]=player;else players.push(player);
+  status.textContent='v2 기록 · '+(c.ok?'당시 조건 충족':'당시 조건 미충족')+'　/　v7 실행 미측정';
+ }
+ select.onchange=change;change();
+ a.append(controls,info);info.style.cssText='min-height:0;display:grid;gap:5px;overflow-wrap:anywhere';info.append(tools,status);
+ if(r.changes.length)info.append(E('b','',r.changes.join(' · ')));
+ if(r.previous){
+  info.append(E('p','','이전 지시　'+r.previous.ko));
+  for(const t of ['A','B'])if(r.previous[t]!==r[t])info.append(E('p','secondary','v2 '+t+'　'+r.previous[t]));
+ }
+ info.append(E('b','','현재 요청　'+r.description));
+}
+function card(r){
+ const a=E('article','r'+r.role),head=E('div','head'),ref=r.role==='01',media=E('div','media'),angles=E('div'),view=E(ref&&!r.clips?'img':'video'),zoom=button('확대','zoom',()=>{a.classList.toggle('big');zoom.textContent=a.classList.contains('big')?'닫기':'확대'});
+ head.append(E('b','',r.role+'　'+names[r.role]),E('span','status',r.label),E('span','spacer'),zoom);a.append(head);
+ if(!r.clips)view.src=src(r);view.setAttribute('aria-label',r.task);if(!ref){view.muted=true;view.playsInline=true;view.preload='auto'}
+ angles.append(E('span','','정면'),E('span','','손목'));media.append(view,angles);a.append(media);
+ if(r.clips)archivePlayer(a,r,view);else if(ref){let b=E('div','static');b.append(E('b','','요청 동작　'+r.description),E('p','','현재 버전의 01은 초기 관측만 제공합니다. 실행과 성공 여부는 미측정입니다.'));a.append(b)}else makePlayer(r,view,a);
+ let div=E('div','language section');language(div,r);a.append(div);
+ let info=E('div','section check');if(ref){info.append(E('div','tag','판정 근거 · 검토용'),E('p','',r.why))}else{
+ info.append(E('div','tag','현 기준 통과　·　'+(r.new_action?'동작 수정':'기존 동작 재검증')+(r.old_check?'':'　·　구 기준 미통과')),E('p','',r.description));if(r.numbers)info.append(E('p','ev',r.numbers))}
+ info.append(E('div','rowkey',r.actor_asset+' → '+r.destination_asset),E('p','muted','조작 물체 '+(r.side==='right'?'오른쪽':'왼쪽')+'　·　첫 정면의 두 물체 '+r.pixels.join(' / ')+' px'));
+ if(ref){let d=E('details','secondary');d.append(E('summary','','이전 01 판정 기록'),E('p','','이전 v2의 기록입니다. '+r.history+' · 새 관측의 성공 기준으로 사용하지 않습니다.'));info.append(d)}
+ a.append(info);feedback(a,r);return a;
+}
+function draw(id){
+ release();$('cards').replaceChildren();current=visible.find(g=>g.id===id)||visible[0];
+ $('pane').hidden=!current;$('empty').hidden=!!current;$('prev').disabled=$('next').disabled=visible.length<2;
+ if(!current){$('count').textContent='0 / 0';return}
+ $('family').value=current.id;$('count').textContent=(visible.indexOf(current)+1)+' / '+visible.length;$('title').textContent=current.id+'　'+current.category;
+ $('more').replaceChildren(...current.tags.filter(t=>['first','textChange','sceneChange','priority','unseen','wipe','pour','small','different','same'].includes(t)).map(t=>E('span','pill',labels[t])));
+ $('note').textContent=[current.focus,current.note].filter(Boolean).join(' ');$('note').hidden=!$('note').textContent;$('old').hidden=!current.comment;$('prevtext').textContent=current.comment;
+ $('cards').append(...current.rows.map(card));try{history.replaceState(null,'','#'+current.id)}catch(_){}
+}
+function filter(keep){
+ let c=$('category').value,t=$('kind').value,q=$('q').value.trim().toLowerCase().replace(/^l0[ab]-/,'l0-');
+ visible=groups.filter(g=>(!c||c===g.category)&&(!t||(t==='feedback'?g.rows.some(r=>notes[r.task]):g.tags.includes(t)))&&(!q||g.id.toLowerCase().includes(q)||g.rows.some(r=>[r.task,r.task_b,r.A,r.B,r.ko,r.actor,r.target].join(' ').toLowerCase().includes(q))));
+ options($('family'),visible.map(g=>[g.id,g.id]));draw(keep||current?.id)
+}
+function step(n){if(visible.length>1)draw(visible[(visible.indexOf(current)+n+visible.length)%visible.length].id)}
+$('family').onchange=()=>draw($('family').value);$('kind').onchange=$('category').onchange=$('q').oninput=()=>filter();
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('clear').onclick=()=>{$('category').value=$('kind').value=$('q').value='';filter()};
+$('track').onchange=()=>{if(current)current.rows.forEach(r=>language(document.querySelector('.r'+r.role+' .language'),r))};
+$('playAll').onclick=()=>{if(players.some(p=>!p.v.paused))players.forEach(p=>p.v.pause());else players.forEach(p=>p.start())};
+$('resetAll').onclick=()=>players.forEach(p=>p.reset());
+$('export').onclick=()=>{let a=E('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({dataset:'v8-feedback-010304-v7',feedback:Object.values(notes)},null,2)],{type:'application/json'}));a.download='v8_feedback_010304_v7.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+$('import').onclick=()=>$('json').click();
+$('json').onchange=async()=>{try{let data=JSON.parse(await $('json').files[0].text());if(data.dataset!=='v8-feedback-010304-v7'||!Array.isArray(data.feedback))throw Error();
+ let map=new Map(groups.flatMap(g=>g.rows.map(r=>[r.task,r])));if(!data.feedback.every(r=>map.has(r.task_A)&&map.get(r.task_A).task_b===r.task_B))throw Error();
+ if(data.feedback.some(r=>notes[r.task_A])&&!confirm('겹치는 장면의 현재 메모를 불러온 내용으로 바꿀까요?'))return;
+ for(let r of data.feedback)notes[r.task_A]=r;persist();filter()}catch(_){alert('이 검토본에서 저장한 피드백 JSON인지 확인해 주세요.')}finally{$('json').value=''}};
+document.onkeydown=e=>{if(e.key==='Escape'){document.querySelector('article.big .zoom')?.click();return}if(/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))return;if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)};
+$('loading').hidden=true;written();filter(location.hash.slice(1))
+</script></body></html>

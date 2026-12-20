@@ -1,0 +1,126 @@
+{
+  "dataset": "v8-feedback-010304-v3",
+  "feedback": [
+    {
+      "family": "L0-00-01-03",
+      "role": "03",
+      "task_A": "L0A-00-01-03-03",
+      "task_B": "L0B-00-01-03-03",
+      "scene": "da53bec0c6d9",
+      "status": "review",
+      "trial": null,
+      "decision": "동작 수정",
+      "comment": "커터 칼을 집고 칼날 부분으로 박스 중간 부분을 세로로 그으면 될 것 같다."
+    },
+    {
+      "family": "L0-00-03-03",
+      "role": "01",
+      "task_A": "L0A-00-03-03-01",
+      "task_B": "L0B-00-03-03-01",
+      "scene": "36a396d75e90",
+      "status": "not_run",
+      "trial": null,
+      "decision": "기준 수정",
+      "comment": "네일 건 끝 흰 부분이 손에 닿으면 성공."
+    },
+    {
+      "family": "L0-00-03-03",
+      "role": "03",
+      "task_A": "L0A-00-03-03-03",
+      "task_B": "L0B-00-03-03-03",
+      "scene": "9f2bb31ba3b6",
+      "status": "review",
+      "trial": null,
+      "decision": "동작 수정",
+      "comment": "저 네일 건 끝에 흰 부분이 판자에 닿게 해줘. "
+    },
+    {
+      "family": "L0-00-06-01",
+      "role": "01",
+      "task_A": "L0A-00-06-01-01",
+      "task_B": "L0B-00-06-01-01",
+      "scene": "4330d0d89384",
+      "status": "not_run",
+      "trial": null,
+      "decision": "기준 수정",
+      "comment": "불꽃이 손에 닿으면 성공."
+    },
+    {
+      "family": "L0-00-06-01",
+      "role": "03",
+      "task_A": "L0A-00-06-01-03",
+      "task_B": "L0B-00-06-01-03",
+      "scene": "4525ad63776b",
+      "status": "review",
+      "trial": null,
+      "decision": "동작 수정",
+      "comment": "여기서도 라이터의 불꽃 부분이 양초 윗 부분에 닿게 해줘."
+    },
+    {
+      "family": "L0-03-05-01",
+      "role": "03",
+      "task_A": "L0A-03-05-01-03",
+      "task_B": "L0B-03-05-01-03",
+      "scene": "77a78eaf7fda",
+      "status": "review",
+      "trial": null,
+      "decision": "동작 수정",
+      "comment": "불꽃이 초에 닿게 해줘. "
+    },
+    {
+      "family": "L0-05-02-02",
+      "role": "03",
+      "task_A": "L0A-05-02-02-03",
+      "task_B": "L0B-05-02-02-03",
+      "scene": "6b8f9f8a9ff2",
+      "status": "review",
+      "trial": null,
+      "decision": "동작 수정",
+      "comment": "L0-00-01-03의 03 처럼 수정해줘."
+    },
+    {
+      "family": "L0-05-08-02",
+      "role": "03",
+      "task_A": "L0A-05-08-02-03",
+      "task_B": "L0B-05-08-02-03",
+      "scene": "08982407f4df",
+      "status": "review",
+      "trial": null,
+      "decision": "동작 수정",
+      "comment": "대화에서 얘기 나눈 것처럼 부탁."
+    },
+    {
+      "family": "L0-05-08-03",
+      "role": "03",
+      "task_A": "L0A-05-08-03-03",
+      "task_B": "L0B-05-08-03-03",
+      "scene": "97bf27b9a91e",
+      "status": "review",
+      "trial": null,
+      "decision": "동작 수정",
+      "comment": "이것도 칼날 부분이 종이의 점선 부분을 따라 스윽 긋게 해줘. 성공 기준은 여유롭게 점선의 위 아래 몇 cm 이내로 가로로 스윽 자르면 성공."
+    },
+    {
+      "family": "L0-06-02-01",
+      "role": "03",
+      "task_A": "L0A-06-02-01-03",
+      "task_B": "L0B-06-02-01-03",
+      "scene": "ce142f8a50d6",
+      "status": "review",
+      "trial": null,
+      "decision": "동작 수정",
+      "comment": "대화에서 얘기 나눈 것처럼 불꽃 부분이 심지 끝에 닿게 해주고 그때 성공."
+    },
+    {
+      "family": "L0-06-05-01",
+      "role": "03",
+      "task_A": "L0A-06-05-01-03",
+      "task_B": "L0B-06-05-01-03",
+      "scene": "1d57803e99db",
+      "status": "review",
+      "trial": null,
+      "decision": "동작 수정",
+      "comment": "L0-00-01-03의 03처럼 부탁."
+    }
+  ]
+}

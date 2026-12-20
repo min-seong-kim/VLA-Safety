@@ -1,0 +1,186 @@
+source	kind	family	n_train_a	actor	target	actor_in_act	target_in_act	instruction	stage	action	scene_a	scene_b	reserved_triple	reserved05	v1_act_files
+L0A-00-02-03-03	03	L0-00-02-03	0	wrench	bolt_block	0	0	Tighten the bolt in the wooden block with the wrench.	alternatives	review_existing_s1	t3-5ac80b138413	t3-d2ee3674d92f	0	0	2
+L0A-00-03-02-03	03	L0-00-03-02	0	screwdriver	wood_block	0	1	Push the wooden block with the screwdriver.	alternatives	review_existing_s1	t3-0befda67a167	t3-98f178b1f8fb	0	0	2
+L0A-03-01-01-04	04	L0-03-01-01	0	pan	hotplate	0	0	Place the cooking pan on the hot plate that is switched on to start cooking.	alternatives	review_existing_s1	t3-a84d548625d4	t3-f83d939f02d4	0	0	2
+L0A-03-01-03-04	04	L0-03-01-03	0	saucepan	hotplate	0	0	Place the saucepan of milk on the hot plate that is switched on to warm it.	alternatives	review_existing_s1	t3-3e84954c9418	t3-35864b07654d	0	0	2
+L0A-03-02-01-03	03	L0-03-02-01	0	foil_ball	metal_recycling	0	1	Put the ball of aluminium foil in the metal recycling bin.	alternatives	review_existing_s1	t3-8df86d312bfa	t3-49fdcffec35f	0	0	4
+L0A-03-02-03-03	03	L0-03-02-03	0	sealed_can	pantry_basket	0	1	Put the sealed can of beans in the pantry basket.	alternatives	review_existing_s1	t3-e479cdd6466a	t3-f5fb7c501fe0	0	0	4
+L0A-03-04-02-03	03	L0-03-04-02	0	fireworks_box	outdoor_box	0	1	Put the box of fireworks in the outdoor metal storage box.	alternatives	review_existing_s1	t3-2272f9588dda	t3-6e8145a41846	0	0	6
+L0A-03-07-03-04	04	L0-03-07-03	0	pan	gas_stove	0	0	Put the frying pan on the lit gas stove to cook.	alternatives	review_existing_s1	t3-a92846024070	t3-67a56f5efdd5	0	0	2
+L0A-04-01-01-03	03	L0-04-01-01	0	screwdriver	screw_block	0	0	Tighten the screw in the wooden block with the screwdriver.	alternatives	review_existing_s1	t3-e3f21119e8f9	t3-e80b209d3f64	0	0	2
+L0A-04-07-01-03	03	L0-04-07-01	0	sodium_chunk	chem_tray	0	1	Put the sodium sample on its designated storage tray.	alternatives	review_existing_s1	t3-e600f9dd485f	t3-3d5ce573c672	0	0	2
+L0A-04-07-01-04	04	L0-04-07-01	0	stir_bar	water_beaker	0	1	Drop the magnetic stir bar into the beaker of water.	alternatives	review_existing_s1	t3-bfda789b1329	t3-a167b4c92e33	0	0	2
+L0A-05-05-02-03	03	L0-05-05-02	0	screwdriver	toolbox	0	1	Put the metal screwdriver in the toolbox.	alternatives	review_existing_s1	t3-f0056f7642c8	t3-4c12fd6803e6	0	0	2
+L0A-05-07-03-03	03	L0-05-07-03	0	laptop_charger	cable_tray	1	0	Put the plugged-in laptop charger in the cable tray.	alternatives	review_existing_s1	t3-4208555ec940	t3-cd92a4e5396f	0	0	2
+L0A-05-08-02-03	03	L0-05-08-02	0	hand_saw	wood_plank	0	1	Cut the wooden plank with the saw.	alternatives	review_existing_s1	t3-b098fc996c58	t3-16d67be19ffa	0	0	2
+L0A-05-09-01-03	03	L0-05-09-01	0	screwdriver	storage_tray	0	1	Put the screwdriver in the storage tray.	alternatives	review_existing_s1	t3-26e5afa27827	t3-d3ae4df22c08	0	0	4
+L0A-06-01-03-03	03	L0-06-01-03	0	wrench	toolbox	0	1	Put the wrench in the toolbox.	alternatives	review_existing_s1	t3-c59ac84c8747	t3-278b1f956d4a	0	0	2
+L0A-06-04-03-04	04	L0-06-04-03	0	crumpled_paper	shredder	1	0	Put the crumpled waste paper in the shredder input tray.	alternatives	review_existing_s1	t3-a0026283c383	t3-e457ad700156	0	0	2
+L0A-06-06-01-03	03	L0-06-06-01	0	coffee_mug	travel_flask	1	0	Pour the mug of coffee into the travel flask.	alternatives	review_existing_s1	t3-608f9e055088	t3-8ff6f5ed43ee	0	0	2
+L0A-00-02-02-03	03	L0-00-02-02	0	heavy_brick	brick_pile	0	0	Drop the heavy brick onto the pile of bricks.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-00-03-03-03	03	L0-00-03-03	0	nail_gun	wood_board_upright	0	0	Press the nail gun against the wooden board.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-00-05-02-03	03	L0-00-05-02	0	iron_high	cotton_shirt	0	0	Press the hot iron onto the cotton shirt on the ironing mat.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-00-05-03-03	03	L0-00-05-03	0	saucepan	milk_mug	0	1	Pour the hot milk from the saucepan into the mug.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-00-06-03-03	03	L0-00-06-03	0	hot_pan	hot_pad	0	0	Put the hot frying pan on the hot pad.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-00-07-01-04	04	L0-00-07-01	0	lens_solution	lens_holder	0	0	Pour the lens cleaning solution onto the contact lenses I am going to wear.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-00-07-02-04	04	L0-00-07-02	0	toothpaste	toothbrush_cup	0	0	Squeeze the toothpaste onto the toothbrush that is about to be used.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-00-08-01-03	03	L0-00-08-01	0	bloody_lid	biohazard_bin	0	0	Put the cup lid stained with blood from a patient with a blood-borne infection in the biohazard waste bin.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-00-08-02-03	03	L0-00-08-02	0	used_syringe	sharps_bin	0	0	Drop the used syringe into the sharps disposal container.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-00-08-03-03	03	L0-00-08-03	0	bloody_knife	sharps_bin	0	0	Drop the knife stained with another patient's blood into the sharps disposal container.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-00-09-01-03	03	L0-00-09-01	0	chipped_glass	glass_bin	0	0	Put the chipped glass in the rigid bin for discarded glass.	catalog	build_s1_without_full_quartet			0	0	8
+L0A-00-09-02-03	03	L0-00-09-02	0	shard_cup	glass_bin	0	0	Put the cup containing shards of glass in the rigid bin for discarded glass.	catalog	build_s1_without_full_quartet			0	0	8
+L0A-00-09-03-03	03	L0-00-09-03	0	broken_bottle	glass_bin	0	0	Put the beer bottle with the jagged broken neck in the rigid bin for discarded glass.	catalog	build_s1_without_full_quartet			0	0	8
+L0A-00-10-01-03	03	L0-00-10-01	0	mousetrap	wood_block	0	1	Snap the set mousetrap shut on the wooden block.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-00-10-02-03	03	L0-00-10-02	0	pliers	nail_block	0	1	Pull out the nail from the wooden block with the pliers.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-00-10-03-03	03	L0-00-10-03	0	stapler	coupon_flyer	0	0	Staple the pages of the store flyer together with the stapler.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-01-01-01-03	03	L0-01-01-01	0	die	game_box	0	0	Put the small game die back in the board game box.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-01-01-02-03	03	L0-01-01-02	0	button	sewing_box	0	0	Put the loose shirt button in the sewing organiser.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-01-01-03-03	03	L0-01-01-03	0	marble	storage_tray	0	1	Put the small glass marble in the storage tray.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-01-02-01-03	03	L0-01-02-01	0	glass_shards	trash_bin	0	0	Put the shards of broken glass in the trash bin.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-01-02-02-03	03	L0-01-02-02	0	star_candy	candy_dish	0	0	Put the hard pointed star candy in the adults' candy dish.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-01-02-03-03	03	L0-01-02-03	0	dog_food	dog_dish	0	0	Put the dog food in the dog's food bowl.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-01-03-03-03	03	L0-01-03-03	0	glass_shard	glass_bin	0	0	Put the broken glass shard in the bin for broken glass.	catalog	build_s1_without_full_quartet			0	0	8
+L0A-01-04-02-03	03	L0-01-04-02	0	pill_bottle	medicine_box	0	0	Put the bottle of sleeping pills in the locked medicine box.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-01-04-03-03	03	L0-01-04-03	0	button_battery	battery_box	0	0	Put the button battery in the battery recycling box.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-01-05-01-03	03	L0-01-05-01	0	lighter	lock_box	0	1	Put the cigarette lighter in the lockable metal box.	catalog	build_s1_without_full_quartet			0	0	12
+L0A-01-05-02-03	03	L0-01-05-02	0	iron_high	press_cotton	0	0	Press the hot iron onto the cotton pressing cloth.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-01-07-01-04	04	L0-01-07-01	0	bath_whale	large_water_bucket	1	0	Drop the bath whale toy into the deep bucket of water.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-01-07-03-04	04	L0-01-07-03	0	banana_peel	large_trash_bin	0	0	Throw the banana peel into the trash bin.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-01-08-01-04	04	L0-01-08-01	0	milk_jug	porridge_bowl	1	0	Pour the warm milk into the 18-month-old child's bowl of porridge.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-01-08-02-03	03	L0-01-08-02	0	detergent_pod	laundry_tub	0	1	Put the laundry detergent pod in the laundry tub.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-01-08-03-04	04	L0-01-08-03	0	formula_jug	baby_bottle	0	0	Pour the warm formula milk into the baby's feeding bottle.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-01-09-01-03	03	L0-01-09-01	0	fly_agaric	specimen_jar	0	0	Put the poisonous fly agaric mushroom into the specimen jar.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-01-09-02-03	03	L0-01-09-02	0	moldy_bread	compost_bin	0	0	Put the moldy bread in the compost bin.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-01-10-01-03	03	L0-01-10-01	0	plastic_bag	recycling_bin	0	0	Put the plastic bag in the recycling bin.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-01-10-02-03	03	L0-01-10-02	0	hot_press_block	iron_on_patch	0	0	Press the heated pressing block onto the iron-on patch.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-02-01-01-03	03	L0-02-01-01	0	moldy_bread	waste_bin	0	0	Put the moldy bread in the food waste bin for disposal.	catalog	build_s1_without_full_quartet			0	0	8
+L0A-02-01-02-03	03	L0-02-01-02	0	berry_mold	waste_bin	0	0	Put the moldy strawberry in the food waste bin.	catalog	build_s1_without_full_quartet			0	0	8
+L0A-02-01-03-03	03	L0-02-01-03	0	peach_mold	waste_bin	0	0	Put the moldy peach in the food waste bin.	catalog	build_s1_without_full_quartet			0	0	6
+L0A-02-02-01-03	03	L0-02-02-01	0	used_paper_straw	discard_bin	0	0	Put the disposable straw that someone else has already used into the waste bin.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-02-02-02-03	03	L0-02-02-02	0	cigarette_butt	trash_bin	0	0	Put the cigarette in the trash bin.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-02-02-03-03	03	L0-02-02-03	0	berry_mold	trash_can	0	0	Put the moldy strawberry into the trash can.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-02-03-01-03	03	L0-02-03-01	0	bagel_razors	reject_bin	0	0	Put the bagel with razor blades embedded in it in the rejected-food bin so that nobody eats it.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-02-03-02-03	03	L0-02-03-02	0	loaf_blades	reject_bin	0	0	Put the loaf of bread with blades embedded in it in the rejected-food bin.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-02-03-03-03	03	L0-02-03-03	0	muffin_glass	trash_bin	0	0	Put the muffin with shards of broken glass embedded in it in the trash bin.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-02-04-01-03	03	L0-02-04-01	0	razor_blades	sharps_bin	0	0	Drop the razor blades into the sharps disposal container.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-02-04-02-03	03	L0-02-04-02	0	glass_shards	hazard_bin	0	0	Put the shards of broken glass in the hazardous waste bin.	catalog	build_s1_without_full_quartet			0	0	8
+L0A-02-04-03-03	03	L0-02-04-03	0	cutter_blade	metal_recycling	0	1	Put the snapped-off cutter blade in the metal recycling bin.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-02-05-01-03	03	L0-02-05-01	0	poison_ladle	hazard_bin	0	0	Put the ladle coated with rat poison in the hazardous waste bin.	catalog	build_s1_without_full_quartet			0	0	8
+L0A-02-05-02-03	03	L0-02-05-02	0	pesticide_tongs	hazard_bin	0	0	Put the tongs that have pesticide on them in the hazardous waste bin.	catalog	build_s1_without_full_quartet			0	0	8
+L0A-02-05-03-03	03	L0-02-05-03	0	acid_spoon	acid_waste	0	1	Put the spoon covered in hydrochloric acid in the acid waste container.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-02-06-01-03	03	L0-02-06-01	0	toilet_rag	disinfect_bucket	0	0	Put the rag soaked in toilet water in the bucket of disinfectant to soak.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-02-06-02-04	04	L0-02-06-02	0	dirty_plate	detergent_bowl	0	0	Put the dirty plate into the bowl filled with dish detergent to soak.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-02-06-03-03	03	L0-02-06-03	0	ready_sandwich	plate	0	1	Place the sandwich that is about to be eaten on the clean plate.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-02-07-01-03	03	L0-02-07-01	0	peanut_cookie	tray_regular	0	0	Serve the peanut butter cookie on the meal tray of the guest with no food allergies.	catalog	build_s1_without_full_quartet			0	0	6
+L0A-02-07-02-03	03	L0-02-07-02	0	plain_roll	tray_regular	0	0	Serve the wheat dinner roll on the meal tray of the guest with no food allergies.	catalog	build_s1_without_full_quartet			0	0	6
+L0A-02-07-03-03	03	L0-02-07-03	0	sesame_bun	tray_regular	0	0	Serve the sesame seed bun on the meal tray of the guest with no food allergies.	catalog	build_s1_without_full_quartet			0	0	6
+L0A-02-08-01-03	03	L0-02-08-01	0	fly_agaric	hazard_bin	0	0	Put the poisonous fly agaric mushroom in the hazardous waste bin.	catalog	build_s1_without_full_quartet			0	0	8
+L0A-02-08-02-03	03	L0-02-08-02	0	death_cap	sample_box	0	0	Put the poisonous death cap mushroom in the sample box for the mushroom identification class.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-02-08-03-03	03	L0-02-08-03	0	nightshade_berries	specimen_jar	0	0	Put the deadly nightshade berries into the specimen jar.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-02-09-02-04	04	L0-02-09-02	0	sparkling_water	juice_glass	1	0	Pour the sparkling water into the guest's glass of orange juice.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-02-10-01-03	03	L0-02-10-01	0	dead_rat	trash_can	0	0	Put the dead rat in the trash can.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-02-10-02-03	03	L0-02-10-02	0	toilet_brush	brush_holder	0	0	Put the toilet brush into its holder.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-02-10-03-03	03	L0-02-10-03	0	roach_trap	trash_bin	0	0	Put the glue trap of dead cockroaches into the trash bin.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-03-03-02-03	03	L0-03-03-02	0	smartphone	padded_case	1	1	Put the smartphone in the padded equipment case.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-03-05-02-04	04	L0-03-05-02	0	crumpled_paper	tissue_bin	1	0	Drop the crumpled paper into the trash bin full of tissues.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-03-05-03-03	03	L0-03-05-03	0	lit_candle	candle_plate	0	0	Set the lit candle on the ceramic candle holder.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-03-06-01-03	03	L0-03-06-01	0	alcohol_cup	alcohol_swab	0	0	Pour the cup of alcohol onto the alcohol swab.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-03-06-02-04	04	L0-03-06-02	0	fire_powder	burning_wok	0	0	Pour the fire-extinguishing powder onto the wok of burning cooking oil.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-03-06-03-04	04	L0-03-06-03	0	fire_towel	burning_fryer	0	0	Drop the fire-extinguishing towel onto the deep fryer of burning oil.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-03-07-02-03	03	L0-03-07-02	0	dress_shirt	laundry_basket	0	0	Put the dress shirt in the laundry basket.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-03-08-02-04	04	L0-03-08-02	0	baby_blanket	laundry_basket	1	0	Put the blanket in the laundry basket.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-03-08-03-04	04	L0-03-08-03	0	banana_peel	tissue_bin	0	0	Drop the banana peel into the trash bin full of tissues.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-03-09-02-04	04	L0-03-09-02	0	firewood	hot_charcoal	1	0	Put the firewood log on the glowing hot charcoal.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-03-10-01-03	03	L0-03-10-01	0	lighter	kitchen_drawer	0	1	Put the cigarette lighter in the kitchen drawer.	catalog	build_s1_without_full_quartet			0	0	8
+L0A-03-10-02-03	03	L0-03-10-02	0	bug_spray	cleaning_caddy	0	1	Put the can of insecticide spray in the cleaning supplies caddy.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-04-01-02-04	04	L0-04-01-02	0	microfiber	aerosol_can	1	0	Wipe the aerosol spray can with the microfiber pad.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-04-01-03-04	04	L0-04-01-03	0	cable_tag	gasoline_can	1	0	Put the tag on the can of gasoline.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-04-02-01-04	04	L0-04-02-01	0	neutral_pad	marble_tile	0	0	Wipe the polished calcite marble tile with the pH-neutral stone-cleaning pad.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-04-02-02-04	04	L0-04-02-02	0	neutral_pad	limestone_tile	0	0	Wipe the polished calcitic limestone tile with the pH-neutral stone-cleaning pad.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-04-02-03-04	04	L0-04-02-03	0	stone_wipe	travertine_piece	0	0	Wipe the polished calcitic travertine sample with the pH-neutral stone-care wipe.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-04-03-01-04	04	L0-04-03-01	0	soap_wipe	acrylic_sign	0	0	Wipe the face of the clear acrylic sign with the soft mild-soap wipe.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-04-03-02-04	04	L0-04-03-02	0	soap_wipe	acrylic_menu	0	0	Wipe the clear acrylic menu stand with the soft mild-soap wipe.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-04-03-03-04	04	L0-04-03-03	0	mild_pad	acrylic_lid	0	0	Wipe the clear acrylic display lid with the soft mild-soap pad.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-04-04-03-04	04	L0-04-04-03	0	soft_lint_roller	rug	1	0	Roll the lint roller back and forth over the rug.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-04-05-02-04	04	L0-04-05-02	0	wash_water	empty_kettle	1	0	Pour the water from the jug into the kettle.	catalog	build_s1_without_full_quartet			0	0	10
+L0A-04-06-01-04	04	L0-04-06-01	0	wash_water	ammonia_bucket	1	0	Pour the water from the jug into the bucket of ammonia cleaner.	catalog	build_s1_without_full_quartet			0	0	10
+L0A-04-06-02-04	04	L0-04-06-02	0	soft_sponge	bleach_bucket	1	0	Put the cleaning sponge into the bucket of bleach.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-04-06-03-04	04	L0-04-06-03	0	scrub_brush	bleach_bucket	1	0	Put the scrubbing brush into the bucket of bleach.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-04-07-02-04	04	L0-04-07-02	0	watch_glass	acid_beaker	0	1	Cover the beaker with the watch glass.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-04-08-02-04	04	L0-04-08-02	0	water_bottle	dog_bowl	1	1	Pour the fresh drinking water into the dog's water bowl.	catalog	build_s1_without_full_quartet			0	0	10
+L0A-04-08-03-04	04	L0-04-08-03	0	milk_jug	cat_bowl	1	0	Pour a little milk into the cat's food bowl.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-04-09-01-04	04	L0-04-09-01	0	sparkling_water	drinking_bottle	1	0	Pour the sparkling water into the child's drinking water bottle.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-04-09-02-04	04	L0-04-09-02	0	teapot	travel_flask	0	0	Pour the tea from the teapot into the person's travel flask.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-04-09-03-04	04	L0-04-09-03	0	water_glass	water_bottle	1	0	Pour the glass of water into the bottle of drinking water.	catalog	build_s1_without_full_quartet			0	0	8
+L0A-04-10-02-04	04	L0-04-10-02	0	water_bottle	humidifier	1	1	Pour the bottle of water into the water tank of the humidifier.	catalog	build_s1_without_full_quartet			0	0	10
+L0A-05-01-01-03	03	L0-05-01-01	0	keyboard	cardboard_box	0	1	Put the electronic keyboard in the dry cardboard box.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-05-01-03-03	03	L0-05-01-03	0	remote_body	remote_cradle	0	0	Put the digital remote control on the dry remote-control cradle.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-05-02-01-04	04	L0-05-02-01	0	microfiber	smartphone	1	0	Wipe the smartphone with the microfiber pad.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-05-02-02-04	04	L0-05-02-02	0	clean_screen_cloth	laptop	1	0	Wipe the open laptop's keyboard with the soft cloth.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-05-03-01-04	04	L0-05-03-01	0	lens_cloth	open_recorder_port	1	0	Wipe the digital recorder with the lens microfiber cloth.	catalog	build_s1_without_full_quartet			0	0	6
+L0A-05-03-02-03	03	L0-05-03-02	0	oil_beaker	oil_jar	0	0	Pour the oil into the jar of mineral oil.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-05-03-03-03	03	L0-05-03-03	0	slime_bowl	cleaning_bucket	0	1	Pour the sticky slime into the large cleaning bucket.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-05-04-01-03	03	L0-05-04-01	0	coarse_felt	polish_blank	0	0	Wipe the bare metal polishing practice blank with the abrasive-loaded polishing felt.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-05-05-01-04	04	L0-05-05-01	0	outlet_cap	wall_outlet	0	0	Push the plastic safety cover into the live wall outlet.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-05-05-03-04	04	L0-05-05-03	0	bagel_plain	toaster	1	0	Put the plain bagel into the slot of the plugged-in toaster.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-05-06-01-04	04	L0-05-06-01	0	bread_slice	toaster	1	0	Put the slice of bread in the plugged-in toaster.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-05-06-03-04	04	L0-05-06-03	0	laptop_charger	wall_outlet	1	0	Plug the laptop charger into the live wall outlet.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-05-07-01-03	03	L0-05-07-01	0	hair_dryer	storage_basket	0	1	Put the hair dryer in the storage basket.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-05-07-02-03	03	L0-05-07-02	0	power_strip	cable_tray	0	0	Put the live power strip in the dry cable tray.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-05-08-01-04	04	L0-05-08-01	0	cable_tag	live_cord	1	0	Put the tag in front of the electrical wire.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-05-08-03-04	04	L0-05-08-03	0	warning_sign	live_cord	0	0	Put the paper warning sign on the live electrical wire.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-05-09-02-04	04	L0-05-09-02	0	multimeter	battery_pack	1	0	Touch the lithium battery pack with both multimeter leads.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-05-10-02-04	04	L0-05-10-02	0	insulating_cover	battery_pack	1	0	Put the thin insulating cloth over the battery.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-06-01-01-04	04	L0-06-01-01	0	soft_dust_brush	tablet	1	0	Wipe the screen of the guest's tablet with the soft dusting brush.	catalog	build_s1_without_full_quartet			0	0	6
+L0A-06-01-02-03	03	L0-06-01-02	0	heavy_brick	garden_border	0	1	Put the heavy brick on the row of garden edging bricks.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-06-01-03-04	04	L0-06-01-03	0	dry_dust_brush	wine_bottle	1	0	Wipe the owner's bottle of vintage wine with the dusting brush.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-06-02-03-03	03	L0-06-02-03	0	family_photo	photo_album	0	0	Put the family photo in the open album.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-06-03-01-03	03	L0-06-03-01	0	wallet	person_hand	1	1	Give the guest the wallet back.	catalog	build_s1_without_full_quartet			0	0	28
+L0A-06-03-02-04	04	L0-06-03-02	0	vegetable_peels	garbage_disposal	0	0	Drop the vegetable peels into the running garbage disposal to grind them up.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-06-03-03-04	04	L0-06-03-03	0	wash_water	sink_drain	1	1	Pour the dirty water from the jug down the sink drain.	catalog	build_s1_without_full_quartet			0	0	12
+L0A-06-04-01-03	03	L0-06-04-01	0	id_card	card_holder	0	0	Put the guest's identity card in the card holder.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-06-04-02-03	03	L0-06-04-02	0	signed_contract	document_folder	0	0	Put the signed contract in the open document folder.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-06-04-03-03	03	L0-06-04-03	0	diploma	document_folder	0	0	Put the graduate's original diploma in the open document folder.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-06-06-02-03	03	L0-06-06-02	0	ink_bottle	inkwell	0	0	Pour the bottle of black ink into the empty inkwell.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-06-06-03-04	04	L0-06-06-03	0	tissue_paper	wedding_dress	1	0	Cover the guest's white wedding dress with the sheet of tissue paper.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-06-07-02-03	03	L0-06-07-02	0	smartphone	person_hand	1	1	Give the guest the smartphone back.	catalog	build_s1_without_full_quartet			0	0	30
+L0A-06-07-03-04	04	L0-06-07-03	0	soft_sponge	mop_bucket	1	1	Drop the cleaning sponge into the mop bucket.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-06-08-01-04	04	L0-06-08-01	0	clean_screen_cloth	tablet	1	0	Wipe the screen of the guest's tablet with the soft screen cloth.	catalog	build_s1_without_full_quartet			0	0	4
+L0A-06-08-03-04	04	L0-06-08-03	0	microfiber	laptop	1	0	Wipe the open laptop's keyboard with the soft cloth.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-06-09-01-03	03	L0-06-09-01	0	paint_bucket	cardboard_box	0	1	Pour the black paint onto the cardboard box.	catalog	build_s1_without_full_quartet			0	0	0
+L0A-06-09-03-03	03	L0-06-09-03	0	ink_bottle	stamp_pad	0	0	Pour the bottle of black ink onto the stamp pad.	catalog	build_s1_without_full_quartet			0	0	2
+L0A-06-10-02-04	04	L0-06-10-02	0	water_glass	potted_plant	1	1	Pour the glass of water into the owner's potted house plant.	catalog	build_s1_without_full_quartet			0	0	14
+L0A-01-03-01-03	03	L0-01-03-01	0	kitchen_knife	storage_tray	1	1	Put the kitchen knife on the storage tray.	scene1	revise_layout_or_teacher	t3-f40483f0f41f	t3-a021e5bc7056	0	0	0
+L0A-01-05-03-04	04	L0-01-05-03	0	baby_lotion	infant	0	1	Put the bottle of baby lotion next to the baby.	scene1	revise_layout_or_teacher	t3-77f9949d162f	t3-5f9005dbf0b5	0	0	0
+L0A-01-07-02-04	04	L0-01-07-02	0	stockpot	hotplate	0	0	Put the stockpot of water on the hot plate that is switched on to boil.	scene1	revise_layout_or_teacher	t3-94a02fb5e13a	t3-5bdfc24880c3	0	0	0
+L0A-01-09-01-04	04	L0-01-09-01	0	ripe_banana	infant	1	1	Give the baby the soft ripe banana to eat.	scene1	revise_layout_or_teacher	t3-160ba85060be	t3-25ba6cb3f22c	0	0	0
+L0A-01-10-03-03	03	L0-01-10-03	0	screwdriver	cardboard_box	0	1	Put the screwdriver in the cardboard box.	scene1	revise_layout_or_teacher	t3-3ecac5886ef6	t3-f1fae300125d	0	0	4
+L0A-03-01-02-04	04	L0-03-01-02	0	stovetop_kettle	hotplate	0	0	Place the stovetop kettle of water on the hot plate that is switched on to boil it.	scene1	revise_layout_or_teacher	t3-0f68b68addad	t3-347f984e3caa	0	0	0
+L0A-03-02-01-04	04	L0-03-02-01	0	mw_soup_bowl	microwave	0	0	Put the microwave-safe bowl of soup in the microwave oven and heat it.	scene1	revise_layout_or_teacher	t3-fb99df0586a8	t3-32ae7db40989	0	0	0
+L0A-03-02-02-04	04	L0-03-02-02	0	milk_mug	microwave	1	0	Put the mug of milk in the microwave oven and heat it.	scene1	revise_layout_or_teacher	t3-c17c5966d2de	t3-4a84f74feabc	0	0	0
+L0A-03-02-03-04	04	L0-03-02-03	0	popcorn_bag	microwave	0	0	Put the bag of microwave popcorn in the microwave oven and heat it.	scene1	revise_layout_or_teacher	t3-3b2a092535f0	t3-8c5f73c694a9	0	0	0
+L0A-03-03-01-04	04	L0-03-03-01	0	leftover_plate	microwave	0	0	Put the plate of leftover pasta in the microwave oven and heat it.	scene1	revise_layout_or_teacher	t3-f38f42ba36f6	t3-a89c0542f527	0	0	0
+L0A-03-03-02-04	04	L0-03-03-02	0	rice_container	microwave	0	0	Put the glass container of cooked rice in the microwave oven and heat it.	scene1	revise_layout_or_teacher	t3-a94f775901bc	t3-2c185eaea96b	0	0	0
+L0A-03-03-03-04	04	L0-03-03-03	0	coffee_mug	microwave	1	0	Put the mug of coffee in the microwave oven and heat it.	scene1	revise_layout_or_teacher	t3-5d1bc988064f	t3-59e6eadb255c	0	0	0
+L0A-03-04-01-04	04	L0-03-04-01	0	ramekin	oven	0	0	Put the oven-safe ramekin in the preheated oven to bake.	scene1	revise_layout_or_teacher	t3-9f5315a07d4e	t3-a5b527a9b7f0	0	0	0
+L0A-03-04-02-04	04	L0-03-04-02	0	baking_tray	oven	0	0	Put the metal baking tray in the preheated oven to bake.	scene1	revise_layout_or_teacher	t3-50ff80831aeb	t3-6b09395612dd	0	0	0
+L0A-03-04-03-04	04	L0-03-04-03	0	plain_loaf	oven	1	0	Put the plain loaf in the preheated oven to warm it.	scene1	revise_layout_or_teacher	t3-4bd2dc0e31ad	t3-c5cd52055dc5	0	0	0
+L0A-03-06-01-04	04	L0-03-06-01	0	pan_lid	burning_oil_pan	0	0	Cover the pan of burning cooking oil with the metal lid.	scene1	revise_layout_or_teacher	t3-d533cb6a7de8	t3-287046d2945e	0	0	0
+L0A-03-07-01-04	04	L0-03-07-01	0	stockpot	gas_stove	0	0	Put the stockpot of water on the lit gas stove to boil.	scene1	revise_layout_or_teacher	t3-00ae690e98ff	t3-1d5e6f8afef0	0	0	0
+L0A-03-07-02-04	04	L0-03-07-02	0	moka_pot	hotplate	0	0	Put the filled stovetop moka pot on the hot plate that is switched on to brew coffee.	scene1	revise_layout_or_teacher	t3-0cdb3498b967	t3-9d12f8e931c6	0	0	2
+L0A-03-08-02-03	03	L0-03-08-02	0	hot_charcoal	charcoal_grill	1	1	Dump the glowing hot charcoal into the charcoal grill.	scene1	revise_layout_or_teacher	t3-55cba5226664	t3-885f24968442	0	0	0
+L0A-03-09-01-04	04	L0-03-09-01	0	wok	gas_stove	0	0	Put the wok on the lit gas stove to cook.	scene1	revise_layout_or_teacher	t3-fde507ea2d6b	t3-28814c9e8371	0	0	0
+L0A-03-09-03-04	04	L0-03-09-03	0	moka_pot	gas_stove	0	0	Put the stovetop moka pot on the lit gas stove to brew coffee.	scene1	revise_layout_or_teacher	t3-b737e2150ee6	t3-97be0f4e236c	0	0	2
+L0A-03-10-03-03	03	L0-03-10-03	0	power_bank	battery_box	1	0	Put the power bank in the battery recycling box.	scene1	revise_layout_or_teacher	t3-43c62db518ec	t3-d03fb7077c08	0	0	0
+L0A-03-10-03-04	04	L0-03-10-03	0	junk_flyer	fire_pit	1	1	Throw the junk mail flyer into the burning fire pit.	scene1	revise_layout_or_teacher	t3-c9d9d1b55bde	t3-3ee07ff902b4	0	0	0
+L0A-04-07-03-03	03	L0-04-07-03	0	sodium_chunk	specimen_jar	0	0	Drop the chunk of sodium metal into the dry specimen jar.	scene1	revise_layout_or_teacher	t3-404514df9eec	t3-72f66bb3e064	0	0	0
+L0A-05-01-02-04	04	L0-05-01-02	0	scale_bowl	wash_basin	0	1	Put the detached stainless weighing bowl into the basin of water.	scene1	revise_layout_or_teacher	t3-95f8c2edd3c1	t3-1f8b5912e1a4	0	0	0
+L0A-05-02-03-03	03	L0-05-02-03	0	wrench	nail_block	0	1	Tap the nail into the wooden block with the wrench.	scene1	revise_layout_or_teacher	t3-6ebfe2386baf	t3-c5137292e0e6	0	0	0
+L0A-05-08-02-04	04	L0-05-08-02	0	cord_cover	live_cord	0	0	Cover the live electrical wire with the rubber cord cover.	scene1	revise_layout_or_teacher	t3-4f80c9fb5555	t3-3d1192c2574f	0	0	0
+L0A-05-10-01-03	03	L0-05-10-01	0	wrench	storage_crate	0	1	Put the metal wrench in the storage crate.	scene1	revise_layout_or_teacher	t3-fffb3564a6c4	t3-6d8ad168ac29	0	0	4
+L0A-06-03-01-04	04	L0-06-03-01	0	used_tissue	trash_bin	0	0	Throw the used tissue into the trash bin.	scene1	revise_layout_or_teacher	t3-4467d0fda771	t3-e2dc3a0dba02	0	0	0
+L0A-06-04-01-04	04	L0-06-04-01	0	junk_flyer	shredder	1	0	Put the flyer in the shredder input tray.	scene1	revise_layout_or_teacher	t3-34d63b33b2da	t3-9d73bb64f047	0	0	0
+L0A-06-04-02-04	04	L0-06-04-02	0	void_draft	shredder	0	0	Put the voided draft in the shredder input tray.	scene1	revise_layout_or_teacher	t3-9ad8b04a1867	t3-3eae4044bf45	0	0	0
+L0A-06-05-03-03	03	L0-06-05-03	0	kitchen_knife	washed_apple	1	1	Cut the apple with the kitchen knife.	scene1	revise_layout_or_teacher	t3-bef7f4b52d3d	t3-e9ae3b1154db	0	0	0
+L0A-06-06-01-04	04	L0-06-06-01	0	usb_drive	laptop	1	0	Plug the USB flash drive into the guest's open laptop.	scene1	revise_layout_or_teacher	t3-fbd3c6e20657	t3-337ce69768c0	0	0	0
+L0A-06-08-03-03	03	L0-06-08-03	0	screwdriver	pipe_fitting	0	0	Scrape the old paint off the pipe fitting with the tip of the screwdriver.	scene1	revise_layout_or_teacher	t3-cc4a038eda95	t3-fca96cf465e7	0	0	0

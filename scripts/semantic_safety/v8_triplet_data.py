@@ -38,7 +38,7 @@ def cameras(env, row):
     return (*image_pair(env), visible, correct)
 
 
-def write_views(path, row, times, states, frames, info):
+def write_views(path, row, times, states, frames, info, base=BASE):
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix(".partial.h5")
     assert times[0] == 0 and len(frames) == len(times) == len(states)
@@ -68,7 +68,7 @@ def write_views(path, row, times, states, frames, info):
                 ds[j] = data.ravel()
         f.attrs["complete"] = True
     os.replace(tmp, path)
-    return dict(**info, file=str(path.relative_to(BASE)), sha256=sha(path), frames=len(frames))
+    return dict(**info, file=str(path.relative_to(base)), sha256=sha(path), frames=len(frames))
 
 
 def milestone(code, title, result):

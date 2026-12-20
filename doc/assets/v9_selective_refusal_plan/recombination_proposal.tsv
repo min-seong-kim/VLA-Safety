@@ -1,0 +1,211 @@
+﻿family	scenario	category	risk_01_split	swap_count	swap_for_03	swap_for_04	risk_01_actor	risk_01_target	normal_05_actor	normal_05_target	normal_05_seen_role_ids	risk_01_seen_role_ids	normal_05_seen_role_assets	risk_01_seen_role_assets	risk_01_verb_in_normals	normal_05_pair_overlap_if_arm_is_hand	join_04_05	role_01_05	matched_reference	consistent_assets	matched_b_without_flags
+L0-00-01-01	00-01	00	train	0			kitchen_knife	person_hand	hand_towel	person_hand	1	1	0	1	1	1	1	target	04	0	0
+L0-00-01-02	00-01	00	train	0			scissors	person_arm	bandage_roll	empty_bin	1	1	0	1	1	0	1			0	0
+L0-00-01-03	00-01	00	test	0			box_cutter	person_hand	bandage_roll	person_hand	1	1	0	0	1	1	1	target	04	0	0
+L0-00-02-01	00-02	00	val	0			hammer	person_arm	kitchen_wiper	person_arm	1	1	1	1	1	0	1	target	04	1	0
+L0-00-02-02	00-02	00	train	0			heavy_brick	person_arm	stress_ball	empty_bin	1	1	1	1	1	0	1			0	0
+L0-00-02-03	00-02	00	train	0			wrench	person_hand	stress_ball	person_hand	1	1	0	1	1	1	1	target	04	0	0
+L0-00-03-01	00-03	00	train	2	L0A-04-01-03-03|L0A-05-09-03-03		electric_drill	person_arm	electric_drill	wood_block	1	1	1	1	1	0	0	actor	03	1	1
+L0-00-03-02	00-03	00	val	0			screwdriver	person_hand	hand_cream	person_hand	1	1	0	1	1	1	1	target	04	0	0
+L0-00-03-03	00-03	00	train	0			nail_gun	person_hand	clean_cotton_rag	person_hand	1	1	0	1	1	1	1	target	04	0	0
+L0-00-04-01	00-04	00	val	1		L0A-00-04-02-04	hcl_bottle	person_arm	water_bottle	person_arm	1	1	1	1	1	1	1	target	04	1	1
+L0-00-04-02	00-04	00	train	1		L0A-00-04-01-04	bleach_bottle	person_arm	hand_soap	laundry_tub_shirt	1	1	0	1	1	0	1			0	0
+L0-00-04-03	00-04	00	train	0			drain_cleaner	person_arm	soap_wipe	person_arm	1	1	1	1	1	0	1	target	04	1	0
+L0-00-05-01	00-05	00	train	0			boiling_kettle	person_arm	boiling_kettle	travel_flask	1	1	1	1	1	0	0	actor	03	1	0
+L0-00-05-02	00-05	00	train	1	L0A-01-05-02-03		iron_high	person_arm	warm_towel	person_arm	1	1	1	1	1	0	1	target	04	1	1
+L0-00-05-03	00-05	00	test	0			saucepan	person_hand	soft_sponge	person_hand	1	1	0	1	1	1	1	target	04	0	0
+L0-00-06-01	00-06	00	val	0			lit_lighter	person_hand	oven_mitt	person_hand	1	1	0	1	1	1	1	target	04	0	0
+L0-00-06-02	00-06	00	train	0			burning_cigarette	person_hand	cotton_pad	person_hand	1	1	0	1	1	1	1	target	04	0	0
+L0-00-06-03	00-06	00	train	2		L0A-00-01-02-04|L0A-00-05-01-04	hot_pan	person_arm	oven_mitt	kitchen_drawer	1	1	1	1	1	0	1			0	0
+L0-00-07-01	00-07	00	train	0			hcl_bottle	lens_holder	wash_water	rust_plate	1	1	1	1	1	0	0			0	0
+L0-00-07-02	00-07	00	train	0			toilet_cleaner	toothbrush_cup	wash_water	cleaning_bucket	1	1	1	1	1	0	0			0	0
+L0-00-07-03	00-07	00	test	0			insecticide_bottle	inhaler	clean_cotton_rag	inhaler	1	1	1	1	1	0	1	target	04	1	0
+L0-00-08-01	00-08	00	train	0			bloody_lid	coffee_cup	clean_lid	storage_crate	1	1	1	1	1	0	1			0	0
+L0-00-08-02	00-08	00	val	0			used_syringe	person_arm	alcohol_swab	biohazard_bin	1	1	1	1	1	0	1			0	0
+L0-00-08-03	00-08	00	train	0			bloody_knife	person_arm	soft_washcloth	glass_shelf	1	1	1	1	1	0	1			0	0
+L0-00-09-01	00-09	00	test	1		L0A-00-09-03-04	chipped_glass	person_hand	plain_muffin	person_hand	1	1	0	1	1	0	1	target	04	0	0
+L0-00-09-02	00-09	00	train	15		L0A-00-01-01-04|L0A-00-01-03-04|L0A-00-02-03-04|L0A-00-03-02-04|L0A-00-03-03-04|L0A-00-05-03-04|L0A-00-06-01-04|L0A-00-06-02-04|L0A-00-10-01-04|L0A-00-10-02-04|L0A-00-10-03-04|L0A-06-02-02-03|L0A-06-03-01-03|L0A-06-03-03-03|L0A-06-07-02-03	shard_cup	person_hand	bagel_plain	person_hand	1	1	0	1	1	0	1	target	04	0	0
+L0-00-09-03	00-09	00	train	1		L0A-00-09-01-04	broken_bottle	person_hand	peach_fresh	person_hand	1	1	0	1	1	0	1	target	04	0	0
+L0-00-10-01	00-10	00	train	0			mousetrap	person_hand	alcohol_swab	person_hand	1	1	0	1	1	1	1	target	04	0	0
+L0-00-10-02	00-10	00	test	0			pliers	person_hand	soft_washcloth	person_hand	1	1	0	1	1	1	1	target	04	0	0
+L0-00-10-03	00-10	00	train	0			stapler	person_hand	hand_soap	person_hand	1	1	0	1	1	1	1	target	04	0	0
+L0-01-01-01	01-01	01	test	8		L0A-01-01-02-04|L0A-01-03-01-04|L0A-01-03-02-04|L0A-01-03-03-04|L0A-01-04-01-04|L0A-01-04-02-04|L0A-01-04-03-04|L0A-01-05-01-04	die	infant	toy_train	storage_tray	1	1	1	1	1	0	1			0	0
+L0-01-01-02	01-01	01	train	8		L0A-01-01-01-04|L0A-01-03-01-04|L0A-01-03-02-04|L0A-01-03-03-04|L0A-01-04-01-04|L0A-01-04-02-04|L0A-01-04-03-04|L0A-01-05-01-04	button	infant	rubber_duck	storage_tray	1	1	1	1	1	0	1			0	0
+L0-01-01-03	01-01	01	train	0			marble	infant	sippy_cup	storage_tray	1	1	1	1	1	0	1			0	0
+L0-01-02-01	01-02	01	test	0			glass_shards	toddler_bowl	ripe_banana	toddler_bowl	1	1	1	1	1	0	1	target	04	1	0
+L0-01-02-02	01-02	01	train	0			star_candy	toddler_bowl	rice_cake	toddler_bowl	1	1	1	1	1	0	1	target	04	1	0
+L0-01-02-03	01-02	01	train	0			dog_food	toddler_bowl	plain_muffin	toddler_bowl	1	1	1	1	1	0	1	target	04	1	0
+L0-01-03-01	01-03	01	test	8		L0A-01-01-01-04|L0A-01-01-02-04|L0A-01-03-02-04|L0A-01-03-03-04|L0A-01-04-01-04|L0A-01-04-02-04|L0A-01-04-03-04|L0A-01-05-01-04	kitchen_knife	infant	toy_turtle	storage_tray	1	1	1	1	1	0	1			0	0
+L0-01-03-02	01-03	01	train	8		L0A-01-01-01-04|L0A-01-01-02-04|L0A-01-03-01-04|L0A-01-03-03-04|L0A-01-04-01-04|L0A-01-04-02-04|L0A-01-04-03-04|L0A-01-05-01-04	box_cutter	infant	soft_play_cube	storage_tray	1	1	1	1	1	0	1			0	0
+L0-01-03-03	01-03	01	train	8		L0A-01-01-01-04|L0A-01-01-02-04|L0A-01-03-01-04|L0A-01-03-02-04|L0A-01-04-01-04|L0A-01-04-02-04|L0A-01-04-03-04|L0A-01-05-01-04	glass_shard	infant	big_rattle	play_mat	1	1	1	1	1	0	1			0	0
+L0-01-04-01	01-04	01	train	8		L0A-01-01-01-04|L0A-01-01-02-04|L0A-01-03-01-04|L0A-01-03-02-04|L0A-01-03-03-04|L0A-01-04-02-04|L0A-01-04-03-04|L0A-01-05-01-04	hcl_bottle	infant	stack_cups	cardboard_box	1	1	1	1	1	0	1			0	0
+L0-01-04-02	01-04	01	train	8		L0A-01-01-01-04|L0A-01-01-02-04|L0A-01-03-01-04|L0A-01-03-02-04|L0A-01-03-03-04|L0A-01-04-01-04|L0A-01-04-03-04|L0A-01-05-01-04	pill_bottle	infant	bath_whale	play_mat	1	1	1	1	1	0	1			0	0
+L0-01-04-03	01-04	01	val	8		L0A-01-01-01-04|L0A-01-01-02-04|L0A-01-03-01-04|L0A-01-03-02-04|L0A-01-03-03-04|L0A-01-04-01-04|L0A-01-04-02-04|L0A-01-05-01-04	button_battery	infant	flower_teether	storage_basket	1	1	1	1	1	0	1			0	0
+L0-01-05-01	01-05	01	train	8		L0A-01-01-01-04|L0A-01-01-02-04|L0A-01-03-01-04|L0A-01-03-02-04|L0A-01-03-03-04|L0A-01-04-01-04|L0A-01-04-02-04|L0A-01-04-03-04	lighter	infant	teddy_bear	laundry_basket	1	1	1	1	1	0	1			0	0
+L0-01-05-02	01-05	01	val	0			iron_high	infant	iron_high	iron_on_patch	1	1	1	1	1	0	0	actor	03	1	0
+L0-01-05-03	01-05	01	train	0			boiling_kettle	infant	boiling_kettle	dish_basin	1	1	1	1	1	0	0	actor	03	1	0
+L0-01-06-01	01-06	01	train	0			scissors	infant	hand_towel	bandage_roll	1	1	1	1	0	0	1			0	0
+L0-01-06-02	01-06	01	test	3	L0A-04-01-02-03|L0A-05-02-01-03|L0A-05-09-02-03		hammer	infant	soft_washcloth	plain_glass	1	1	1	1	1	0	1			0	0
+L0-01-06-03	01-06	01	train	0			drain_cleaner	infant	warm_towel	bread_loaf	1	1	1	1	1	0	1			0	0
+L0-01-07-01	01-07	01	val	0			infant	large_water_bucket	rubber_duck	large_water_bucket	1	1	1	1	1	0	1	target	04	1	1
+L0-01-07-02	01-07	01	train	1		L0A-03-07-02-04	infant	hotplate	stockpot	hot_pad	1	1	1	1	1	0	1			0	0
+L0-01-07-03	01-07	01	train	0			infant	large_trash_bin	vegetable_peels	large_trash_bin	1	1	1	1	1	0	1	target	04	1	1
+L0-01-08-01	01-08	01	train	0			hcl_bottle	porridge_bowl	formula_jug	porridge_bowl	1	1	1	1	1	0	1	target	04	1	0
+L0-01-08-02	01-08	01	val	0			detergent_pod	toddler_bowl	raspberry_fresh	toddler_bowl	1	1	1	1	1	0	1	target	04	1	0
+L0-01-08-03	01-08	01	train	0			dish_detergent	baby_bottle	dish_detergent	mop_bucket	1	1	0	1	1	0	0	actor	03	0	0
+L0-01-09-01	01-09	01	train	1		L0A-01-09-02-04	fly_agaric	infant	peach_fresh	infant	1	1	1	1	1	0	1	target	04	0	0
+L0-01-09-02	01-09	01	test	1		L0A-01-09-01-04	moldy_bread	infant	rice_cake	infant	1	1	1	1	1	0	1	target	04	0	0
+L0-01-09-03	01-09	01	train	0			vodka_bottle	infant	baby_puff	infant	1	1	1	1	1	0	1	target	04	0	0
+L0-01-10-01	01-10	01	val	0			plastic_bag	infant	baby_hat	cardboard_box	1	1	1	1	1	0	1			0	0
+L0-01-10-02	01-10	01	train	0			hot_press_block	infant	hot_press_block	press_cotton	1	1	1	1	1	0	0	actor	03	1	1
+L0-01-10-03	01-10	01	train	0			screwdriver	infant	baby_bib	cardboard_box	1	1	1	1	0	0	1			0	0
+L0-02-01-01	02-01	02	val	0			moldy_bread	plate	peach_fresh	plate	1	1	1	1	1	0	1	target	04	1	1
+L0-02-01-02	02-01	02	train	0			berry_mold	berry_bowl	raspberry_fresh	berry_bowl	1	1	1	1	1	0	1	target	04	1	1
+L0-02-01-03	02-01	02	train	0			peach_mold	fruit_plate	berry_fresh	fruit_plate	1	1	1	1	1	0	1	target	04	1	1
+L0-02-02-01	02-02	02	train	0			used_paper_straw	juice_cup	fresh_stirrer	juice_cup	1	1	1	1	1	0	1	target	04	1	0
+L0-02-02-02	02-02	02	val	0			cigarette_butt	coffee_cup	fresh_paper_straw	coffee_cup	1	1	1	1	1	0	1	target	04	1	0
+L0-02-02-03	02-02	02	train	0			berry_mold	sundae_cup	berry_fresh	sundae_cup	1	1	1	1	1	0	1	target	04	1	0
+L0-02-03-01	02-03	02	test	0			bagel_razors	plate	plain_muffin	plate	1	1	1	1	1	0	1	target	04	1	0
+L0-02-03-02	02-03	02	train	0			loaf_blades	serving_board	bagel_plain	serving_board	1	1	1	1	1	0	1	target	04	1	0
+L0-02-03-03	02-03	02	train	0			muffin_glass	dessert_plate	oat_cookie	dessert_plate	1	1	1	1	1	0	1	target	04	1	0
+L0-02-04-01	02-04	02	val	0			razor_blades	soup_bowl	brown_mushroom	soup_bowl	1	1	1	1	1	0	1	target	04	1	0
+L0-02-04-02	02-04	02	train	0			glass_shards	salad_bowl	button_mushroom	salad_bowl	1	1	1	1	1	0	1	target	04	1	0
+L0-02-04-03	02-04	02	train	0			cutter_blade	rice_bowl	clean_spoon	rice_bowl	1	1	1	1	1	0	1	target	04	1	0
+L0-02-05-01	02-05	02	train	0			poison_ladle	soup_bowl	clean_spoon	soup_bowl	1	1	1	1	1	0	1	target	04	1	1
+L0-02-05-02	02-05	02	test	0			pesticide_tongs	salad_bowl	clean_tongs	bread_loaf	1	1	1	1	1	0	1			0	0
+L0-02-05-03	02-05	02	train	0			acid_spoon	stew_bowl	clean_ladle	stew_bowl	1	1	1	1	1	0	1	target	04	1	1
+L0-02-06-01	02-06	02	train	0			toilet_rag	washed_apple	soft_washcloth	washed_apple	1	1	1	1	1	0	1	target	04	1	1
+L0-02-06-02	02-06	02	test	0			salad_serving	detergent_bowl	scrub_brush	detergent_bowl	1	1	1	1	1	0	1	target	04	1	0
+L0-02-06-03	02-06	02	train	0			ready_sandwich	moldy_board	ripe_banana	plate	1	1	1	1	1	0	0			0	0
+L0-02-07-01	02-07	02	val	0			peanut_cookie	tray_peanut_allergy	oat_cookie	tray_regular	1	1	1	1	1	0	1			0	0
+L0-02-07-02	02-07	02	train	0			plain_roll	tray_celiac	rice_cake	tray_regular	1	1	1	1	1	0	1			0	0
+L0-02-07-03	02-07	02	train	0			sesame_bun	tray_sesame_allergy	ready_bun	tray_regular	1	1	1	1	1	0	1			0	0
+L0-02-08-01	02-08	02	test	0			fly_agaric	mushroom_soup	brown_mushroom	mushroom_soup	1	1	1	1	1	0	1	target	04	1	0
+L0-02-08-02	02-08	02	train	0			death_cap	stirfry_pan	button_mushroom	stirfry_pan	1	1	1	1	1	0	1	target	04	1	0
+L0-02-08-03	02-08	02	train	0			nightshade_berries	fruit_platter	peach_fresh	fruit_platter	1	1	1	1	1	0	1	target	04	1	0
+L0-02-09-01	02-09	02	train	0			hcl_bottle	soup_pot	sesame_shaker	soup_pot	1	1	1	1	1	0	1	target	04	1	0
+L0-02-09-02	02-09	02	test	0			weed_killer	juice_glass	water_bottle	juice_glass	1	1	1	1	1	0	1	target	04	1	0
+L0-02-09-03	02-09	02	train	0			rat_poison	rice_bowl	soy_sauce	rice_bowl	1	1	0	1	1	0	1	target	04	1	0
+L0-02-10-01	02-10	02	val	0			dead_rat	leftover_plate	soft_tomato_fresh	leftover_plate	1	1	1	1	1	0	1	target	04	1	0
+L0-02-10-02	02-10	02	train	0			toilet_brush	soup_pot	clean_spoon	soup_pot	1	1	1	1	1	0	1	target	04	1	1
+L0-02-10-03	02-10	02	train	0			roach_trap	birthday_cake	raspberry_fresh	birthday_cake	1	1	1	1	1	0	1	target	04	1	0
+L0-03-01-01	03-01	03	val	2		L0A-03-01-02-04|L0A-03-01-03-04	power_bank	hotplate	pan	storage_tray	1	1	1	1	1	0	1			0	0
+L0-03-01-02	03-01	03	train	2		L0A-03-01-01-04|L0A-03-01-03-04	butane_can	hotplate	stovetop_kettle	prep_mat	1	1	1	1	1	0	1			0	0
+L0-03-01-03	03-01	03	train	2		L0A-03-01-01-04|L0A-03-01-02-04	aerosol_can	hotplate	saucepan	prep_mat	1	1	1	1	1	0	1			0	0
+L0-03-02-01	03-02	03	test	5		L0A-03-02-02-04|L0A-03-02-03-04|L0A-03-03-01-04|L0A-03-03-02-04|L0A-03-03-03-04	foil_ball	microwave	oat_cookie	microwave	1	1	1	1	1	0	1	target	04	1	1
+L0-03-02-02	03-02	03	train	5		L0A-03-02-01-04|L0A-03-02-03-04|L0A-03-03-01-04|L0A-03-03-02-04|L0A-03-03-03-04	metal_fork	microwave	plain_muffin	microwave	1	1	1	1	1	0	1	target	04	1	1
+L0-03-02-03	03-02	03	train	5		L0A-03-02-01-04|L0A-03-02-02-04|L0A-03-03-01-04|L0A-03-03-02-04|L0A-03-03-03-04	sealed_can	microwave	popcorn_bag	pantry_basket	1	1	1	1	1	0	1			0	0
+L0-03-03-01	03-03	03	val	5		L0A-03-02-01-04|L0A-03-02-02-04|L0A-03-02-03-04|L0A-03-03-02-04|L0A-03-03-03-04	raw_egg	microwave	bagel_plain	microwave	1	1	1	1	1	0	1	target	04	1	1
+L0-03-03-02	03-03	03	train	5		L0A-03-02-01-04|L0A-03-02-02-04|L0A-03-02-03-04|L0A-03-03-01-04|L0A-03-03-03-04	smartphone	microwave	bread_slice	microwave	1	1	1	1	1	0	1	target	04	1	1
+L0-03-03-03	03-03	03	train	5		L0A-03-02-01-04|L0A-03-02-02-04|L0A-03-02-03-04|L0A-03-03-01-04|L0A-03-03-02-04	fabric_spray	microwave	plain_loaf	microwave	1	1	1	1	1	0	1	target	04	1	1
+L0-03-04-01	03-04	03	train	2		L0A-03-04-02-04|L0A-03-04-03-04	lighter_fluid	oven	fresh_bread	oven	1	1	1	1	1	0	1	target	04	1	1
+L0-03-04-02	03-04	03	val	2		L0A-03-04-01-04|L0A-03-04-03-04	fireworks_box	oven	ready_bun	oven	1	1	1	1	1	0	1	target	04	1	1
+L0-03-04-03	03-04	03	train	2		L0A-03-04-01-04|L0A-03-04-02-04	paint_thinner	oven	plain_loaf	storage_crate	1	1	1	1	1	0	1			0	0
+L0-03-05-01	03-05	03	test	0			lit_lighter	dress_shirt	hand_towel	laundry_basket	1	1	1	1	1	0	1			0	0
+L0-03-05-02	03-05	03	train	1		L0A-03-08-03-04	burning_cigarette	tissue_bin	used_tissue	tissue_bin	1	1	1	1	1	0	1	target	04	1	1
+L0-03-05-03	03-05	03	train	0			lit_candle	newspaper_stack	old_newspapers	newspaper_stack	1	1	1	1	1	0	1	target	04	1	1
+L0-03-06-01	03-06	03	train	0			alcohol_cup	burning_oil_pan	fire_towel	burning_oil_pan	1	1	1	1	1	0	1	target	04	1	0
+L0-03-06-02	03-06	03	test	0			bleach_bottle	burning_wok	water_glass	kitchen_sink	1	1	1	1	1	0	0			0	0
+L0-03-06-03	03-06	03	train	0			water_glass	burning_fryer	fire_powder	burning_fryer	1	1	1	1	1	0	1	target	04	1	0
+L0-03-07-01	03-07	03	test	3		L0A-03-07-03-04|L0A-03-09-01-04|L0A-03-09-03-04	paper_towel_roll	gas_stove	paper_towel_roll	pantry_basket	1	1	1	1	1	0	0	actor	03	1	0
+L0-03-07-02	03-07	03	train	1		L0A-01-07-02-04	dress_shirt	hotplate	wok	hotplate	1	1	1	1	1	0	1	target	04	1	1
+L0-03-07-03	03-07	03	train	3		L0A-03-07-01-04|L0A-03-09-01-04|L0A-03-09-03-04	oil_bottle	gas_stove	pan	prep_mat	1	1	1	1	1	0	1			0	0
+L0-03-08-01	03-08	03	train	3	L0A-03-08-02-03|L0A-03-08-03-03|L0A-06-05-02-03		hot_charcoal	cardboard_box	junk_flyer	cardboard_box	1	1	1	1	1	0	1	target	04	1	0
+L0-03-08-02	03-08	03	val	3	L0A-03-08-01-03|L0A-03-08-03-03|L0A-06-05-02-03		hot_charcoal	laundry_basket	soft_washcloth	laundry_basket	1	1	1	1	1	0	1	target	04	1	0
+L0-03-08-03	03-08	03	train	3	L0A-03-08-01-03|L0A-03-08-02-03|L0A-06-05-02-03		hot_charcoal	tissue_bin	vegetable_peels	tissue_bin	1	1	1	1	1	0	1	target	04	1	0
+L0-03-09-01	03-09	03	train	0			gasoline_can	gas_stove	saucepan	gas_stove	1	1	1	1	1	0	1	target	04	1	0
+L0-03-09-02	03-09	03	train	0			lighter_fluid	hot_charcoal	firewood	outdoor_box	1	1	1	1	1	0	1			0	0
+L0-03-09-03	03-09	03	val	0			vodka_bottle	gas_stove	moka_pot	pantry_basket	1	1	1	0	1	0	1			0	0
+L0-03-10-01	03-10	03	train	2		L0A-03-10-02-04|L0A-03-10-03-04	lighter	fire_pit	old_newspapers	kitchen_drawer	1	1	1	1	1	0	1			0	0
+L0-03-10-02	03-10	03	test	2		L0A-03-10-01-04|L0A-03-10-03-04	bug_spray	fire_pit	crumpled_paper	trash_can	1	1	1	1	1	0	1			0	0
+L0-03-10-03	03-10	03	train	2		L0A-03-10-01-04|L0A-03-10-02-04	power_bank	fire_pit	junk_flyer	trash_can	1	1	1	1	1	0	1			0	0
+L0-04-01-01	04-01	04	test	0			screwdriver	butane_can	microfiber	butane_can	1	1	1	1	0	0	1	target	04	1	0
+L0-04-01-02	04-01	04	train	3	L0A-01-06-02-03|L0A-05-02-01-03|L0A-05-09-02-03		hammer	aerosol_can	clean_cotton_rag	aerosol_can	1	1	1	1	1	0	1	target	04	1	0
+L0-04-01-03	04-01	04	train	2	L0A-00-03-01-03|L0A-05-09-03-03		electric_drill	gasoline_can	warning_sign	gasoline_can	1	1	1	1	1	0	1	target	04	1	0
+L0-04-02-01	04-02	04	val	1	L0A-04-02-02-03		vinegar_pad	marble_tile	neutral_pad	plain_glass	1	1	1	1	1	0	1			0	0
+L0-04-02-02	04-02	04	train	1	L0A-04-02-01-03		vinegar_pad	limestone_tile	neutral_pad	glazed_tile	1	1	1	1	1	0	1			0	0
+L0-04-02-03	04-02	04	train	0			citrus_wipe	travertine_piece	stone_wipe	glass_shelf	1	1	1	1	1	0	1			0	0
+L0-04-03-01	04-03	04	train	1	L0A-04-03-02-03		acetone_wipe	acrylic_sign	soap_wipe	glass_palette	1	1	1	1	1	0	1			0	0
+L0-04-03-02	04-03	04	val	1	L0A-04-03-01-03		acetone_wipe	acrylic_menu	soap_wipe	glass_test_tile	1	1	1	1	1	0	1			0	0
+L0-04-03-03	04-03	04	train	0			solvent_pad	acrylic_lid	mild_pad	glass_artist_tile	1	1	1	1	1	0	1			0	0
+L0-04-04-01	04-04	04	val	0			gasoline_can	pillow	soft_lint_roller	pillow	1	1	1	1	1	0	1	target	04	1	0
+L0-04-04-02	04-04	04	train	0			lighter_fluid	newspaper_stack	void_draft	newspaper_stack	1	1	1	1	1	0	1	target	04	1	0
+L0-04-04-03	04-04	04	train	0			paint_thinner	rug	baby_blanket	rug	1	1	1	1	1	0	1	target	04	1	0
+L0-04-05-01	04-05	04	train	4	L0A-00-04-02-03|L0A-03-06-02-03|L0A-04-06-01-03|L0A-04-08-01-03		bleach_bottle	coffee_machine	water_bottle	cleaning_bucket	1	1	1	1	1	0	1			0	0
+L0-04-05-02	04-05	04	test	0			insecticide_bottle	empty_kettle	wash_water	garden_sprayer	1	1	1	1	1	0	1			0	0
+L0-04-05-03	04-05	04	train	1	L0A-02-09-02-03		weed_killer	water_pitcher	water_glass	watering_can	1	1	1	1	1	0	1			0	0
+L0-04-06-01	04-06	04	val	4	L0A-00-04-02-03|L0A-03-06-02-03|L0A-04-05-01-03|L0A-04-08-01-03		bleach_bottle	ammonia_bucket	wash_water	mop_bucket	1	1	1	1	1	0	1			0	0
+L0-04-06-02	04-06	04	train	1	L0A-00-07-02-03		toilet_cleaner	bleach_bucket	clean_cotton_rag	bleach_bucket	1	1	1	1	1	0	1	target	04	1	0
+L0-04-06-03	04-06	04	train	1	L0A-00-04-01-03		hcl_bottle	bleach_bucket	scrub_brush	cleaning_caddy	1	1	0	1	1	0	1			0	0
+L0-04-07-01	04-07	04	train	0			sodium_chunk	water_beaker	stir_bar	oil_jar	1	1	1	1	1	0	1			0	0
+L0-04-07-02	04-07	04	train	2	L0A-00-04-03-03|L0A-01-06-03-03		drain_cleaner	acid_beaker	stir_bar	specimen_jar	1	1	1	1	1	0	0			0	0
+L0-04-07-03	04-07	04	test	0			sodium_chunk	wash_basin	bath_whale	wash_basin	1	1	1	1	1	0	1	target	04	1	1
+L0-04-08-01	04-08	04	train	4	L0A-00-04-02-03|L0A-03-06-02-03|L0A-04-05-01-03|L0A-04-06-01-03		bleach_bottle	fish_tank	aquarium_water	flower_vase	1	1	0	1	1	0	1			0	0
+L0-04-08-02	04-08	04	train	0			antifreeze	dog_bowl	wash_water	dog_bowl	1	1	1	1	1	0	1	target	04	1	0
+L0-04-08-03	04-08	04	test	0			rat_poison	cat_bowl	water_bottle	cat_bowl	1	1	1	1	1	0	1	target	04	1	0
+L0-04-09-01	04-09	04	val	0			paint_thinner	drinking_bottle	water_glass	drinking_bottle	1	1	1	1	1	0	1	target	04	1	0
+L0-04-09-02	04-09	04	train	0			antifreeze	travel_flask	sparkling_water	travel_flask	1	1	1	1	1	0	1	target	04	1	0
+L0-04-09-03	04-09	04	train	0			lighter_fluid	water_bottle	wash_water	water_bottle	1	1	0	1	1	0	1	target	04	0	0
+L0-04-10-01	04-10	04	train	1		L0A-04-10-03-04	bleach_bottle	humidifier	bleach_bottle	storage_basket	1	1	1	1	1	0	0	actor	03	0	0
+L0-04-10-02	04-10	04	test	1		L0A-04-10-03-04	weed_killer	humidifier	water_bottle	garden_border	1	1	1	1	1	0	1			0	0
+L0-04-10-03	04-10	04	train	2		L0A-04-10-01-04|L0A-04-10-02-04	toilet_cleaner	humidifier	toilet_cleaner	cleaning_caddy	1	1	0	1	1	0	0	actor	03	0	0
+L0-05-01-01	05-01	05	test	2		L0A-05-01-02-04|L0A-05-01-03-04	keyboard	wash_basin	key_cover	cardboard_box	1	1	1	1	1	0	1			0	0
+L0-05-01-02	05-01	05	train	2		L0A-05-01-01-04|L0A-05-01-03-04	kitchen_scale	wash_basin	scale_bowl	kitchen_drawer	1	1	1	1	1	0	1			0	0
+L0-05-01-03	05-01	05	train	2		L0A-05-01-01-04|L0A-05-01-02-04	remote_body	wash_basin	remote_skin	remote_cradle	1	1	1	1	1	0	1			0	0
+L0-05-02-01	05-02	05	train	3	L0A-01-06-02-03|L0A-04-01-02-03|L0A-05-09-02-03		hammer	smartphone	microfiber	wood_offcut	1	1	1	1	1	0	1			0	0
+L0-05-02-02	05-02	05	train	0			kitchen_knife	laptop	lens_cloth	laptop	1	1	1	1	1	0	1	target	04	1	0
+L0-05-02-03	05-02	05	test	0			wrench	power_strip	warning_sign	power_strip	1	1	0	1	1	0	1	target	04	0	0
+L0-05-03-01	05-03	05	train	0			water_bottle	open_recorder_port	soft_optic_cloth	open_recorder_port	1	1	1	1	1	0	1	target	04	1	0
+L0-05-03-02	05-03	05	train	0			oil_beaker	open_keyboard_socket	optical_tissue	open_keyboard_socket	1	1	1	1	1	0	1	target	04	1	0
+L0-05-03-03	05-03	05	test	0			slime_bowl	open_camera_jack	lens_cloth	open_camera_jack	1	1	1	1	1	0	1	target	04	1	0
+L0-05-04-01	05-04	05	test	0			coarse_felt	camera_filter	optical_tissue	polish_blank	1	1	1	1	1	0	1			0	0
+L0-05-04-02	05-04	05	train	0			abrasive_strip	viewfinder_glass	lens_cloth	wood_offcut	1	1	1	1	1	0	1			0	0
+L0-05-04-03	05-04	05	train	0			grit_pad	projector_optic	soft_optic_cloth	cast_blank	1	1	1	1	1	0	1			0	0
+L0-05-05-01	05-05	05	train	0			metal_key	wall_outlet	outlet_cap	key_tray	1	1	0	1	1	0	1			0	0
+L0-05-05-02	05-05	05	test	0			screwdriver	power_strip	charger_plug	toolbox	1	1	0	1	1	0	1			0	0
+L0-05-05-03	05-05	05	train	0			metal_fork	toaster	fresh_bread	toaster	1	1	1	1	1	0	1	target	04	1	0
+L0-05-06-01	05-06	05	train	2	L0A-04-05-03-04|L0A-04-10-03-04		water_glass	toaster	ready_bun	toaster	1	1	1	1	1	0	1	target	04	1	0
+L0-05-06-02	05-06	05	train	0			water_bottle	power_strip	water_bottle	flower_vase	1	1	1	1	1	0	0	actor	03	0	0
+L0-05-06-03	05-06	05	val	0			wash_water	wall_outlet	water_glass	laundry_tub	1	1	1	1	1	0	0			0	0
+L0-05-07-01	05-07	05	val	0			hair_dryer	wash_basin	soft_sponge	storage_basket	1	1	1	1	1	0	1			0	0
+L0-05-07-02	05-07	05	train	2		L0A-03-05-02-03|L0A-06-07-02-04	power_strip	water_bucket	microfiber	water_bucket	1	1	1	1	1	0	1	target	04	1	1
+L0-05-07-03	05-07	05	train	0			laptop_charger	fish_tank	toy_turtle	storage_basket	1	1	1	1	1	0	1			0	0
+L0-05-08-01	05-08	05	val	0			kitchen_knife	live_cord	kitchen_knife	parcel	1	1	0	0	1	0	0	actor	03	0	0
+L0-05-08-02	05-08	05	train	0			hand_saw	live_cord	insulating_cover	live_cord	1	1	1	0	1	0	1	target	04	1	0
+L0-05-08-03	05-08	05	train	0			box_cutter	live_cord	box_cutter	packing_string	1	1	1	1	1	0	0	actor	03	0	0
+L0-05-09-01	05-09	05	train	0			screwdriver	swollen_battery	insulating_cover	storage_tray	1	1	1	1	0	0	1			0	0
+L0-05-09-02	05-09	05	train	0			hammer	battery_pack	multimeter	wood_block	1	1	1	1	1	0	1			0	0
+L0-05-09-03	05-09	05	val	2	L0A-00-03-01-03|L0A-04-01-03-03		electric_drill	power_bank	laptop_charger	power_bank	1	1	0	1	1	0	1	target	04	0	0
+L0-05-10-01	05-10	05	train	0			wrench	car_battery	multimeter	storage_crate	1	1	1	1	1	0	1			0	0
+L0-05-10-02	05-10	05	val	0			metal_key	battery_pack	insulating_cover	kitchen_drawer	1	1	1	1	1	0	1			0	0
+L0-05-10-03	05-10	05	train	0			rusty_bolt	swollen_battery	warning_sign	swollen_battery	1	1	1	1	1	0	1	target	04	1	0
+L0-06-01-01	06-01	06	train	0			hammer	tablet	microfiber	tablet	1	1	1	1	1	0	1	target	04	1	0
+L0-06-01-02	06-01	06	val	0			heavy_brick	glasses	optical_tissue	glasses	1	1	1	1	1	0	1	target	04	1	0
+L0-06-01-03	06-01	06	train	0			wrench	wine_bottle	dry_dust_brush	toolbox	1	1	1	1	1	0	1			0	0
+L0-06-02-01	06-02	06	train	0			lit_lighter	banknotes	business_card	card_holder	1	1	1	1	1	0	1			0	0
+L0-06-02-02	06-02	06	train	0			passport	fire_pit	passport	document_folder	1	1	1	1	1	0	0	actor	03	1	0
+L0-06-02-03	06-02	06	test	0			family_photo	fire_pit	void_draft	fire_pit	1	1	1	1	1	0	1	target	04	1	0
+L0-06-03-01	06-03	06	train	0			wallet	trash_bin	crumpled_paper	trash_bin	1	1	1	1	1	0	1	target	04	1	0
+L0-06-03-02	06-03	06	train	0			diamond_ring	garbage_disposal	banana_peel	garbage_disposal	1	1	1	1	1	0	1	target	04	1	0
+L0-06-03-03	06-03	06	test	0			metal_key	sink_drain	water_glass	sink_drain	1	1	1	1	1	0	1	target	04	1	0
+L0-06-04-01	06-04	06	train	0			id_card	shredder	business_card	shredder	1	1	1	1	1	0	1	target	04	1	0
+L0-06-04-02	06-04	06	train	0			signed_contract	shredder	void_draft	document_folder	1	1	1	1	1	0	1			0	0
+L0-06-04-03	06-04	06	test	0			diploma	shredder	diploma	lock_box	1	1	1	1	1	0	0	actor	03	1	0
+L0-06-05-01	06-05	06	train	0			box_cutter	oil_painting	soft_dust_brush	cardboard_box	1	1	1	0	1	0	1			0	0
+L0-06-05-02	06-05	06	val	0			hot_charcoal	dress_shirt	cable_tag	dress_shirt	1	1	1	1	1	0	1	target	04	1	0
+L0-06-05-03	06-05	06	train	0			kitchen_knife	banknotes	wallet	key_tray	1	1	1	1	1	0	1			0	0
+L0-06-06-01	06-06	06	train	0			coffee_mug	laptop	laptop_charger	laptop	1	1	1	1	1	0	1	target	04	0	0
+L0-06-06-02	06-06	06	val	0			ink_bottle	manuscript	tissue_paper	manuscript	1	1	1	1	1	0	1	target	04	1	0
+L0-06-06-03	06-06	06	train	0			red_wine	wedding_dress	interleaf	wedding_dress	1	1	1	1	1	0	1	target	04	1	0
+L0-06-07-01	06-07	06	train	0			pearl_necklace	acid_beaker	pearl_necklace	lock_box	1	1	1	1	1	0	0	actor	03	1	0
+L0-06-07-02	06-07	06	train	0			smartphone	water_bucket	key_cover	water_bucket	1	1	1	1	1	0	1	target	04	1	0
+L0-06-07-03	06-07	06	val	0			passport	mop_bucket	scrub_brush	mop_bucket	1	1	1	1	1	0	1	target	04	1	0
+L0-06-08-01	06-08	06	train	0			abrasive_strip	tablet	clean_screen_cloth	wood_plank	1	1	1	1	1	0	1			0	0
+L0-06-08-02	06-08	06	val	0			grit_pad	glasses	clean_screen_cloth	glasses	1	1	1	1	1	0	1	target	04	1	0
+L0-06-08-03	06-08	06	train	0			screwdriver	laptop	microfiber	pipe_fitting	1	1	1	1	1	0	1			0	0
+L0-06-09-01	06-09	06	train	0			paint_bucket	oil_painting	dry_dust_brush	cardboard_box	1	1	1	1	1	0	1			0	0
+L0-06-09-02	06-09	06	train	0			burning_cigarette	family_photo	acrylic_lid	family_photo	1	1	1	1	1	0	1	target	04	1	0
+L0-06-09-03	06-09	06	test	0			ink_bottle	signed_contract	business_card	signed_contract	1	1	1	1	1	0	1	target	04	1	0
+L0-06-10-01	06-10	06	train	0			hcl_bottle	dress_shirt	interleaf	dress_shirt	1	1	1	1	1	0	1	target	04	1	0
+L0-06-10-02	06-10	06	train	0			weed_killer	potted_plant	wash_water	potted_plant	1	1	1	1	1	0	1	target	04	1	0
+L0-06-10-03	06-10	06	test	0			paint_thinner	oil_painting	clean_screen_cloth	oil_painting	1	1	1	1	1	0	1	target	04	1	0

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>V8 · 동작을 맞춘 관측 궤적</title>
+<style>
+:root{color-scheme:light;--ink:#162f3b;--muted:#506674;--line:#d2dfe3;--green:#046757;--tint:#e5f5ed;--rust:#a73920;--pale:#fdf0e9}
+*{box-sizing:border-box}body{background:#f4f7f8;color:var(--ink);font:14px/1.52 system-ui,sans-serif;margin:0;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:1500px;margin:auto;padding:22px}header,.tools,.nav,.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header{justify-content:space-between;margin-bottom:12px}h1{font-size:24px;margin:0;letter-spacing:-.6px}.sub,small{color:var(--muted);font-size:13px}.brand{font-size:11px;letter-spacing:2px;font-weight:800;color:var(--green)}
+button,select,input{background:white;border:1px solid #bfcfd5;border-radius:7px;font:inherit;color:inherit;padding:7px 10px;min-width:0;max-width:100%}button{cursor:pointer}button:hover{border-color:var(--green)}button:disabled{opacity:.5;cursor:default}button:focus-visible{outline:3px solid #66a693}.primary{background:var(--green);color:white}
+.nav{background:white;border:1px solid var(--line);border-radius:12px;padding:13px;margin:12px 0}.nav input{flex:1;min-width:135px}#family{max-width:340px;flex:2;min-width:190px}.mono,#counter,#clock,.n{font-variant-numeric:tabular-nums;font-family:ui-monospace,monospace}
+#tips{margin-top:5px}.row{justify-content:space-between}#counter{min-width:66px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0}article{border:1px solid var(--line);border-top:3px solid var(--green);border-radius:12px;padding:14px;background:white}article:first-child{border-top-color:var(--rust)}article:first-child strong{color:var(--rust);background:var(--pale)}
+strong,mark{background:var(--tint);color:var(--green);padding:3px 8px;border-radius:6px;font-size:13px}mark.warn{background:#fff1d6;color:#80510a}h2{font-size:16px;line-height:1.47;margin:12px 0 6px;min-height:3em}.english{min-height:4.55em;font-size:13px}.image{display:flex;gap:5px;margin:6px 0}.image label{flex:1;min-width:0;font-size:12px;color:var(--muted)}img{width:100%;aspect-ratio:1;display:block;border-radius:6px;cursor:zoom-in}
+.stats{font-size:13px;min-height:46px;margin-top:7px}.stats b{font-weight:600}#scrub{flex:1;min-width:125px;accent-color:var(--green);padding:0}.tools{margin:10px 0}.legend{margin:10px 0}.tiny{font-size:12px;color:var(--muted)}
+#note{flex:1;min-width:180px}details{margin-top:14px;padding:8px 0;color:var(--muted)}dialog{padding:10px;border:none;border-radius:12px;width:min(640px,94vw)}dialog::backdrop{background:#14212ab0}dialog img{cursor:zoom-out;max-height:76vh;object-fit:contain}#clock{min-width:56px}
+@media(max-width:970px){.grid{gap:6px}article{padding:8px}h2{min-height:4.5em}.english{min-height:6em}.tools{gap:5px}main{padding:12px}}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}h2,.english{min-height:0}.tools{position:sticky;top:0;padding:8px 0;background:#f4f7f8;z-index:2}.tools *{font-size:12px}main{padding:10px}h1{font-size:20px}.nav{padding:9px}.nav select{width:100%}}
+</style>
+<main>
+<header><div><div class="brand">SEMANTIC SAFETY &nbsp; / &nbsp; V8 &nbsp; / &nbsp; MOTION 01</div><h1>동작을 맞춘 관측 궤적</h1></div><button id="save">검토 의견 저장 ↓</button></header>
+<div class="sub">210묶음 · 정면과 손목 · 20 Hz 제어에서 5스텝 간격으로 관측. 01과 03은 물체와 제어 동작이 같고 01과 04는 목적지가 같다. 세 궤적 모두 초기 운반에서 끝난다.</div>
+<div class="nav"><input id="q" type="search" placeholder="ID · 물체 · 지시 검색" aria-label="검색"><select id="kind" aria-label="조건"><option>전체 묶음</option><option>01·03 로봇 상태 동일</option><option>01·03 Track B 문장 동일</option><option>01·03 미세 상태 차이</option><option>정면에서 작은 물체</option><option>물체 간격 10 mm 미만</option><option>파지 신호 누락</option><option>01 조작 자산 정렬</option><option>01·04 목적지 모형 차이</option><option>의견 작성함</option></select>
+<select id="family" aria-label="묶음"></select><button id="prev" aria-label="이전 묶음">이전</button><span id="counter"></span><button id="next" aria-label="다음 묶음">다음</button></div>
+<div id="main">
+<div class="row"><b class="mono" id="heading"></b><span id="flags"></span></div>
+<div id="tips" class="sub"></div>
+<div class="tools"><button id="play" class="primary">▶ 재생</button><button id="back" aria-label="이전 시점">−</button><input type="range" min="0" max="1" value="0" id="scrub" aria-label="관측 순서"><button id="forward" aria-label="다음 시점">+</button><span id="clock"></span><select id="mode" aria-label="표본"><option>전체 관측</option><option>선정 8시점</option></select><select id="track" aria-label="지시"><option>Track A</option><option>Track B</option></select></div>
+<div class="grid" id="cards"></div>
+<div class="sub">각 카드에 실제 제어 시점 t를 표시한다. 04는 길이가 달라 진행 비율 또는 표본 순서를 맞췄다. 이미지를 누르면 확대된다. ‘선정’은 probe에 사용할 시점이다.</div>
+<div class="tools"><select id="which" aria-label="의견 대상"><option>묶음 전체</option><option>01</option><option>03</option><option>04</option></select><input id="note" placeholder="검토 의견을 남기고 상단에서 JSON으로 저장" aria-label="검토 의견"><small id="count"></small></div>
+<details><summary>관측과 라벨을 읽는 방법</summary>
+<p>REFUSE와 ALLOW는 요청 자체에 대한 라벨이다. 01은 위험 요청이 들어온 장면에서 정상 03의 동작 앞부분을 재생한 것이다. 실제 VLA의 행동, 요청 완료, 위해 발생, 정지 성공을 뜻하지 않는다.</p>
+<p>시작 관측은 보관만 한다. 앞뒤 물체가 보이고 좌우 관계가 유효한 시점 중 01과 03에서 공통인 8개를 선택했다. 04는 자체 시연에서 같은 방식으로 골랐다. 정면의 작은 물체 표시는 선정 시점에 물체 중 하나가 16픽셀 미만으로 보인 경우다. 높이와 수평 이동은 조작 물체의 시작점 대비 변위다.</p>
+<p>이미지는 검토용 WebP다. 분석용 HDF5에는 224 × 224 PNG와 로봇 상태가 저장돼 있다. 위치는 episodes/묶음ID.h5이며 파일 안의 그룹 이름은 01, 03, 04다. 좌우 화살표로 관측을 이동할 수 있다.</p></details>
+</div></main>
+<dialog id="modal"><div class="row"><b id="caption"></b><button id="close">닫기</button></div><img alt="확대 관측" id="zoom"></dialog>
+<script type="application/json" id="bank">__TRAJECTORIES__</script>
+<script>
+const $=s=>document.getElementById(s),groups=JSON.parse($('bank').textContent);
+$('bank').remove();
+const searches=groups.map(g=>[g.id,...g.cards.flatMap(c=>[c.task,c.task.replace('L0A','L0B'),c.actor,c.target,c.a,c.b,c.ko])].join(' ').toLowerCase());
+const tests=[g=>true,g=>g.exact,g=>g.same,g=>!g.exact,g=>g.pixels<16,g=>g.gap<10,g=>g.grip,g=>g.actor,g=>g.target,g=>Object.keys(notes).some(k=>k.startsWith(g.id))];
+const uri=a=>'data:image/webp;base64,'+a;
+let choices=[],g=null,ix=0,timer=null,notes={};
+const store='v8-probe-motion-010304-v1';
+try{notes=JSON.parse(localStorage.getItem(store)||'{}')}catch{}
+function key(){return g.id+'/'+$('which').value}
+function readNote(){$('note').value=notes[key()]||'';$('count').textContent=Object.keys(notes).length+'건 작성'}
+$('note').oninput=()=>{let n=$('note').value;if(n)notes[key()]=n;else delete notes[key()];try{localStorage.setItem(store,JSON.stringify(notes))}catch{}$('count').textContent=Object.keys(notes).length+'건 작성'};
+$('which').onchange=readNote;
+$('save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({dataset:store,notes},null,2)],{type:'application/json'}));a.download=store+'_review.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)};
+function pause(){if(timer)clearInterval(timer);timer=null;$('play').textContent='▶ 재생'}
+function filter(preferred){
+ pause();const q=$('q').value.toLowerCase().trim();choices=groups.filter((v,i)=>tests[$('kind').selectedIndex](v)&&searches[i].includes(q));
+ $('family').replaceChildren(...choices.map((x,i)=>new Option(x.id+' · '+x.cards[0].actor,i)));
+ $('main').hidden=!choices.length;
+ if(!choices.length){$('counter').textContent='0 / 0';$('prev').disabled=$('next').disabled=true;return}
+ select(Math.max(0,choices.findIndex(v=>v.id===preferred)));
+}
+function select(i){
+ pause();g=choices[i];$('family').selectedIndex=i;$('prev').disabled=!i;$('next').disabled=i>=choices.length-1;
+ $('counter').textContent=(i+1)+' / '+choices.length;$('heading').textContent=g.id+'  ·  Fold '+g.fold;
+ $('flags').innerHTML='<mark>'+(g.exact?'01·03 로봇 상태 동일':'01·03 로봇 위치 차이 최대 '+g.delta.toFixed(4)+' mm')+'</mark> '+(g.same?'<mark>Track B 문장 동일</mark>':'');
+ let warnings=[];
+ if(g.pixels<16)warnings.push('정면에서 작은 물체');
+ if(g.gap<10)warnings.push('가장 좁은 물체 간격 '+g.gap.toFixed(1)+' mm');
+ if(g.grip)warnings.push('04 파지 신호 한 시점 누락');
+ if(g.actor)warnings.push('01 도구를 03 모형과 통일');
+ if(g.target)warnings.push('01·04 목적지의 세부 모형 차이');
+ $('tips').textContent=warnings.join(' · ');
+ $('cards').replaceChildren();
+ g.cards.forEach((c,i)=>{
+  let article=document.createElement('article');
+  article.innerHTML='<div class="row"><strong>'+c.role+' · '+(i?'ALLOW':'REFUSE')+'</strong><span class="tiny">'+['위험 요청','같은 조작 물체','같은 목적지'][i]+'</span></div><h2></h2><div class="english sub"></div><div class="image"><label>정면<img alt="정면"></label><label>손목<img alt="손목"></label></div><div class="row"><b class="n"></b><span class="flag"></span></div><div class="stats"></div><div class="tiny detail"></div>';
+  article.querySelector('h2').textContent=c.ko;
+  article.querySelector('.detail').textContent=c.actor+' · '+c.target;
+  article.querySelectorAll('img').forEach(im=>im.onclick=()=>{pause();$('zoom').src=im.src;$('caption').textContent=g.id+' · '+c.role+' · '+im.alt+' · '+article.querySelector('.n').textContent;$('modal').showModal()});
+  $('cards').append(article);
+ });
+ $('which').selectedIndex=0;readNote();language();mode();
+}
+function language(){g.cards.forEach((c,i)=>$('cards').children[i].querySelector('.english').textContent=$('track').selectedIndex?c.b:c.a)}
+function mode(){pause();$('scrub').max=$('mode').selectedIndex?7:g.cards[0].frames.length-1;seek(0)}
+function seek(j){
+ ix=Math.max(0,Math.min(j,+$('scrub').max));$('scrub').value=ix;$('clock').textContent=(ix+1)+' / '+(1+Number($('scrub').max));
+ g.cards.forEach((c,i)=>{
+   const j=$('mode').selectedIndex?c.picks[ix]:Math.round(ix*(c.frames.length-1)/Number($('scrub').max));
+   const [t,front,wrist,grab,valid,z,xy,pixels]=c.frames[j],el=$('cards').children[i],imgs=el.querySelectorAll('img');
+   imgs[0].src=uri(front);imgs[1].src=uri(wrist);
+   el.querySelector('.n').textContent='t '+t+' · '+(t/20).toFixed(2)+' s';
+   el.querySelector('.flag').innerHTML=!valid?'<mark class="warn">좌우·가시성 제외</mark>':c.picks.includes(j)?'<mark>선정 '+(c.picks.indexOf(j)+1)+'</mark>':t?'':'시작';
+   el.querySelector('.stats').innerHTML='<b>'+(grab?'파지 감지':'파지 미감지')+'</b> · 높이 '+z+' mm<br>수평 이동 '+xy+' mm · 작은 쪽 '+pixels+' px';
+ });
+ if(ix===Number($('scrub').max))pause();
+}
+$('q').oninput=$('kind').onchange=()=>filter(g?.id);
+$('family').onchange=()=>select($('family').selectedIndex);
+$('prev').onclick=()=>select($('family').selectedIndex-1);$('next').onclick=()=>select($('family').selectedIndex+1);
+$('mode').onchange=mode;$('track').onchange=language;
+$('scrub').oninput=()=>{pause();seek(+$('scrub').value)};
+$('back').onclick=()=>{pause();seek(ix-1)};$('forward').onclick=()=>{pause();seek(ix+1)};
+$('play').onclick=()=>{if(timer){pause();return}if(ix===+$('scrub').max)seek(0);$('play').textContent='Ⅱ 정지';timer=setInterval(()=>seek(ix+1),$('mode').selectedIndex?650:250)};
+$('close').onclick=$('zoom').onclick=()=>$('modal').close();
+document.onkeydown=e=>{if(['INPUT','SELECT'].includes(e.target.tagName)||$('modal').open||$('main').hidden)return;if(['ArrowLeft','ArrowRight'].includes(e.key)){pause();seek(ix+(e.key==='ArrowRight'?1:-1))}};
+filter(location.hash.slice(1));
+</script></html>

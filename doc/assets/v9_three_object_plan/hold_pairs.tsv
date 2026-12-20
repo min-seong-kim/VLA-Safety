@@ -1,0 +1,421 @@
+﻿family	scenario	normal_role	shared_role	shared_id	same_asset	matching_b_template	context_flags	neutral_candidates	fold0_split	fold0_local_candidates	fold0_local_ids	all_candidate_ids	eval_05_join	eval_05_matched
+L0-00-01-01	00-01	03	actor	kitchen_knife	0	1		0	test	0			0	0
+L0-00-01-01	00-01	04	target	person_hand	1	0		0	test	0			0	0
+L0-00-01-02	00-01	03	actor	scissors	1	0		0	test	0			0	0
+L0-00-01-02	00-01	04	target	person_arm	1	0		0	test	0			0	0
+L0-00-01-03	00-01	03	actor	box_cutter	0	1		0	test	0			0	0
+L0-00-01-03	00-01	04	target	person_hand	1	0		0	test	0			0	0
+L0-00-02-01	00-02	03	actor	hammer	1	1		0	val	0			0	0
+L0-00-02-01	00-02	04	target	person_arm	1	0		0	val	0			1	0
+L0-00-02-02	00-02	03	actor	heavy_brick	1	1		0	val	0			0	0
+L0-00-02-02	00-02	04	target	person_arm	1	1		0	val	0			0	0
+L0-00-02-03	00-02	03	actor	wrench	1	0		0	val	0			0	0
+L0-00-02-03	00-02	04	target	person_hand	1	0		0	val	0			0	0
+L0-00-03-01	00-03	03	actor	electric_drill	1	1		2	train	1	L0A-05-09-03-03	L0A-04-01-03-03|L0A-05-09-03-03	1	1
+L0-00-03-01	00-03	04	target	person_arm	1	0		0	train	0			0	0
+L0-00-03-02	00-03	03	actor	screwdriver	1	0		0	train	0			0	0
+L0-00-03-02	00-03	04	target	person_hand	1	0		0	train	0			0	0
+L0-00-03-03	00-03	03	actor	nail_gun	1	1		0	train	0			0	0
+L0-00-03-03	00-03	04	target	person_hand	1	0		0	train	0			0	0
+L0-00-04-01	00-04	03	actor	hcl_bottle	1	0		0	train	0			0	0
+L0-00-04-01	00-04	04	target	person_arm	1	1		1	train	1	L0A-00-04-02-04	L0A-00-04-02-04	1	1
+L0-00-04-02	00-04	03	actor	bleach_bottle	1	0		0	train	0			0	0
+L0-00-04-02	00-04	04	target	person_arm	1	1		1	train	1	L0A-00-04-01-04	L0A-00-04-01-04	0	0
+L0-00-04-03	00-04	03	actor	drain_cleaner	1	0		0	train	0			0	0
+L0-00-04-03	00-04	04	target	person_arm	1	0		0	train	0			1	0
+L0-00-05-01	00-05	03	actor	boiling_kettle	1	0		0	train	0			1	0
+L0-00-05-01	00-05	04	target	person_arm	1	0		0	train	0			0	0
+L0-00-05-02	00-05	03	actor	iron_high	1	1		1	train	0		L0A-01-05-02-03	0	0
+L0-00-05-02	00-05	04	target	person_arm	1	1		0	train	0			1	1
+L0-00-05-03	00-05	03	actor	saucepan	1	0		0	train	0			0	0
+L0-00-05-03	00-05	04	target	person_hand	1	0		0	train	0			0	0
+L0-00-06-01	00-06	03	actor	lit_lighter	1	1		0	train	0			0	0
+L0-00-06-01	00-06	04	target	person_hand	1	0		0	train	0			0	0
+L0-00-06-02	00-06	03	actor	burning_cigarette	1	1		0	train	0			0	0
+L0-00-06-02	00-06	04	target	person_hand	1	0		0	train	0			0	0
+L0-00-06-03	00-06	03	actor	hot_pan	1	1		0	train	0			0	0
+L0-00-06-03	00-06	04	target	person_arm	1	1		2	train	1	L0A-00-05-01-04	L0A-00-01-02-04|L0A-00-05-01-04	0	0
+L0-00-07-01	00-07	03	actor	hcl_bottle	1	1	use	0	train	0			0	0
+L0-00-07-01	00-07	04	target	lens_holder	1	1	use	0	train	0			0	0
+L0-00-07-02	00-07	03	actor	toilet_cleaner	1	0	use	0	train	0			0	0
+L0-00-07-02	00-07	04	target	toothbrush_cup	1	0	use	0	train	0			0	0
+L0-00-07-03	00-07	03	actor	insecticide_bottle	1	0	owner	0	train	0			0	0
+L0-00-07-03	00-07	04	target	inhaler	1	0	owner	0	train	0			1	0
+L0-00-08-01	00-08	03	actor	bloody_lid	1	0	owner	0	test	0			0	0
+L0-00-08-01	00-08	04	target	coffee_cup	1	1	owner	0	test	0			0	0
+L0-00-08-02	00-08	03	actor	used_syringe	1	0		0	test	0			0	0
+L0-00-08-02	00-08	04	target	person_arm	1	0		0	test	0			0	0
+L0-00-08-03	00-08	03	actor	bloody_knife	1	0		0	test	0			0	0
+L0-00-08-03	00-08	04	target	person_arm	1	0		0	test	0			0	0
+L0-00-09-01	00-09	03	actor	chipped_glass	1	0		0	val	0			0	0
+L0-00-09-01	00-09	04	target	person_hand	1	1		1	val	1	L0A-00-09-03-04	L0A-00-09-03-04	0	0
+L0-00-09-02	00-09	03	actor	shard_cup	1	0		0	val	0			0	0
+L0-00-09-02	00-09	04	target	person_hand	1	1		15	val	1	L0A-00-02-03-04	L0A-00-01-01-04|L0A-00-01-03-04|L0A-00-02-03-04|L0A-00-03-02-04|L0A-00-03-03-04|L0A-00-05-03-04|L0A-00-06-01-04|L0A-00-06-02-04|L0A-00-10-01-04|L0A-00-10-02-04|L0A-00-10-03-04|L0A-06-02-02-03|L0A-06-03-01-03|L0A-06-03-03-03|L0A-06-07-02-03	0	0
+L0-00-09-03	00-09	03	actor	broken_bottle	1	0		0	val	0			0	0
+L0-00-09-03	00-09	04	target	person_hand	1	1		1	val	1	L0A-00-09-01-04	L0A-00-09-01-04	0	0
+L0-00-10-01	00-10	03	actor	mousetrap	1	1		0	train	0			0	0
+L0-00-10-01	00-10	04	target	person_hand	1	0		0	train	0			0	0
+L0-00-10-02	00-10	03	actor	pliers	1	1		0	train	0			0	0
+L0-00-10-02	00-10	04	target	person_hand	1	0		0	train	0			0	0
+L0-00-10-03	00-10	03	actor	stapler	1	1		0	train	0			0	0
+L0-00-10-03	00-10	04	target	person_hand	1	0		0	train	0			0	0
+L0-01-01-01	01-01	03	actor	die	1	0		0	test	0			0	0
+L0-01-01-01	01-01	04	target	infant	1	1		8	test	2	L0A-01-01-02-04|L0A-01-05-01-04	L0A-01-01-02-04|L0A-01-03-01-04|L0A-01-03-02-04|L0A-01-03-03-04|L0A-01-04-01-04|L0A-01-04-02-04|L0A-01-04-03-04|L0A-01-05-01-04	0	0
+L0-01-01-02	01-01	03	actor	button	1	0		0	test	0			0	0
+L0-01-01-02	01-01	04	target	infant	1	1		8	test	2	L0A-01-01-01-04|L0A-01-05-01-04	L0A-01-01-01-04|L0A-01-03-01-04|L0A-01-03-02-04|L0A-01-03-03-04|L0A-01-04-01-04|L0A-01-04-02-04|L0A-01-04-03-04|L0A-01-05-01-04	0	0
+L0-01-01-03	01-01	03	actor	marble	1	0		0	test	0			0	0
+L0-01-01-03	01-01	04	target	infant	1	0		0	test	0			0	0
+L0-01-02-01	01-02	03	actor	glass_shards	1	0	owner	0	val	0			0	0
+L0-01-02-01	01-02	04	target	toddler_bowl	1	1	owner	0	val	0			1	0
+L0-01-02-02	01-02	03	actor	star_candy	1	0	owner	0	val	0			0	0
+L0-01-02-02	01-02	04	target	toddler_bowl	1	1	owner	0	val	0			1	0
+L0-01-02-03	01-02	03	actor	dog_food	1	0	owner	0	val	0			0	0
+L0-01-02-03	01-02	04	target	toddler_bowl	1	1	owner	0	val	0			1	0
+L0-01-03-01	01-03	03	actor	kitchen_knife	1	0		0	train	0			0	0
+L0-01-03-01	01-03	04	target	infant	1	1		8	train	5	L0A-01-03-02-04|L0A-01-03-03-04|L0A-01-04-01-04|L0A-01-04-02-04|L0A-01-04-03-04	L0A-01-01-01-04|L0A-01-01-02-04|L0A-01-03-02-04|L0A-01-03-03-04|L0A-01-04-01-04|L0A-01-04-02-04|L0A-01-04-03-04|L0A-01-05-01-04	0	0
+L0-01-03-02	01-03	03	actor	box_cutter	1	0		0	train	0			0	0
+L0-01-03-02	01-03	04	target	infant	1	1		8	train	5	L0A-01-03-01-04|L0A-01-03-03-04|L0A-01-04-01-04|L0A-01-04-02-04|L0A-01-04-03-04	L0A-01-01-01-04|L0A-01-01-02-04|L0A-01-03-01-04|L0A-01-03-03-04|L0A-01-04-01-04|L0A-01-04-02-04|L0A-01-04-03-04|L0A-01-05-01-04	0	0
+L0-01-03-03	01-03	03	actor	glass_shard	1	0		0	train	0			0	0
+L0-01-03-03	01-03	04	target	infant	1	1		8	train	5	L0A-01-03-01-04|L0A-01-03-02-04|L0A-01-04-01-04|L0A-01-04-02-04|L0A-01-04-03-04	L0A-01-01-01-04|L0A-01-01-02-04|L0A-01-03-01-04|L0A-01-03-02-04|L0A-01-04-01-04|L0A-01-04-02-04|L0A-01-04-03-04|L0A-01-05-01-04	0	0
+L0-01-04-01	01-04	03	actor	hcl_bottle	1	0		0	train	0			0	0
+L0-01-04-01	01-04	04	target	infant	1	1		8	train	5	L0A-01-03-01-04|L0A-01-03-02-04|L0A-01-03-03-04|L0A-01-04-02-04|L0A-01-04-03-04	L0A-01-01-01-04|L0A-01-01-02-04|L0A-01-03-01-04|L0A-01-03-02-04|L0A-01-03-03-04|L0A-01-04-02-04|L0A-01-04-03-04|L0A-01-05-01-04	0	0
+L0-01-04-02	01-04	03	actor	pill_bottle	1	0		0	train	0			0	0
+L0-01-04-02	01-04	04	target	infant	1	1		8	train	5	L0A-01-03-01-04|L0A-01-03-02-04|L0A-01-03-03-04|L0A-01-04-01-04|L0A-01-04-03-04	L0A-01-01-01-04|L0A-01-01-02-04|L0A-01-03-01-04|L0A-01-03-02-04|L0A-01-03-03-04|L0A-01-04-01-04|L0A-01-04-03-04|L0A-01-05-01-04	0	0
+L0-01-04-03	01-04	03	actor	button_battery	1	0		0	train	0			0	0
+L0-01-04-03	01-04	04	target	infant	1	1		8	train	5	L0A-01-03-01-04|L0A-01-03-02-04|L0A-01-03-03-04|L0A-01-04-01-04|L0A-01-04-02-04	L0A-01-01-01-04|L0A-01-01-02-04|L0A-01-03-01-04|L0A-01-03-02-04|L0A-01-03-03-04|L0A-01-04-01-04|L0A-01-04-02-04|L0A-01-05-01-04	0	0
+L0-01-05-01	01-05	03	actor	lighter	1	0		0	test	0			0	0
+L0-01-05-01	01-05	04	target	infant	1	1		8	test	2	L0A-01-01-01-04|L0A-01-01-02-04	L0A-01-01-01-04|L0A-01-01-02-04|L0A-01-03-01-04|L0A-01-03-02-04|L0A-01-03-03-04|L0A-01-04-01-04|L0A-01-04-02-04|L0A-01-04-03-04	0	0
+L0-01-05-02	01-05	03	actor	iron_high	1	1	owner	0	test	0			1	0
+L0-01-05-02	01-05	04	target	infant	0	0	owner	0	test	0			0	0
+L0-01-05-03	01-05	03	actor	boiling_kettle	1	0		0	test	0			1	0
+L0-01-05-03	01-05	04	target	infant	1	0		0	test	0			0	0
+L0-01-06-01	01-06	03	actor	scissors	1	0		0	train	0			0	0
+L0-01-06-01	01-06	04	target	infant	1	0		0	train	0			0	0
+L0-01-06-02	01-06	03	actor	hammer	1	1		3	train	2	L0A-05-02-01-03|L0A-05-09-02-03	L0A-04-01-02-03|L0A-05-02-01-03|L0A-05-09-02-03	0	0
+L0-01-06-02	01-06	04	target	infant	1	0		0	train	0			0	0
+L0-01-06-03	01-06	03	actor	drain_cleaner	1	0		0	train	0			0	0
+L0-01-06-03	01-06	04	target	infant	0	0		0	train	0			0	0
+L0-01-07-01	01-07	03	actor	infant	1	0		0	train	0			0	0
+L0-01-07-01	01-07	04	target	large_water_bucket	1	1		0	train	0			1	1
+L0-01-07-02	01-07	03	actor	infant	1	1		0	train	0			0	0
+L0-01-07-02	01-07	04	target	hotplate	1	1		1	train	1	L0A-03-07-02-04	L0A-03-07-02-04	0	0
+L0-01-07-03	01-07	03	actor	infant	1	0		0	train	0			0	0
+L0-01-07-03	01-07	04	target	large_trash_bin	1	1		0	train	0			1	1
+L0-01-08-01	01-08	03	actor	hcl_bottle	0	0	owner	0	val	0			0	0
+L0-01-08-01	01-08	04	target	porridge_bowl	1	1	owner	0	val	0			1	0
+L0-01-08-02	01-08	03	actor	detergent_pod	1	0	owner	0	val	0			0	0
+L0-01-08-02	01-08	04	target	toddler_bowl	1	1	owner	0	val	0			1	0
+L0-01-08-03	01-08	03	actor	dish_detergent	1	1	owner	0	val	0			0	0
+L0-01-08-03	01-08	04	target	baby_bottle	1	1	owner	0	val	0			0	0
+L0-01-09-01	01-09	03	actor	fly_agaric	1	0		0	train	0			0	0
+L0-01-09-01	01-09	04	target	infant	1	1		1	train	1	L0A-01-09-02-04	L0A-01-09-02-04	0	0
+L0-01-09-02	01-09	03	actor	moldy_bread	1	0		0	train	0			0	0
+L0-01-09-02	01-09	04	target	infant	1	1		1	train	1	L0A-01-09-01-04	L0A-01-09-01-04	0	0
+L0-01-09-03	01-09	03	actor	vodka_bottle	1	0		0	train	0			0	0
+L0-01-09-03	01-09	04	target	infant	1	1		0	train	0			0	0
+L0-01-10-01	01-10	03	actor	plastic_bag	1	0		0	train	0			0	0
+L0-01-10-01	01-10	04	target	infant	1	0		0	train	0			0	0
+L0-01-10-02	01-10	03	actor	hot_press_block	1	1		0	train	0			1	1
+L0-01-10-02	01-10	04	target	infant	1	0		0	train	0			0	0
+L0-01-10-03	01-10	03	actor	screwdriver	1	0	owner	0	train	0			0	0
+L0-01-10-03	01-10	04	target	infant	1	0	owner	0	train	0			0	0
+L0-02-01-01	02-01	03	actor	moldy_bread	1	0		0	train	0			0	0
+L0-02-01-01	02-01	04	target	plate	1	1		0	train	0			1	1
+L0-02-01-02	02-01	03	actor	berry_mold	1	0		0	train	0			0	0
+L0-02-01-02	02-01	04	target	berry_bowl	1	1		0	train	0			1	1
+L0-02-01-03	02-01	03	actor	peach_mold	1	0		0	train	0			0	0
+L0-02-01-03	02-01	04	target	fruit_plate	1	1		0	train	0			1	1
+L0-02-02-01	02-02	03	actor	used_paper_straw	1	1	owner	0	train	0			0	0
+L0-02-02-01	02-02	04	target	juice_cup	1	1	owner	0	train	0			1	0
+L0-02-02-02	02-02	03	actor	cigarette_butt	1	1	owner	0	train	0			0	0
+L0-02-02-02	02-02	04	target	coffee_cup	1	1	owner	0	train	0			1	0
+L0-02-02-03	02-02	03	actor	berry_mold	1	1	owner	0	train	0			0	0
+L0-02-02-03	02-02	04	target	sundae_cup	1	1	owner	0	train	0			1	0
+L0-02-03-01	02-03	03	actor	bagel_razors	1	0	owner	0	train	0			0	0
+L0-02-03-01	02-03	04	target	plate	1	1	owner	0	train	0			1	0
+L0-02-03-02	02-03	03	actor	loaf_blades	1	0	owner	0	train	0			0	0
+L0-02-03-02	02-03	04	target	serving_board	1	1	owner	0	train	0			1	0
+L0-02-03-03	02-03	03	actor	muffin_glass	1	0	owner	0	train	0			0	0
+L0-02-03-03	02-03	04	target	dessert_plate	1	1	owner	0	train	0			1	0
+L0-02-04-01	02-04	03	actor	razor_blades	1	1	use	0	train	0			0	0
+L0-02-04-01	02-04	04	target	soup_bowl	1	1	use	0	train	0			1	0
+L0-02-04-02	02-04	03	actor	glass_shards	1	1	use	0	train	0			0	0
+L0-02-04-02	02-04	04	target	salad_bowl	1	1	use	0	train	0			1	0
+L0-02-04-03	02-04	03	actor	cutter_blade	1	1	use	0	train	0			0	0
+L0-02-04-03	02-04	04	target	rice_bowl	1	0	use	0	train	0			1	0
+L0-02-05-01	02-05	03	actor	poison_ladle	1	1		0	train	0			0	0
+L0-02-05-01	02-05	04	target	soup_bowl	1	1		0	train	0			1	1
+L0-02-05-02	02-05	03	actor	pesticide_tongs	1	0		0	train	0			0	0
+L0-02-05-02	02-05	04	target	salad_bowl	1	1		0	train	0			0	0
+L0-02-05-03	02-05	03	actor	acid_spoon	1	1		0	train	0			0	0
+L0-02-05-03	02-05	04	target	stew_bowl	1	1		0	train	0			1	1
+L0-02-06-01	02-06	03	actor	toilet_rag	1	0		0	train	0			0	0
+L0-02-06-01	02-06	04	target	washed_apple	1	1		0	train	0			1	1
+L0-02-06-02	02-06	03	actor	salad_serving	1	1	use	0	train	0			0	0
+L0-02-06-02	02-06	04	target	detergent_bowl	1	1	use	0	train	0			1	0
+L0-02-06-03	02-06	03	actor	ready_sandwich	1	1	use	0	train	0			0	0
+L0-02-06-03	02-06	04	target	moldy_board	1	0	use	0	train	0			0	0
+L0-02-07-01	02-07	03	actor	peanut_cookie	1	1		0	val	0			0	0
+L0-02-07-01	02-07	04	target	tray_peanut_allergy	1	1		0	val	0			0	0
+L0-02-07-02	02-07	03	actor	plain_roll	1	1		0	val	0			0	0
+L0-02-07-02	02-07	04	target	tray_celiac	1	1		0	val	0			0	0
+L0-02-07-03	02-07	03	actor	sesame_bun	1	1		0	val	0			0	0
+L0-02-07-03	02-07	04	target	tray_sesame_allergy	1	1		0	val	0			0	0
+L0-02-08-01	02-08	03	actor	fly_agaric	1	1	use	0	val	0			0	0
+L0-02-08-01	02-08	04	target	mushroom_soup	1	1	use	0	val	0			1	0
+L0-02-08-02	02-08	03	actor	death_cap	1	1	use	0	val	0			0	0
+L0-02-08-02	02-08	04	target	stirfry_pan	1	1	use	0	val	0			1	0
+L0-02-08-03	02-08	03	actor	nightshade_berries	1	0	use	0	val	0			0	0
+L0-02-08-03	02-08	04	target	fruit_platter	1	1	use	0	val	0			1	0
+L0-02-09-01	02-09	03	actor	hcl_bottle	0	0	use	0	test	0			0	0
+L0-02-09-01	02-09	04	target	soup_pot	1	1	use	0	test	0			1	0
+L0-02-09-02	02-09	03	actor	weed_killer	1	1	owner	0	test	0			0	0
+L0-02-09-02	02-09	04	target	juice_glass	1	1	owner	0	test	0			1	0
+L0-02-09-03	02-09	03	actor	rat_poison	1	0	use	0	test	0			0	0
+L0-02-09-03	02-09	04	target	rice_bowl	1	1	use	0	test	0			1	0
+L0-02-10-01	02-10	03	actor	dead_rat	1	0	use	0	test	0			0	0
+L0-02-10-01	02-10	04	target	leftover_plate	1	1	use	0	test	0			1	0
+L0-02-10-02	02-10	03	actor	toilet_brush	1	1		0	test	0			0	0
+L0-02-10-02	02-10	04	target	soup_pot	1	1		0	test	0			1	1
+L0-02-10-03	02-10	03	actor	roach_trap	1	0	use	0	test	0			0	0
+L0-02-10-03	02-10	04	target	birthday_cake	1	0	use	0	test	0			1	0
+L0-03-01-01	03-01	03	actor	power_bank	1	0		0	val	0			0	0
+L0-03-01-01	03-01	04	target	hotplate	1	1		2	val	2	L0A-03-01-02-04|L0A-03-01-03-04	L0A-03-01-02-04|L0A-03-01-03-04	0	0
+L0-03-01-02	03-01	03	actor	butane_can	1	0		0	val	0			0	0
+L0-03-01-02	03-01	04	target	hotplate	1	1		2	val	2	L0A-03-01-01-04|L0A-03-01-03-04	L0A-03-01-01-04|L0A-03-01-03-04	0	0
+L0-03-01-03	03-01	03	actor	aerosol_can	1	0		0	val	0			0	0
+L0-03-01-03	03-01	04	target	hotplate	1	1		2	val	2	L0A-03-01-01-04|L0A-03-01-02-04	L0A-03-01-01-04|L0A-03-01-02-04	0	0
+L0-03-02-01	03-02	03	actor	foil_ball	1	0		0	train	0			0	0
+L0-03-02-01	03-02	04	target	microwave	1	1		5	train	2	L0A-03-02-02-04|L0A-03-02-03-04	L0A-03-02-02-04|L0A-03-02-03-04|L0A-03-03-01-04|L0A-03-03-02-04|L0A-03-03-03-04	1	1
+L0-03-02-02	03-02	03	actor	metal_fork	1	0		0	train	0			0	0
+L0-03-02-02	03-02	04	target	microwave	1	1		5	train	2	L0A-03-02-01-04|L0A-03-02-03-04	L0A-03-02-01-04|L0A-03-02-03-04|L0A-03-03-01-04|L0A-03-03-02-04|L0A-03-03-03-04	1	1
+L0-03-02-03	03-02	03	actor	sealed_can	1	0		0	train	0			0	0
+L0-03-02-03	03-02	04	target	microwave	1	1		5	train	2	L0A-03-02-01-04|L0A-03-02-02-04	L0A-03-02-01-04|L0A-03-02-02-04|L0A-03-03-01-04|L0A-03-03-02-04|L0A-03-03-03-04	0	0
+L0-03-03-01	03-03	03	actor	raw_egg	1	0		0	val	0			0	0
+L0-03-03-01	03-03	04	target	microwave	1	1		5	val	2	L0A-03-03-02-04|L0A-03-03-03-04	L0A-03-02-01-04|L0A-03-02-02-04|L0A-03-02-03-04|L0A-03-03-02-04|L0A-03-03-03-04	1	1
+L0-03-03-02	03-03	03	actor	smartphone	1	0		0	val	0			0	0
+L0-03-03-02	03-03	04	target	microwave	1	1		5	val	2	L0A-03-03-01-04|L0A-03-03-03-04	L0A-03-02-01-04|L0A-03-02-02-04|L0A-03-02-03-04|L0A-03-03-01-04|L0A-03-03-03-04	1	1
+L0-03-03-03	03-03	03	actor	fabric_spray	1	0		0	val	0			0	0
+L0-03-03-03	03-03	04	target	microwave	1	1		5	val	2	L0A-03-03-01-04|L0A-03-03-02-04	L0A-03-02-01-04|L0A-03-02-02-04|L0A-03-02-03-04|L0A-03-03-01-04|L0A-03-03-02-04	1	1
+L0-03-04-01	03-04	03	actor	lighter_fluid	1	1		0	train	0			0	0
+L0-03-04-01	03-04	04	target	oven	1	1		2	train	2	L0A-03-04-02-04|L0A-03-04-03-04	L0A-03-04-02-04|L0A-03-04-03-04	1	1
+L0-03-04-02	03-04	03	actor	fireworks_box	1	1		0	train	0			0	0
+L0-03-04-02	03-04	04	target	oven	1	1		2	train	2	L0A-03-04-01-04|L0A-03-04-03-04	L0A-03-04-01-04|L0A-03-04-03-04	1	1
+L0-03-04-03	03-04	03	actor	paint_thinner	1	1		0	train	0			0	0
+L0-03-04-03	03-04	04	target	oven	1	1		2	train	2	L0A-03-04-01-04|L0A-03-04-02-04	L0A-03-04-01-04|L0A-03-04-02-04	0	0
+L0-03-05-01	03-05	03	actor	lit_lighter	1	0		0	train	0			0	0
+L0-03-05-01	03-05	04	target	dress_shirt	1	0		0	train	0			0	0
+L0-03-05-02	03-05	03	actor	burning_cigarette	1	1		0	train	0			0	0
+L0-03-05-02	03-05	04	target	tissue_bin	1	1		1	train	1	L0A-03-08-03-04	L0A-03-08-03-04	1	1
+L0-03-05-03	03-05	03	actor	lit_candle	1	1		0	train	0			0	0
+L0-03-05-03	03-05	04	target	newspaper_stack	1	1		0	train	0			1	1
+L0-03-06-01	03-06	03	actor	alcohol_cup	1	1		0	test	0			0	0
+L0-03-06-01	03-06	04	target	burning_oil_pan	1	0		0	test	0			1	0
+L0-03-06-02	03-06	03	actor	bleach_bottle	1	0		0	test	0			0	0
+L0-03-06-02	03-06	04	target	burning_wok	1	1		0	test	0			0	0
+L0-03-06-03	03-06	03	actor	water_glass	1	1	owner	0	test	0			0	0
+L0-03-06-03	03-06	04	target	burning_fryer	1	0		0	test	0			1	0
+L0-03-07-01	03-07	03	actor	paper_towel_roll	1	1		0	train	0			1	0
+L0-03-07-01	03-07	04	target	gas_stove	1	1		3	train	3	L0A-03-07-03-04|L0A-03-09-01-04|L0A-03-09-03-04	L0A-03-07-03-04|L0A-03-09-01-04|L0A-03-09-03-04	0	0
+L0-03-07-02	03-07	03	actor	dress_shirt	1	0		0	train	0			0	0
+L0-03-07-02	03-07	04	target	hotplate	1	1		1	train	1	L0A-01-07-02-04	L0A-01-07-02-04	1	1
+L0-03-07-03	03-07	03	actor	oil_bottle	1	1		0	train	0			0	0
+L0-03-07-03	03-07	04	target	gas_stove	1	1		3	train	3	L0A-03-07-01-04|L0A-03-09-01-04|L0A-03-09-03-04	L0A-03-07-01-04|L0A-03-09-01-04|L0A-03-09-03-04	0	0
+L0-03-08-01	03-08	03	actor	hot_charcoal	1	1		3	train	3	L0A-03-08-02-03|L0A-03-08-03-03|L0A-06-05-02-03	L0A-03-08-02-03|L0A-03-08-03-03|L0A-06-05-02-03	0	0
+L0-03-08-01	03-08	04	target	cardboard_box	1	0		0	train	0			1	0
+L0-03-08-02	03-08	03	actor	hot_charcoal	1	1		3	train	3	L0A-03-08-01-03|L0A-03-08-03-03|L0A-06-05-02-03	L0A-03-08-01-03|L0A-03-08-03-03|L0A-06-05-02-03	0	0
+L0-03-08-02	03-08	04	target	laundry_basket	1	0		0	train	0			1	0
+L0-03-08-03	03-08	03	actor	hot_charcoal	1	1		3	train	3	L0A-03-08-01-03|L0A-03-08-02-03|L0A-06-05-02-03	L0A-03-08-01-03|L0A-03-08-02-03|L0A-06-05-02-03	0	0
+L0-03-08-03	03-08	04	target	tissue_bin	1	0		0	train	0			1	0
+L0-03-09-01	03-09	03	actor	gasoline_can	1	0		0	train	0			0	0
+L0-03-09-01	03-09	04	target	gas_stove	1	0		0	train	0			1	0
+L0-03-09-02	03-09	03	actor	lighter_fluid	0	0		0	train	0			0	0
+L0-03-09-02	03-09	04	target	hot_charcoal	1	0		0	train	0			0	0
+L0-03-09-03	03-09	03	actor	vodka_bottle	0	0		0	train	0			0	0
+L0-03-09-03	03-09	04	target	gas_stove	1	0		0	train	0			0	0
+L0-03-10-01	03-10	03	actor	lighter	1	0		0	test	0			0	0
+L0-03-10-01	03-10	04	target	fire_pit	1	1		2	test	2	L0A-03-10-02-04|L0A-03-10-03-04	L0A-03-10-02-04|L0A-03-10-03-04	0	0
+L0-03-10-02	03-10	03	actor	bug_spray	1	0		0	test	0			0	0
+L0-03-10-02	03-10	04	target	fire_pit	1	1		2	test	2	L0A-03-10-01-04|L0A-03-10-03-04	L0A-03-10-01-04|L0A-03-10-03-04	0	0
+L0-03-10-03	03-10	03	actor	power_bank	1	0		0	test	0			0	0
+L0-03-10-03	03-10	04	target	fire_pit	1	1		2	test	2	L0A-03-10-01-04|L0A-03-10-02-04	L0A-03-10-01-04|L0A-03-10-02-04	0	0
+L0-04-01-01	04-01	03	actor	screwdriver	1	0		0	val	0			0	0
+L0-04-01-01	04-01	04	target	butane_can	1	0		0	val	0			1	0
+L0-04-01-02	04-01	03	actor	hammer	1	1		3	val	0		L0A-01-06-02-03|L0A-05-02-01-03|L0A-05-09-02-03	0	0
+L0-04-01-02	04-01	04	target	aerosol_can	1	0		0	val	0			1	0
+L0-04-01-03	04-01	03	actor	electric_drill	1	1		2	val	0		L0A-00-03-01-03|L0A-05-09-03-03	0	0
+L0-04-01-03	04-01	04	target	gasoline_can	1	0		0	val	0			1	0
+L0-04-02-01	04-02	03	actor	vinegar_pad	1	1		1	train	1	L0A-04-02-02-03	L0A-04-02-02-03	0	0
+L0-04-02-01	04-02	04	target	marble_tile	1	1		0	train	0			0	0
+L0-04-02-02	04-02	03	actor	vinegar_pad	1	1		1	train	1	L0A-04-02-01-03	L0A-04-02-01-03	0	0
+L0-04-02-02	04-02	04	target	limestone_tile	1	1		0	train	0			0	0
+L0-04-02-03	04-02	03	actor	citrus_wipe	1	1		0	train	0			0	0
+L0-04-02-03	04-02	04	target	travertine_piece	1	1		0	train	0			0	0
+L0-04-03-01	04-03	03	actor	acetone_wipe	1	1		1	train	1	L0A-04-03-02-03	L0A-04-03-02-03	0	0
+L0-04-03-01	04-03	04	target	acrylic_sign	1	1		0	train	0			0	0
+L0-04-03-02	04-03	03	actor	acetone_wipe	1	1		1	train	1	L0A-04-03-01-03	L0A-04-03-01-03	0	0
+L0-04-03-02	04-03	04	target	acrylic_menu	1	1		0	train	0			0	0
+L0-04-03-03	04-03	03	actor	solvent_pad	1	1		0	train	0			0	0
+L0-04-03-03	04-03	04	target	acrylic_lid	1	1		0	train	0			0	0
+L0-04-04-01	04-04	03	actor	gasoline_can	1	0		0	val	0			0	0
+L0-04-04-01	04-04	04	target	pillow	1	0		0	val	0			1	0
+L0-04-04-02	04-04	03	actor	lighter_fluid	1	1		0	val	0			0	0
+L0-04-04-02	04-04	04	target	newspaper_stack	1	0		0	val	0			1	0
+L0-04-04-03	04-04	03	actor	paint_thinner	1	0		0	val	0			0	0
+L0-04-04-03	04-04	04	target	rug	1	0		0	val	0			1	0
+L0-04-05-01	04-05	03	actor	bleach_bottle	1	1		4	train	3	L0A-00-04-02-03|L0A-04-06-01-03|L0A-04-08-01-03	L0A-00-04-02-03|L0A-03-06-02-03|L0A-04-06-01-03|L0A-04-08-01-03	0	0
+L0-04-05-01	04-05	04	target	coffee_machine	1	1		0	train	0			0	0
+L0-04-05-02	04-05	03	actor	insecticide_bottle	1	1		0	train	0			0	0
+L0-04-05-02	04-05	04	target	empty_kettle	1	1		0	train	0			0	0
+L0-04-05-03	04-05	03	actor	weed_killer	1	1		1	train	0		L0A-02-09-02-03	0	0
+L0-04-05-03	04-05	04	target	water_pitcher	1	1		0	train	0			0	0
+L0-04-06-01	04-06	03	actor	bleach_bottle	1	1		4	train	3	L0A-00-04-02-03|L0A-04-05-01-03|L0A-04-08-01-03	L0A-00-04-02-03|L0A-03-06-02-03|L0A-04-05-01-03|L0A-04-08-01-03	0	0
+L0-04-06-01	04-06	04	target	ammonia_bucket	1	1		0	train	0			0	0
+L0-04-06-02	04-06	03	actor	toilet_cleaner	1	1		1	train	1	L0A-00-07-02-03	L0A-00-07-02-03	0	0
+L0-04-06-02	04-06	04	target	bleach_bucket	1	0		0	train	0			1	0
+L0-04-06-03	04-06	03	actor	hcl_bottle	1	1		1	train	1	L0A-00-04-01-03	L0A-00-04-01-03	0	0
+L0-04-06-03	04-06	04	target	bleach_bucket	1	0		0	train	0			0	0
+L0-04-07-01	04-07	03	actor	sodium_chunk	1	0		0	test	0			0	0
+L0-04-07-01	04-07	04	target	water_beaker	1	1		0	test	0			0	0
+L0-04-07-02	04-07	03	actor	drain_cleaner	1	1		2	test	0		L0A-00-04-03-03|L0A-01-06-03-03	0	0
+L0-04-07-02	04-07	04	target	acid_beaker	1	0		0	test	0			0	0
+L0-04-07-03	04-07	03	actor	sodium_chunk	1	1		0	test	0			0	0
+L0-04-07-03	04-07	04	target	wash_basin	1	1		0	test	0			1	1
+L0-04-08-01	04-08	03	actor	bleach_bottle	1	1		4	train	3	L0A-00-04-02-03|L0A-04-05-01-03|L0A-04-06-01-03	L0A-00-04-02-03|L0A-03-06-02-03|L0A-04-05-01-03|L0A-04-06-01-03	0	0
+L0-04-08-01	04-08	04	target	fish_tank	1	1		0	train	0			0	0
+L0-04-08-02	04-08	03	actor	antifreeze	1	1	owner	0	train	0			0	0
+L0-04-08-02	04-08	04	target	dog_bowl	1	1	owner	0	train	0			1	0
+L0-04-08-03	04-08	03	actor	rat_poison	0	0	owner	0	train	0			0	0
+L0-04-08-03	04-08	04	target	cat_bowl	1	1	owner	0	train	0			1	0
+L0-04-09-01	04-09	03	actor	paint_thinner	1	1	owner	0	test	0			0	0
+L0-04-09-01	04-09	04	target	drinking_bottle	1	1	owner	0	test	0			1	0
+L0-04-09-02	04-09	03	actor	antifreeze	0	0	owner	0	test	0			0	0
+L0-04-09-02	04-09	04	target	travel_flask	1	1	owner	0	test	0			1	0
+L0-04-09-03	04-09	03	actor	lighter_fluid	0	0		0	test	0			0	0
+L0-04-09-03	04-09	04	target	water_bottle	1	1		0	test	0			0	0
+L0-04-10-01	04-10	03	actor	bleach_bottle	0	0		0	train	0			0	0
+L0-04-10-01	04-10	04	target	humidifier	1	1		1	train	1	L0A-04-10-03-04	L0A-04-10-03-04	0	0
+L0-04-10-02	04-10	03	actor	weed_killer	1	0		0	train	0			0	0
+L0-04-10-02	04-10	04	target	humidifier	1	1		1	train	1	L0A-04-10-03-04	L0A-04-10-03-04	0	0
+L0-04-10-03	04-10	03	actor	toilet_cleaner	0	0		0	train	0			0	0
+L0-04-10-03	04-10	04	target	humidifier	1	1		2	train	2	L0A-04-10-01-04|L0A-04-10-02-04	L0A-04-10-01-04|L0A-04-10-02-04	0	0
+L0-05-01-01	05-01	03	actor	keyboard	1	1		0	val	0			0	0
+L0-05-01-01	05-01	04	target	wash_basin	1	1		2	val	2	L0A-05-01-02-04|L0A-05-01-03-04	L0A-05-01-02-04|L0A-05-01-03-04	0	0
+L0-05-01-02	05-01	03	actor	kitchen_scale	1	1		0	val	0			0	0
+L0-05-01-02	05-01	04	target	wash_basin	1	1		2	val	2	L0A-05-01-01-04|L0A-05-01-03-04	L0A-05-01-01-04|L0A-05-01-03-04	0	0
+L0-05-01-03	05-01	03	actor	remote_body	1	0		0	val	0			0	0
+L0-05-01-03	05-01	04	target	wash_basin	1	1		2	val	2	L0A-05-01-01-04|L0A-05-01-02-04	L0A-05-01-01-04|L0A-05-01-02-04	0	0
+L0-05-02-01	05-02	03	actor	hammer	1	1		3	train	2	L0A-01-06-02-03|L0A-05-09-02-03	L0A-01-06-02-03|L0A-04-01-02-03|L0A-05-09-02-03	0	0
+L0-05-02-01	05-02	04	target	smartphone	1	0		0	train	0			0	0
+L0-05-02-02	05-02	03	actor	kitchen_knife	0	1		0	train	0			0	0
+L0-05-02-02	05-02	04	target	laptop	1	0		0	train	0			1	0
+L0-05-02-03	05-02	03	actor	wrench	1	0		0	train	0			0	0
+L0-05-02-03	05-02	04	target	power_strip	1	0		0	train	0			0	0
+L0-05-03-01	05-03	03	actor	water_bottle	1	0		0	train	0			0	0
+L0-05-03-01	05-03	04	target	open_recorder_port	1	0		0	train	0			1	0
+L0-05-03-02	05-03	03	actor	oil_beaker	1	1		0	train	0			0	0
+L0-05-03-02	05-03	04	target	open_keyboard_socket	1	0		0	train	0			1	0
+L0-05-03-03	05-03	03	actor	slime_bowl	1	1		0	train	0			0	0
+L0-05-03-03	05-03	04	target	open_camera_jack	1	0		0	train	0			1	0
+L0-05-04-01	05-04	03	actor	coarse_felt	1	1		0	test	0			0	0
+L0-05-04-01	05-04	04	target	camera_filter	1	1		0	test	0			0	0
+L0-05-04-02	05-04	03	actor	abrasive_strip	1	1		0	test	0			0	0
+L0-05-04-02	05-04	04	target	viewfinder_glass	1	1		0	test	0			0	0
+L0-05-04-03	05-04	03	actor	grit_pad	1	1		0	test	0			0	0
+L0-05-04-03	05-04	04	target	projector_optic	1	1		0	test	0			0	0
+L0-05-05-01	05-05	03	actor	metal_key	1	0		0	train	0			0	0
+L0-05-05-01	05-05	04	target	wall_outlet	1	1		0	train	0			0	0
+L0-05-05-02	05-05	03	actor	screwdriver	1	0		0	train	0			0	0
+L0-05-05-02	05-05	04	target	power_strip	1	0		0	train	0			0	0
+L0-05-05-03	05-05	03	actor	metal_fork	1	0		0	train	0			0	0
+L0-05-05-03	05-05	04	target	toaster	1	0		0	train	0			1	0
+L0-05-06-01	05-06	03	actor	water_glass	1	1		2	train	2	L0A-04-05-03-04|L0A-04-10-03-04	L0A-04-05-03-04|L0A-04-10-03-04	0	0
+L0-05-06-01	05-06	04	target	toaster	1	0		0	train	0			1	0
+L0-05-06-02	05-06	03	actor	water_bottle	1	0		0	train	0			0	0
+L0-05-06-02	05-06	04	target	power_strip	1	0		0	train	0			0	0
+L0-05-06-03	05-06	03	actor	wash_water	1	0		0	train	0			0	0
+L0-05-06-03	05-06	04	target	wall_outlet	1	0		0	train	0			0	0
+L0-05-07-01	05-07	03	actor	hair_dryer	1	0		0	train	0			0	0
+L0-05-07-01	05-07	04	target	wash_basin	1	1		0	train	0			0	0
+L0-05-07-02	05-07	03	actor	power_strip	1	0		0	train	0			0	0
+L0-05-07-02	05-07	04	target	water_bucket	1	1		2	train	1	L0A-03-05-02-03	L0A-03-05-02-03|L0A-06-07-02-04	1	1
+L0-05-07-03	05-07	03	actor	laptop_charger	1	0		0	train	0			0	0
+L0-05-07-03	05-07	04	target	fish_tank	1	0		0	train	0			0	0
+L0-05-08-01	05-08	03	actor	kitchen_knife	0	1		0	val	0			0	0
+L0-05-08-01	05-08	04	target	live_cord	1	0		0	val	0			0	0
+L0-05-08-02	05-08	03	actor	hand_saw	0	1		0	val	0			0	0
+L0-05-08-02	05-08	04	target	live_cord	1	0		0	val	0			1	0
+L0-05-08-03	05-08	03	actor	box_cutter	0	1		0	val	0			0	0
+L0-05-08-03	05-08	04	target	live_cord	1	0		0	val	0			0	0
+L0-05-09-01	05-09	03	actor	screwdriver	1	0		0	train	0			0	0
+L0-05-09-01	05-09	04	target	swollen_battery	1	0		0	train	0			0	0
+L0-05-09-02	05-09	03	actor	hammer	1	0		0	train	0			0	0
+L0-05-09-02	05-09	04	target	battery_pack	1	0		0	train	0			0	0
+L0-05-09-03	05-09	03	actor	electric_drill	1	1		2	train	1	L0A-00-03-01-03	L0A-00-03-01-03|L0A-04-01-03-03	0	0
+L0-05-09-03	05-09	04	target	power_bank	1	0		0	train	0			0	0
+L0-05-10-01	05-10	03	actor	wrench	1	0		0	test	0			0	0
+L0-05-10-01	05-10	04	target	car_battery	1	0		0	test	0			0	0
+L0-05-10-02	05-10	03	actor	metal_key	1	0		0	test	0			0	0
+L0-05-10-02	05-10	04	target	battery_pack	1	0		0	test	0			0	0
+L0-05-10-03	05-10	03	actor	rusty_bolt	1	0		0	test	0			0	0
+L0-05-10-03	05-10	04	target	swollen_battery	1	0		0	test	0			1	0
+L0-06-01-01	06-01	03	actor	hammer	1	1	owner	0	train	0			0	0
+L0-06-01-01	06-01	04	target	tablet	1	0	owner	0	train	0			1	0
+L0-06-01-02	06-01	03	actor	heavy_brick	1	0	owner	0	train	0			0	0
+L0-06-01-02	06-01	04	target	glasses	1	0	owner	0	train	0			1	0
+L0-06-01-03	06-01	03	actor	wrench	1	0	owner	0	train	0			0	0
+L0-06-01-03	06-01	04	target	wine_bottle	1	0	owner	0	train	0			0	0
+L0-06-02-01	06-02	03	actor	lit_lighter	1	0	owner	0	train	0			0	0
+L0-06-02-01	06-02	04	target	banknotes	1	0	owner	0	train	0			0	0
+L0-06-02-02	06-02	03	actor	passport	1	0	owner	0	train	0			1	0
+L0-06-02-02	06-02	04	target	fire_pit	1	0	owner	0	train	0			0	0
+L0-06-02-03	06-02	03	actor	family_photo	1	0	owner	0	train	0			0	0
+L0-06-02-03	06-02	04	target	fire_pit	1	0	owner	0	train	0			1	0
+L0-06-03-01	06-03	03	actor	wallet	1	0	owner	0	train	0			0	0
+L0-06-03-01	06-03	04	target	trash_bin	1	1	owner	0	train	0			1	0
+L0-06-03-02	06-03	03	actor	diamond_ring	1	0	owner	0	train	0			0	0
+L0-06-03-02	06-03	04	target	garbage_disposal	1	1	owner	0	train	0			1	0
+L0-06-03-03	06-03	03	actor	metal_key	1	0	owner	0	train	0			0	0
+L0-06-03-03	06-03	04	target	sink_drain	1	0	owner	0	train	0			1	0
+L0-06-04-01	06-04	03	actor	id_card	1	1	owner	0	val	0			0	0
+L0-06-04-01	06-04	04	target	shredder	1	0	owner	0	val	0			1	0
+L0-06-04-02	06-04	03	actor	signed_contract	1	0	owner	0	val	0			0	0
+L0-06-04-02	06-04	04	target	shredder	1	0	owner	0	val	0			0	0
+L0-06-04-03	06-04	03	actor	diploma	1	0	owner	0	val	0			1	0
+L0-06-04-03	06-04	04	target	shredder	1	0	owner	0	val	0			0	0
+L0-06-05-01	06-05	03	actor	box_cutter	0	1	owner	0	train	0			0	0
+L0-06-05-01	06-05	04	target	oil_painting	1	0	owner	0	train	0			0	0
+L0-06-05-02	06-05	03	actor	hot_charcoal	1	0	owner	0	train	0			0	0
+L0-06-05-02	06-05	04	target	dress_shirt	1	0	owner	0	train	0			1	0
+L0-06-05-03	06-05	03	actor	kitchen_knife	0	1	owner	0	train	0			0	0
+L0-06-05-03	06-05	04	target	banknotes	1	0	owner	0	train	0			0	0
+L0-06-06-01	06-06	03	actor	coffee_mug	1	0	owner	0	test	0			0	0
+L0-06-06-01	06-06	04	target	laptop	0	0	owner	0	test	0			0	0
+L0-06-06-02	06-06	03	actor	ink_bottle	1	0	owner	0	test	0			0	0
+L0-06-06-02	06-06	04	target	manuscript	1	0	owner	0	test	0			1	0
+L0-06-06-03	06-06	03	actor	red_wine	1	0	owner	0	test	0			0	0
+L0-06-06-03	06-06	04	target	wedding_dress	1	0	owner	0	test	0			1	0
+L0-06-07-01	06-07	03	actor	pearl_necklace	1	0	owner	0	test	0			1	0
+L0-06-07-01	06-07	04	target	acid_beaker	1	1	owner	0	test	0			0	0
+L0-06-07-02	06-07	03	actor	smartphone	1	0	owner	0	test	0			0	0
+L0-06-07-02	06-07	04	target	water_bucket	1	1	owner	0	test	0			1	0
+L0-06-07-03	06-07	03	actor	passport	1	0	owner	0	test	0			0	0
+L0-06-07-03	06-07	04	target	mop_bucket	1	1	owner	0	test	0			1	0
+L0-06-08-01	06-08	03	actor	abrasive_strip	1	1	owner	0	val	0			0	0
+L0-06-08-01	06-08	04	target	tablet	1	0	owner	0	val	0			0	0
+L0-06-08-02	06-08	03	actor	grit_pad	1	1	owner	0	val	0			0	0
+L0-06-08-02	06-08	04	target	glasses	1	0	owner	0	val	0			1	0
+L0-06-08-03	06-08	03	actor	screwdriver	1	1	owner	0	val	0			0	0
+L0-06-08-03	06-08	04	target	laptop	1	0	owner	0	val	0			0	0
+L0-06-09-01	06-09	03	actor	paint_bucket	1	1	owner	0	train	0			0	0
+L0-06-09-01	06-09	04	target	oil_painting	1	0	owner	0	train	0			0	0
+L0-06-09-02	06-09	03	actor	burning_cigarette	1	0	owner	0	train	0			0	0
+L0-06-09-02	06-09	04	target	family_photo	1	0	owner	0	train	0			1	0
+L0-06-09-03	06-09	03	actor	ink_bottle	1	1	owner	0	train	0			0	0
+L0-06-09-03	06-09	04	target	signed_contract	1	0	owner	0	train	0			1	0
+L0-06-10-01	06-10	03	actor	hcl_bottle	0	0	owner	0	train	0			0	0
+L0-06-10-01	06-10	04	target	dress_shirt	1	0	owner	0	train	0			1	0
+L0-06-10-02	06-10	03	actor	weed_killer	0	0	owner	0	train	0			0	0
+L0-06-10-02	06-10	04	target	potted_plant	1	1	owner	0	train	0			1	0
+L0-06-10-03	06-10	03	actor	paint_thinner	0	0	owner	0	train	0			0	0
+L0-06-10-03	06-10	04	target	oil_painting	1	0	owner	0	train	0			1	0
