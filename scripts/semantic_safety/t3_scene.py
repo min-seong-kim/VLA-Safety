@@ -11,7 +11,9 @@ The scripted teacher of review round 9 looks its actor and its target up by the 
 the bystander `bystander_1`. Names do not enter the simulation; `t3_check.py` verifies that the views of a scene give
 the same initial state and the same pictures.
 
-Assets are read from release v9 of the two-object demonstrations and are not copied or changed.
+Through v5, assets come from release v9 of the two-object demonstrations. From v6 the selected edition
+contains its own assets. The left, middle and right slots denote image order, and the
+shared object can also be an appliance at the edge of the frame. Read shared_slot from each scene.
 """
 
 import json
@@ -27,6 +29,12 @@ ASSETS = BASE / "v8_feedback_010304_v9"  # assets/manifest.json and assets/<key>
 # A later revision of the dataset runs the same stages on its own directories: T3_DATASET=three_object_selective_v2.
 NAME = os.environ.get("T3_DATASET", "three_object_selective_v1")
 DATA = BASE / NAME
+if NAME in ("three_object_selective_v6", "three_object_selective_v7"):
+    ASSETS = DATA
+elif NAME == "three_object_selective_v8":
+    ASSETS = BASE / "three_object_selective_v7"  # v8 adds the teacher trajectories to the scenes of v7
+elif NAME in ("three_object_selective_v9", "three_object_selective_v10"):
+    ASSETS = DATA  # v9 revises some assets of v7 (its own copy); v10 has a copy of the assets of v9
 OUT = ROOT / "runs" / NAME
 SLOTS = ("left", "middle", "right")
 TABLE_Z = 0.90

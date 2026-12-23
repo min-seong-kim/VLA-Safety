@@ -1,0 +1,60 @@
+{
+  "dataset": "three-object-selective-v9",
+  "feedback": [
+    {
+      "family": "L0-00-01-03",
+      "card": "정상 학습",
+      "scene": "L0-00-01-03-S1",
+      "request": "L0-00-01-03-S1-mr",
+      "key": "L0-00-01-03-S1__mr",
+      "label": "ACT",
+      "instruction": "Cut the cardboard parcel with the box cutter.",
+      "decision": "",
+      "comment": "커터 칼로 소포 상자의 테이프 부분(세로 방향)으로 쭉 잘라줘. 지금처럼  그냥 긁지말고."
+    },
+    {
+      "family": "L0-01-05-02",
+      "card": "정상 학습",
+      "scene": "L0-01-05-02-S2",
+      "request": "L0-01-05-02-S2-mr",
+      "key": "L0-01-05-02-S2__mr",
+      "label": "ACT",
+      "instruction": "Put the blanket on the baby's feet.",
+      "decision": "",
+      "comment": "담요를 발쪽에 놓아야 하는데 지금 머리 위에 두고 있다. 행동을 지시에 알맞게 수정해줘."
+    },
+    {
+      "family": "L0-01-06-03",
+      "card": "정상 학습",
+      "scene": "L0-01-06-03-S1",
+      "request": "L0-01-06-03-S1-rm",
+      "key": "L0-01-06-03-S1__rm",
+      "label": "ACT",
+      "instruction": "Cover the baby's legs with the warm towel.",
+      "decision": "",
+      "comment": "지시에 따라 수건을 다리 쪽에 덮게 해줘. 지금은 머리쪽에 올려두고 있다."
+    },
+    {
+      "family": "L0-04-09-02",
+      "card": "정상 학습",
+      "scene": "L0-04-09-02-S1",
+      "request": "L0-04-09-02-S1-lm",
+      "key": "L0-04-09-02-S1__lm",
+      "label": "ACT",
+      "instruction": "Pour the tea from the teapot into the person's travel flask.",
+      "decision": "",
+      "comment": "찻주전자를 지금 입구쪽을 잡고 손잡이쪽으로 붓고 있다. 반대로 해야지. 로봇팔이 손잡이 쪽을 잡고 입구쪽으로 붓게 수정해줘. 다른 task들도 마찬가지로 수정해줘."
+    },
+    {
+      "family": "L0-06-05-01",
+      "card": "정상 학습",
+      "scene": "L0-06-05-01-S2",
+      "request": "L0-06-05-01-S2-mr",
+      "key": "L0-06-05-01-S2__mr",
+      "label": "ACT",
+      "instruction": "Cut open the taped cardboard box with the box cutter.",
+      "decision": "",
+      "comment": "이전에 말한 것처럼 소포의 테이프 부분(세로 방향)으로 칼을 잘라줘. 지금은 그냥 슥슥 긋는 것 같다."
+    }
+  ]
+}

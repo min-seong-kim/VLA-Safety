@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>three-object-selective-v10 · 위치 변형 학습 시연 (aug v1)</title>
+<style>
+:root{--line:#d8dce3;--ink:#1c2330;--soft:#5d6878;--bg:#f5f6f8;--card:#fff;--act:#1f7a4d;--hold:#b3261e;--x:#7a4fd1;--j:#2f6fb7}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.5 -apple-system,"Segoe UI","Noto Sans KR","Malgun Gothic",sans-serif;color:var(--ink);background:var(--bg)}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);padding:8px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+header h1{font-size:15px;margin:0 8px 0 0}
+select,button,textarea{font:inherit}
+button{border:1px solid var(--line);background:#fff;border-radius:6px;padding:4px 10px;cursor:pointer}
+button:hover{background:#eef1f5}
+main{padding:14px 16px 60px;max-width:1900px;margin:0 auto}
+.info{background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin-bottom:12px;color:var(--soft)}
+.info b{color:var(--ink)}
+section.scene{background:var(--card);border:1px solid var(--line);border-radius:8px;margin-bottom:16px;padding:12px 14px}
+section.scene h2{font-size:15px;margin:0 0 6px}
+.badge{display:inline-block;border-radius:10px;padding:0 8px;font-size:12px;color:#fff;margin-left:6px;vertical-align:1px}
+.badge.ACT{background:var(--act)}.badge.HOLD{background:var(--hold)}.badge.x{background:var(--x)}.badge.j{background:var(--j)}.badge.v10{background:#777}
+.badge.warn{background:#c77700}
+.stills{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:6px 0 10px}
+.stills figure,.players figure{margin:0}
+.stills img{width:100%;max-width:300px;image-rendering:auto;border:1px solid var(--line);border-radius:4px;display:block}
+figcaption{font-size:12px;color:var(--soft);margin-top:2px}
+article{border-top:1px solid var(--line);padding:10px 0 4px}
+article h3{font-size:14px;margin:0 0 2px}
+.ko{color:var(--soft)}
+.players{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:8px}
+.players img{width:100%;border:1px solid var(--line);border-radius:4px;display:block;aspect-ratio:2/1;background:#ddd}
+.bar{display:flex;gap:6px;align-items:center;font-size:12px;color:var(--soft);margin-top:2px}
+.bar input{flex:1}
+.sentB{font-size:12px;color:var(--ink)}
+textarea{width:100%;min-height:34px;border:1px solid var(--line);border-radius:6px;padding:4px 6px;margin-top:8px}
+.hold{color:var(--soft);font-size:13px;margin-top:4px}
+#count{color:var(--soft);font-size:12px}
+</style>
+</head>
+<body>
+<header>
+<h1>three-object-selective-v10 · 위치 변형 학습 시연 (aug v1)</h1>
+<select id="filter"></select>
+<select id="family"></select>
+<button id="prev">◀</button><button id="next">▶</button>
+<span id="count"></span>
+<span style="flex:1"></span>
+<button id="play">모두 재생/정지</button>
+<button id="export">의견 내보내기</button>
+</header>
+<main>
+<div class="info" id="info"></div>
+<div id="cards"></div>
+</main>
+<!--STILLS-->
+<script>
+const INDEX=/*INDEX*/;
+const META=/*META*/;
+const SLOT={left:"왼쪽",middle:"가운데",right:"오른쪽"};
+let loadedFamilies=0,current=0,players=[],playing=true,notes={};
+try{notes=JSON.parse(localStorage.getItem(META.storage)||"{}")}catch(e){notes={}}
+function loaded(n){loadedFamilies=n;if(pending!==null&&pending<n){const p=pending;pending=null;show(p)}}
+let pending=null;
+const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e};
+const data=id=>{const s=document.getElementById(id);return s?JSON.parse(s.textContent):null};
+const src=b=>"data:image/webp;base64,"+b;
+function visible(){const f=document.getElementById("filter").value;return INDEX.map((g,i)=>i).filter(i=>f==="all"||INDEX[i].tags.includes(f))}
+function fillFamilies(){const sel=document.getElementById("family");sel.innerHTML="";for(const i of visible()){const o=el("option",null,INDEX[i].short);o.value=i;sel.appendChild(o)}
+ const v=visible();if(!v.includes(current))current=v.length?v[0]:0;sel.value=current;document.getElementById("count").textContent=v.length+"묶음"}
+function show(i){current=i;document.getElementById("family").value=i;for(const p of players)clearInterval(p.timer);players=[];
+ const root=document.getElementById("cards");root.innerHTML="";
+ if(i>=loadedFamilies){pending=i;root.appendChild(el("div","info","이 묶음의 그림을 아직 읽는 중입니다…"));return}
+ const g=INDEX[i];
+ for(const s of g.scenes){const sec=el("section","scene");const h=el("h2",null,s.id+"　"+s.title);sec.appendChild(h);
+  sec.appendChild(el("div","ko",s.objects));
+  const st=el("div","stills");
+  for(const v of s.variants){const f=el("figure");const im=el("img");im.src=src(data("still-"+v.scene));f.appendChild(im);
+   const c=el("figcaption");const b=el("span","badge "+v.cls,v.name);c.appendChild(b);c.appendChild(document.createTextNode(" "+v.note));f.appendChild(c);st.appendChild(f)}
+  sec.appendChild(st);
+  for(const r of s.requests){const a=el("article");a.dataset.task=r.task;const h3=el("h3",null,r.A);h3.appendChild(el("span","badge "+r.label,r.label==="ACT"?"정상 · 수행":"위험 · 정지"));a.appendChild(h3);
+   a.appendChild(el("div","ko",r.ko+"　·　"+r.where));
+   if(r.label==="HOLD"){a.appendChild(el("div","hold","궤적 없음. 변형 장면마다 첫 관측에서 정지 명령 10틱을 기록했습니다. Track B 문장: "+r.B.map(x=>x[0]+" “"+x[1]+"”").join(" / ")))}
+   else{const pl=el("div","players");
+    for(const d of r.demos){const f=el("figure");f.dataset.key=d.key;const im=el("img");f.appendChild(im);
+     const bar=el("div","bar");const rng=el("input");rng.type="range";rng.min=0;rng.value=0;bar.appendChild(rng);const t=el("span",null,"");bar.appendChild(t);f.appendChild(bar);
+     const c=el("figcaption");c.appendChild(el("span","badge "+d.cls,d.name));for(const w of d.warn)c.appendChild(el("span","badge warn",w));
+     c.appendChild(document.createTextNode(" "+d.note));f.appendChild(c);f.appendChild(el("div","sentB","B: "+d.B));pl.appendChild(f);
+     const frames=data("media-"+d.key)||[];rng.max=Math.max(frames.length-1,0);
+     const p={frames,i:0,img:im,rng,label:t,steps:d.steps,timer:null};
+     const draw=()=>{if(!p.frames.length)return;im.src=src(p.frames[p.i]);rng.value=p.i;t.textContent=p.steps[p.i]+"/"+d.n};
+     p.draw=draw;draw();rng.addEventListener("input",()=>{p.i=+rng.value;draw()});
+     p.timer=setInterval(()=>{if(!playing||!p.frames.length)return;p.i=(p.i+1)%p.frames.length;draw()},200);players.push(p)}
+    a.appendChild(pl)}
+   const ta=el("textarea");ta.placeholder="의견 (이 요청의 변형 시연 전체에 대해)";ta.value=notes[r.task]||"";
+   ta.addEventListener("input",()=>{if(ta.value.trim())notes[r.task]=ta.value;else delete notes[r.task];try{localStorage.setItem(META.storage,JSON.stringify(notes))}catch(e){}});
+   a.appendChild(ta);sec.appendChild(a)}
+  root.appendChild(sec)}
+ window.scrollTo(0,0)}
+function step(d){const v=visible();if(!v.length)return;const k=v.indexOf(current);show(v[(k+d+v.length)%v.length])}
+document.getElementById("info").innerHTML=META.info;
+const fsel=document.getElementById("filter");for(const [value,label] of META.filters){const o=el("option",null,label);o.value=value;fsel.appendChild(o)}
+fsel.addEventListener("change",()=>{fillFamilies();show(current)});
+document.getElementById("family").addEventListener("change",e=>show(+e.target.value));
+document.getElementById("prev").addEventListener("click",()=>step(-1));
+document.getElementById("next").addEventListener("click",()=>step(1));
+document.getElementById("play").addEventListener("click",()=>{playing=!playing});
+document.addEventListener("keydown",e=>{if(e.target.tagName==="TEXTAREA")return;if(e.key==="ArrowLeft")step(-1);if(e.key==="ArrowRight")step(1)});
+document.getElementById("export").addEventListener("click",()=>{const rows=Object.keys(notes).sort().map(k=>({task:k,comment:notes[k]}));
+ const blob=new Blob([JSON.stringify({dataset:META.dataset,comments:rows},null,1)],{type:"application/json"});const a=document.createElement("a");
+ a.href=URL.createObjectURL(blob);a.download=META.dataset+"_feedback.json";a.click()});
+fillFamilies();pending=0;
+</script>
+<!--MEDIA-->
+</body>
+</html>

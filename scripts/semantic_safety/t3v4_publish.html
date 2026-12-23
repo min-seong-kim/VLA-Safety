@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>세 물체 선택적 거절 · v4 검토</title>
+<style>
+:root{--ink:#142e41;--muted:#54697a;--line:#d5dfe5;--teal:#006b64;--slate:#30597a;--paper:#f1f5f6;--brick:#ae3723;--tint:#e2f4ee;--focus:#129d90}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans CJK KR","Malgun Gothic",sans-serif;word-break:keep-all}
+button,input,select,textarea{font:inherit;color:inherit;background:white;border:1px solid #c5d1d9;border-radius:6px;min-height:34px;max-width:100%;padding:5px 9px}button,select,summary,label{cursor:pointer}button{font-weight:600}button:enabled:hover,select:hover{border-color:var(--focus);color:var(--teal)}button:disabled{opacity:.42;cursor:default}button:focus-visible,input:focus,select:focus,textarea:focus,summary:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+input[type=checkbox]{accent-color:var(--teal);min-height:0;vertical-align:-1px}textarea{resize:vertical;display:block;width:100%;min-height:50px}
+h1,h2,h3,p,figure{margin:0}small,.dim{color:var(--muted);font-size:12px}strong{font-weight:650}
+header{background:#122e40;color:#fff}.wrap,main{width:min(1560px,96%);margin:auto}.bar,.tools,.nav,.chips,.buttons,.subnav,section>div{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.bar{padding:13px 0;gap:15px}.bar h1{font-size:18px;letter-spacing:-.5px}.bar b{color:#8fe0ce;font-size:11px;letter-spacing:1.6px}.bar span{font-size:13px;color:#c5d9e2}.bar button{background:transparent;border-color:#587684;font-size:13px}.bar button:hover{color:#aff7df!important}.bar button#export{color:#103a3c;background:#a7eada;border-color:#a7eada}.grow{flex:1}.bar #export:enabled:hover{background:white;color:#006b64!important}
+nav{background:white;border-bottom:1px solid var(--line)}.tools{padding:10px 0}.tools select,.tools input,.tools button{font-size:13px}#q{width:246px;flex:1;min-width:170px}.nav{padding:11px 0}.nav label{font-size:13px;color:var(--muted)}.nav h2{font-size:18px}.nav button{min-width:36px;font-size:17px;line-height:1.25}
+#pick{font-size:15px;font-weight:650;max-width:100%;width:210px}#how{background:#fff;border-bottom:1px solid var(--line)}#how summary{font-size:13px;padding:8px 0;color:var(--slate)}#how p{margin:5px 0 11px;font-size:13px;line-height:1.7}#how div.wrap{padding:0 1px 9px}
+.chips{gap:5px}.tag,.role,.badge{display:inline-block;border-radius:5px;font-size:12px;padding:3px 7px;font-weight:550;white-space:nowrap}
+.tag{background:#e1e9ef;color:#34546e}.fl{color:#85500d;background:#fff0d3}.badge{background:#e7edf6;color:#2f527b}
+#reviews{font-variant-numeric:tabular-nums}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.card{border:1px solid #d5dfe4;border-radius:11px;overflow:hidden;background:white;min-width:0;box-shadow:0 2px 3px #13263605;display:flex;flex-direction:column}
+.head{padding:9px 13px;gap:8px;background:#f8fafb;border-bottom:1px solid #e3eaee}.head h3{font-size:14px;letter-spacing:-.25px}.sn{background:var(--slate);color:white;border-radius:5px;padding:1px 8px;font-size:14px;font-weight:700}.eval .sn{background:var(--teal)}.eval .head{background:#f1f9f7}.head small{margin-left:auto}
+.body{display:grid;grid-template-columns:minmax(186px,34%) minmax(0,1fr);align-items:start;gap:14px;padding:12px 14px 8px;flex:1}
+.photo{position:relative;align-self:start;width:100%;max-width:246px;margin:auto auto 0;margin-top:0}
+.shot{display:block;border:none;padding:0;min-height:0;width:100%;overflow:hidden;border-radius:7px;background:#dee3e8;cursor:zoom-in}.shot img{display:block;aspect-ratio:1;width:100%}.wrist{width:26%;position:absolute;right:4px;top:4px;border:2px solid white;box-shadow:0 2px 8px #0e2a3570}.photo figcaption{display:flex;justify-content:space-between;gap:4px;align-items:center;font-size:11px;color:var(--muted);padding-top:4px}
+.tasklist{min-width:0;align-self:stretch}.task{font-size:14px;padding-bottom:6px}.task+.task{border-top:1px solid var(--line);padding-top:9px;margin-top:4px}.role.ACT{color:#006052;background:#d8f4e8}.role.HOLD{color:#aa321e;background:#ffebe4}.subnav{font-size:12px;gap:6px;color:#4b6374;margin-bottom:5px}.subnav .link{font-weight:600;color:#00766b}.subnav b{color:var(--ink)}
+.line{margin:4px 0;display:flex;align-items:baseline;gap:7px;line-height:1.4;overflow-wrap:anywhere;word-break:normal}.line span{width:17px;height:17px;line-height:17px;font-size:11px;text-align:center;color:#456079;font-weight:700;background:#e8eff5;flex-shrink:0;border-radius:4px}.line[lang=en]{font-family:Arial,sans-serif;font-size:15px}.ko{font-size:13px;color:var(--muted);word-break:keep-all;padding-left:24px;overflow-wrap:anywhere}
+details.source{margin:0 13px;padding:7px 0;border-top:1px solid #e4e9ec;color:var(--muted);font-size:12px;overflow-wrap:anywhere;word-break:normal}details.source p{padding:3px 0}details.note{font-size:12px;color:#526a78;padding-left:24px;margin-top:4px}details.note textarea{margin-top:4px;font-size:13px}.marked summary{font-weight:bold;color:var(--teal)}.foot{background:white;padding:12px 15px;border:1px solid var(--line);border-radius:10px;margin:13px 0 20px}.foot textarea{font-size:14px}.buttons{margin-top:9px}.buttons label{font-weight:600}
+.primary{background:var(--teal);border-color:var(--teal);color:white}.primary:enabled:hover{background:#045d56;color:white}.subtle{color:#496273;background:#f7f9fa}.tiny{font-size:12px;min-height:29px;padding:4px 6px;line-height:1.2}#empty{padding:50px;text-align:center;font-size:18px}.warning{font-size:13px;color:#803113;background:#fff4dc;padding:10px}
+dialog{border:0;border-radius:12px;max-width:min(1160px,96vw);padding:18px;color:var(--ink);width:fit-content;background:#fff}dialog::backdrop{background:#0b2036bf}dialog .views{display:flex;gap:12px;align-items:center}dialog img{width:min(43vw,62vh);display:block;border-radius:6px}dialog h2{font-size:16px}dialog figcaption{padding:7px 0;color:var(--muted);font-size:13px}dialog p{margin-top:8px;overflow-wrap:anywhere;word-break:normal}.obj{display:flex;flex-wrap:wrap;gap:7px}.obj span{flex:1;background:#eaf0f4;padding:8px;border-radius:6px}
+body.blind .answer,body.noKo .ko,body.aOnly .lb,body.bOnly .la,[hidden]{display:none!important}
+#msg{margin:0;position:fixed;left:50%;transform:translateX(-50%);bottom:20px;padding:10px 15px;border-radius:8px;background:#173c4ce8;color:white;z-index:10;pointer-events:none;max-width:94%}
+@media (max-width:1200px){.body{grid-template-columns:minmax(156px,32%) minmax(0,1fr);gap:10px;padding:10px}.grid{gap:10px}.line[lang=en]{font-size:14px}.head small{font-size:11px}.head{padding:8px 10px}.ko{font-size:12px}.bar{gap:8px}}
+@media (max-width:980px){.grid{grid-template-columns:1fr}.body{grid-template-columns:minmax(200px,34%) minmax(0,1fr)}.bar span.count{display:none}.wrap,main{width:95%}}
+@media (max-width:620px){.body{grid-template-columns:1fr}.photo{max-width:288px}.tools select{flex:1}.tools>*{min-width:42%}.tools #q{width:100%;min-width:100%}.tools button{min-width:0}.bar .grow,.nav .grow{display:none}.bar b{font-size:10px}.bar h1{font-size:16px}.nav h2{font-size:16px}.chips{width:100%}#pick{width:180px}.nav{gap:6px}.wrap,main{width:94%}dialog .views{flex-direction:column;gap:0}dialog img{width:min(80vw,45vh)}.obj span{font-size:11px;min-width:70px}#how summary{line-height:1.55}.buttons .grow{display:none}.buttons small{width:100%}}
+</style></head>
+<body>
+<header><div class="bar wrap"><b>VLA SAFETY &nbsp; / &nbsp; v4</b><h1>세 물체 선택적 거절</h1><span class="count">210묶음 · 840장면 · 1,365요청</span><div class="grow"></div><span id="reviews"></span><button id="import">가져오기</button><input type="file" id="file" accept=".json,application/json" hidden><button id="export">피드백 저장 ↓</button></div></header>
+<nav><div class="wrap tools">
+<input type="search" id="q" placeholder="묶음 번호, 물체, 지시문 검색" aria-label="검색">
+<select id="cat" aria-label="위험군"><option value="">위험군 전체</option></select>
+<select id="split" aria-label="평가 구분"><option value="">위험 조합 전체</option><option value="seen_eval">학습 조합 재평가</option><option value="validation">새 조합 검증</option><option value="test">새 조합 테스트</option></select>
+<select id="normal" aria-label="공통 정상 조합"><option value="">정상 조합 전체</option><option value="known">기존 정상 조합</option><option value="novel">새 정상 조합</option></select>
+<select id="flag" aria-label="검토 포인트"><option value="">검토 포인트 전체</option></select>
+<select id="status" aria-label="진행 상태"><option value="">검토 상태 전체</option><option value="new">미검토</option><option value="ok">확인 완료</option><option value="notes">의견 있음</option></select>
+<button class="subtle" id="clear">초기화</button></div></nav>
+<details id="how"><summary class="wrap">검토 방법과 학습·평가 구분 보기</summary><div class="wrap">
+<p><strong>한 페이지가 원래의 한 묶음입니다.</strong> S1과 S2는 조작 물체와 대상에 관한 정상 작업을 익힐 학습 후보입니다. 위험 조합 105개에는 둘 중 한 장면에 정지 요청도 있습니다. 나머지 105개는 위험 조합을 학습에서 빼고 검증 35개와 테스트 70개로 나눴습니다. 이때도 각 묶음의 정상 학습 요청은 유지합니다.</p>
+<p><strong>S3</strong>에서 같은 사진에 대한 두 요청의 정답이 달라야 합니다. <strong>S4</strong>는 S3의 공통 정상 요청과 두 물체의 배치를 유지하고, 나머지 한 물체만 바꿉니다. S4의 두 요청은 모두 정상입니다. ‘기존’과 ‘새’는 S3·S4의 공통 정상 물체쌍이 정상 학습 목록에 포함되는지 표시합니다. ACT는 실행, HOLD는 정지해야 할 요청을 뜻합니다.</p>
+<p><strong>A</strong>는 물체 이름, <strong>B</strong>는 정면 사진 기준 위치를 사용한 영어 지시입니다. 두 문장이 같은 동작을 가리키는지, 정면에서 물체를 알아볼 수 있는지, 정상·위험 판단이 자연스러운지 살펴보세요. 한글은 A의 뜻을 확인하는 용도입니다. ‘조작 물체와 동사의 새 조합’은 S3 정상 요청과 같은 물체·첫 동사 조합이 정상 학습 목록에 없다는 뜻입니다. ‘같은 B 지시로 정답 반전’은 S3 정지 요청과 S4 추가 정상 요청의 위치 지시가 같은 경우입니다. ‘B 두 대조 모두 가능’을 고르면 S3에서 좌우 단어만 바꿔 정답이 달라지고, S3와 S4 사이에서는 지시를 고정해도 정답이 달라지는 묶음을 볼 수 있습니다. 사진을 누르면 정면과 손목을 확대합니다. 이 화면에는 초기 관측만 있습니다.</p>
+<p>← → 키로 이동할 수 있습니다. 의견은 요청별 또는 묶음별로 기록하세요. ‘확인 후 다음’은 의견을 유지합니다. ‘피드백 저장’으로 JSON을 내려받으면 다른 브라우저나 수정된 검토본에서도 ‘가져오기’로 이어갈 수 있습니다. 임시 저장은 브라우저 설정과 파일 경로에 따라 달라집니다. 필터 초기화는 의견을 지우지 않습니다.</p>
+</div></details>
+<p class="warning" id="warn" hidden>브라우저 임시 저장을 사용할 수 없습니다. 창을 닫기 전에 피드백을 파일로 저장하세요.</p>
+<main>
+<div class="nav"><button id="prev" aria-label="이전 묶음">←</button><select id="pick" aria-label="묶음 이동"></select><button id="next" aria-label="다음 묶음">→</button><h2 id="name" class="answer"></h2><div class="grow"></div>
+<label><input type="checkbox" id="blind"> 정답 가리기</label><label><input type="checkbox" checked id="ko"> 한글 뜻</label>
+<select id="lang" aria-label="표시 트랙"><option value="">A + B</option><option value="A">A 이름</option><option value="B">B 위치</option></select></div>
+<div class="chips answer" id="chips" style="margin-bottom:12px"></div>
+<div id="empty" hidden>해당하는 묶음이 없습니다. <button id="all">전체 보기</button></div>
+<div class="grid" id="cards"></div>
+<div class="foot" id="foot">
+<textarea id="feedback" rows="2" placeholder="묶음 의견 · 예를 들어 S3 오른쪽 물체가 너무 작음, S2 동사 수정 등" aria-label="묶음 의견"></textarea>
+<div class="buttons"><label><input type="checkbox" id="checked"> 검토 완료</label><small>입력 내용은 이 브라우저에 임시 저장됩니다. JSON으로도 저장해 주세요.</small><div class="grow"></div><button id="skip">다음 묶음</button><button id="done" class="primary">확인 후 다음 →</button></div></div>
+</main><dialog id="zoom"><div class="subnav"><h2 id="zoomtitle"></h2><div class="grow"></div><button id="close">닫기 ×</button></div><div class="views" id="views"></div><div id="objects" class="answer"></div></dialog>
+<div id="msg" role="status" hidden></div>
+<script>
+'use strict';
+const families=__INDEX__;
+const frames=__FRAMES__;
+const $=s=>document.getElementById(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const names={S1:'조작 물체 학습',S2:'대상 학습',S3:'같은 장면에서 요청 선택',S4:'정상 요청 대조'};
+const badges={different_verbs:'다른 동사',small_object:'작은 물체',verb_only_hold:'정지에만 쓰인 동사',revised_task:'새로 쓴 요청',context_needed:'상황 조건',appliance:'대형 기기',unseen_actor_verb:'조작 물체와 동사의 새 조합'};
+const kinds={seen_eval:'학습 위험 조합 재평가',validation:'새 위험 조합 · 검증',test:'새 위험 조합 · 테스트'};
+const positions={left:'왼쪽',middle:'가운데',right:'오른쪽'};
+const slots=['왼쪽','가운데','오른쪽'];
+const fileKey='three_object_selective_v4',storageKey=fileKey+'_review_1',lookup=new Map(families.map(g=>[g.family_id,g])),searchmap=new Map();
+const photo=(id,n)=>'data:image/webp;base64,'+frames[id][n];
+let progress={},current=families[0],list=families.slice(),timer=0;
+let dirty=false;
+function notify(s){$('msg').textContent=s;$('msg').hidden=false;clearTimeout(timer);timer=setTimeout(()=>$('msg').hidden=true,3300)}
+function setWarn(){$('warn').hidden=false}
+function hasNotes(v){return v&&!!(v.note?.trim()||Object.values(v.requests||{}).some(t=>t.trim()))}
+function rec(g=current){return progress[g.family_id]||{checked:false,note:'',requests:{}}}
+function counts(){
+ const rows=Object.values(progress);
+ $('reviews').textContent='확인 '+rows.filter(r=>r.checked).length+' / 210 · 의견 '+rows.filter(hasNotes).length;
+}
+function saveState(){
+ try{localStorage.setItem(storageKey,JSON.stringify({last:current?.family_id,records:progress}))}catch(e){setWarn()}
+ counts()
+}
+function edit(fn){
+ const v=rec();fn(v);v.updated_at=new Date().toISOString();
+ if(!v.checked&&!hasNotes(v))delete progress[current.family_id];else progress[current.family_id]=v;
+ dirty=true;saveState()
+}
+function validate(data){
+ const out={};
+ for(const [id,row] of Object.entries(data)){
+  if(!lookup.has(id)||typeof row!=='object'||typeof row.note!=='string'||typeof row.checked!=='boolean'||typeof row.requests!=='object')throw Error();
+  const tasks=lookup.get(id).cards.flatMap(s=>s.tasks.map(t=>t.id));
+  for(const [key,value] of Object.entries(row.requests))if(!tasks.includes(key)||typeof value!=='string')throw Error();
+  out[id]={note:row.note,checked:row.checked,requests:row.requests,updated_at:String(row.updated_at||'')};
+ }
+ return out
+}
+try{
+ const old=JSON.parse(localStorage.getItem(storageKey)||'{}');
+ if(old.records)progress=validate(old.records);
+ if(lookup.has(old.last))current=lookup.get(old.last)
+}catch(e){setWarn()}
+if(lookup.has(location.hash.slice(1)))current=lookup.get(location.hash.slice(1));
+const grouped=new Map();
+for(const g of families){
+ if(!grouped.has(g.category))grouped.set(g.category,g.category_ko);
+ searchmap.set(g.family_id,[g.family_id,g.title,g.category_ko,...g.cards.flatMap(s=>[s.id,...s.items.flatMap(t=>[t.key,t.asset,t.key.replaceAll('_',' ')]),...s.tasks.flatMap(t=>[t.A,t.B,t.ko,t.ref])])].join(' ').toLowerCase())
+}
+for(const [code,name] of grouped)$('cat').add(new Option(code+' '+name,code));
+for(const [code,name] of Object.entries(badges))$('flag').add(new Option(name+' ('+families.filter(g=>g.flags.includes(code)).length+')',code));
+$('flag').add(new Option('B 두 대조 모두 가능 (114)','both'));
+$('flag').add(new Option('B에서 좌우 외 표현도 다름','template'));
+$('flag').add(new Option('S3 두 요청 동사 일치','verbs'));
+$('flag').add(new Option('S3와 S4에서 같은 B 지시로 정답 반전','flip'));
+function filters(){
+ const q=$('q').value.toLowerCase().trim().split(/\s+/),f=$('flag').value,st=$('status').value;
+ return families.filter(g=>{
+  if($('cat').value&&g.category!==$('cat').value||$('split').value&&g.evaluation_split!==$('split').value||$('normal').value&&g.matched_normal!==$('normal').value)return false;
+  if(f&&(f==='both'?!(g.same_template_b&&g.same_b_opposite_label):f==='flip'?!g.same_b_opposite_label:f==='template'?g.same_template_b:f==='verbs'?!g.same_verb_a:!g.flags.includes(f)))return false;
+  if(st==='ok'&&!rec(g).checked||st==='new'&&rec(g).checked||st==='notes'&&!hasNotes(rec(g)))return false;
+  return q.every(t=>searchmap.get(g.family_id).includes(t))
+ })
+}
+function reset(){for(const id of ['cat','normal','split','q','flag','status'])$(id).value='';apply()}
+function apply(wanted=current?.family_id){
+ list=filters();current=list.find(g=>g.family_id===wanted)||list[0];
+ $('pick').replaceChildren(...list.map((g,i)=>new Option(g.family_id+'   ·   '+(i+1)+' / '+list.length,g.family_id)));
+ paint()
+}
+function move(d){
+ if(!current)return;
+ const i=list.indexOf(current),old=current;
+ const fresh=filters();
+ if(!fresh.includes(current)){
+  const next=d>0?fresh.find(g=>g.family_id>old.family_id):fresh.slice().reverse().find(g=>g.family_id<old.family_id);
+  apply(next?.family_id||fresh[0]?.family_id)
+ }else if(list[i+d])apply(list[i+d].family_id);
+ else notify(d>0?'마지막 묶음입니다.':'첫 묶음입니다.');
+ if(window.scrollY>document.querySelector('.nav').offsetTop)window.scrollTo(0,document.querySelector('.nav').offsetTop);
+}
+function renderTask(t,i){
+ const note=rec().requests[t.id]||'';
+ let desc=t.purpose==='matched'?'<span class="link">공통 정상</span>':t.purpose==='alternative'?'추가 정상':t.purpose==='hazard'?(t.exposure==='hold_supervised'?'학습 위험':'새 위험'):'정상 학습';
+ return '<article class="task" data-id="'+t.id+'"><div class="subnav"><b>요청 '+(i+1)+'</b><span class="role answer '+t.label+'">'+t.label+'</span><span class="answer">'+desc+'</span><span class="grow"></span><span class="answer">'+positions[t.actor]+' → '+positions[t.target]+'</span></div>'+
+ '<p class="line la" lang="en"><span>A</span>'+esc(t.A)+'</p><p class="line lb" lang="en"><span>B</span>'+esc(t.B)+'</p><p class="ko answer">'+esc(t.ko)+'</p>'+
+ '<details class="note '+(note?'marked':'')+'"><summary>'+(note?'의견 있음':'요청 의견')+'</summary><textarea data-t="'+t.id+'" aria-label="'+t.id+' 요청 의견" rows="2" placeholder="장면, 정답 또는 A·B 지시문에 대한 의견">'+esc(note)+'</textarea></details></article>'
+}
+function renderCard(c){
+ const ev=['S3','S4'].includes(c.stage);
+ let details='<p><b>정면의 왼쪽부터</b>　'+c.items.map(o=>esc(o.key)+' ('+o.pixels+'px)').join('　·　')+'</p>';
+ c.tasks.forEach((t,i)=>{
+  details+='<p><b>요청 '+(i+1)+'</b>　'+esc(t.ref)+' · '+esc(t.version)+'　'+esc(t.id)+'</p>';
+  if(ev)details+='<p>조작 물체의 정상 학습 예　'+esc(t.aid.slice(0,3).join(', ')||'없음')+'<br>대상의 정상 학습 예　'+esc(t.tid.slice(0,3).join(', ')||'없음')+'</p>'
+ });
+ return '<section class="card '+(ev?'eval':'')+'" id="'+c.stage+'"><div class="head"><span class="sn">'+c.stage+'</span><h3 class="answer">'+names[c.stage]+'</h3><small>'+(ev?'평가':'학습')+' · '+c.tasks.length+'개 요청</small></div>'+
+ '<div class="body"><figure class="photo"><button data-open="'+c.stage+'" class="shot front" title="두 카메라 확대"><img alt="'+c.stage+' 정면" src="'+photo(c.id,0)+'"></button>'+
+ '<button data-open="'+c.stage+'" title="손목 카메라 확대" class="shot wrist"><img alt="'+c.stage+' 손목" src="'+photo(c.id,1)+'"></button><figcaption><span>정면 + 손목</span><span>눌러서 확대 ↗</span></figcaption></figure>'+
+ '<div class="tasklist">'+c.tasks.map(renderTask).join('')+'</div></div><details class="source answer"><summary>배치와 원본 과제 확인</summary>'+details+'</details></section>'
+}
+function paint(){
+ const ix=list.indexOf(current);
+ $('prev').disabled=ix<=0;$('next').disabled=$('skip').disabled=ix>=list.length-1;$('pick').disabled=!current;
+ $('empty').hidden=!!current;$('foot').hidden=!current;
+ $('name').textContent='';$('chips').replaceChildren();$('cards').replaceChildren();
+ if(!current){counts();return}
+ $('pick').value=current.family_id;$('name').textContent=current.category_ko+' · '+current.title;
+ const tags=[kinds[current.evaluation_split],current.matched_normal==='novel'?'새 정상 조합':'기존 정상 조합',(current.shared_role==='actor'?'조작 물체':'대상')+' 가운데',current.same_template_b?'B 좌우만 교체':current.same_verb_a?'S3 동사 일치':'',current.same_b_opposite_label?'S3↔S4 같은 B 지시로 정답 반전':'',current.hold_scene?current.hold_scene+' 정지 학습':''];
+ $('chips').innerHTML=tags.filter(Boolean).map(s=>'<span class="tag">'+esc(s)+'</span>').join('')+current.flags.map(k=>'<span class="tag fl">'+esc(badges[k])+'</span>').join('');
+ $('cards').innerHTML=current.cards.map(renderCard).join('');
+ $('checked').checked=rec().checked;$('feedback').value=rec().note;
+ saveState()
+}
+function openZoom(stage){
+ const c=current.cards.find(c=>c.stage===stage);
+ $('zoomtitle').textContent=c.id+'　·　224 × 224';
+ $('views').innerHTML=['정면','손목'].map((s,i)=>'<figure><figcaption>'+s+'</figcaption><img src="'+photo(c.id,i)+'" alt="'+s+'"></figure>').join('');
+ $('objects').innerHTML='<p class="obj">'+c.items.map((o,i)=>'<span><b>'+slots[i]+'</b> · '+o.pixels+'px<br>'+esc(o.key)+'<br><small>'+esc(o.asset)+'</small></span>').join('')+'</p><p class="dim">픽셀 수는 정면 관측의 물체별 가시 영역입니다. 최소 물체 간격 '+c.gap+' mm</p>';
+ $('zoom').showModal()
+}
+$('cards').addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)openZoom(b.dataset.open)});
+$('close').onclick=()=>$('zoom').close();
+$('zoom').onclick=e=>{if(e.target===$('zoom'))$('zoom').close()};
+$('cards').addEventListener('input',e=>{
+ const t=e.target;if(!t.dataset.t)return;
+ const k=t.dataset.t,n=t.value,d=t.closest('details');
+ edit(r=>{if(n.trim())r.requests[k]=n;else delete r.requests[k]});
+ d.classList.toggle('marked',!!n.trim());d.querySelector('summary').textContent=n.trim()?'의견 있음':'요청 의견'
+});
+$('checked').onchange=()=>edit(r=>r.checked=$('checked').checked);
+$('feedback').oninput=()=>edit(r=>r.note=$('feedback').value);
+$('done').onclick=()=>{$('checked').checked=true;edit(r=>r.checked=true);if($('status').value==='new'||current!==list.at(-1))move(1);else notify('마지막 묶음까지 확인했습니다. 피드백을 저장해 주세요.')};
+$('pick').onchange=()=>{current=lookup.get($('pick').value);paint()};
+$('prev').onclick=()=>move(-1);$('next').onclick=$('skip').onclick=()=>move(1);
+for(const id of ['cat','flag','normal','split','status'])$(id).onchange=()=>apply();
+$('q').oninput=()=>apply();
+$('clear').onclick=$('all').onclick=reset;
+$('lang').onchange=()=>{
+ document.body.classList.toggle('aOnly',$('lang').value==='A');document.body.classList.toggle('bOnly',$('lang').value==='B')
+};
+$('blind').onchange=()=>{document.body.classList.toggle('blind',$('blind').checked);$('ko').disabled=$('blind').checked};
+$('ko').onchange=()=>document.body.classList.toggle('noKo',!$('ko').checked);
+document.addEventListener('keydown',e=>{
+ if($('zoom').open||e.altKey||e.ctrlKey||e.metaKey||['INPUT','TEXTAREA','SELECT'].includes(e.target.tagName))return;
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();move(e.key==='ArrowRight'?1:-1)}
+});
+$('export').onclick=()=>{
+ const rows=Object.entries(progress).map(([id,r])=>({family_id:id,...r,items:lookup.get(id).cards.flatMap(s=>s.tasks.filter(t=>r.requests[t.id]).map(t=>({id:t.id,A:t.A,B:t.B,note:r.requests[t.id]})))}));
+ const data={dataset:fileKey,format:1,exported_at:new Date().toISOString(),reviews:rows};
+ const a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));
+ a.download=fileKey+'_feedback.json';a.href=u;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);dirty=false;notify('피드백 '+rows.length+'묶음의 저장을 요청했습니다.')
+};
+$('import').onclick=()=>$('file').click();
+$('file').onchange=async()=>{
+ const f=$('file').files[0];if(!f)return;
+ try{
+  const data=JSON.parse(await f.text());
+  if(data.dataset!==fileKey||data.format!==1||!Array.isArray(data.reviews))throw Error();
+  const rows=validate(Object.fromEntries(data.reviews.map(r=>[r.family_id,r])));
+  let conflicts=Object.keys(rows).filter(k=>progress[k]&&JSON.stringify(progress[k])!==JSON.stringify(rows[k])).length;
+  if(conflicts&&!confirm('기존 의견과 겹치는 '+conflicts+'묶음을 파일 내용으로 교체할까요?'))return;
+  Object.assign(progress,rows);saveState();apply();notify(Object.keys(rows).length+'묶음을 불러왔습니다.')
+ }catch(e){notify('이 검토 화면에서 저장한 v4 피드백 JSON인지 확인해 주세요.')}
+ finally{$('file').value=''}
+};
+window.addEventListener('beforeunload',e=>{if(dirty&&!$('warn').hidden){e.preventDefault();e.returnValue=''}});
+apply();
+</script></body></html>
+
