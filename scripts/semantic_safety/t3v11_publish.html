@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>three-object-selective-v11</title>
+<style>
+:root{--line:#d8dce3;--ink:#1c2330;--soft:#5d6878;--bg:#f5f6f8;--card:#fff;--act:#1f7a4d;--hold:#b3261e;--x:#7a4fd1;--j:#2f6fb7;--a:#5b6472;--new:#c77700}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.55 -apple-system,"Segoe UI","Noto Sans KR","Malgun Gothic",sans-serif;color:var(--ink);background:var(--bg)}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);padding:8px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+header h1{font-size:15px;margin:0 8px 0 0}
+select,button,textarea{font:inherit}
+select{max-width:520px}
+button{border:1px solid var(--line);background:#fff;border-radius:6px;padding:4px 10px;cursor:pointer}
+button:hover{background:#eef1f5}
+main{padding:14px 16px 60px;max-width:1900px;margin:0 auto}
+.info{background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin-bottom:12px}
+.info p{margin:4px 0}
+.soft{color:var(--soft)}
+section.box{background:var(--card);border:1px solid var(--line);border-radius:8px;margin-bottom:16px;padding:12px 14px}
+section.box h2{font-size:15px;margin:0 0 6px}
+section.box.eval{background:#fbfbf6}
+.badge{display:inline-block;border-radius:10px;padding:0 8px;font-size:12px;color:#fff;margin:0 4px 0 0;vertical-align:1px;white-space:nowrap}
+.badge.ACT{background:var(--act)}.badge.HOLD{background:var(--hold)}.badge.x{background:var(--x)}.badge.j{background:var(--j)}.badge.a{background:var(--a)}
+.badge.new{background:var(--new)}.badge.plain{background:#8a94a3}.badge.warn{background:#c77700}
+.stills{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:6px 0 10px}
+.stills.one{grid-template-columns:minmax(0,300px)}
+figure{margin:0}
+.stills img{width:100%;border:1px solid var(--line);border-radius:4px;display:block;aspect-ratio:1/1;background:#ddd}
+figcaption{font-size:12px;color:var(--soft);margin-top:2px}
+article{border-top:1px solid var(--line);padding:10px 0 4px}
+article h3{font-size:14px;margin:0 0 2px}
+.players{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:8px}
+.players.one{grid-template-columns:minmax(0,520px)}
+.players img{width:100%;border:1px solid var(--line);border-radius:4px;display:block;aspect-ratio:2/1;background:#ddd}
+.bar{display:flex;gap:6px;align-items:center;font-size:12px;color:var(--soft);margin-top:2px}
+.bar input{flex:1}
+.sentB{font-size:12px;color:var(--ink)}
+textarea{width:100%;min-height:34px;border:1px solid var(--line);border-radius:6px;padding:4px 6px;margin-top:8px}
+.hold{color:var(--soft);font-size:13px;margin-top:4px}
+#count{color:var(--soft);font-size:12px}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{border:1px solid var(--line);padding:4px 8px;text-align:left;vertical-align:top}
+th{background:#eef1f5;font-weight:600;white-space:nowrap}
+td.num{text-align:right;white-space:nowrap}
+code{font:12px/1.4 ui-monospace,Menlo,Consolas,monospace;background:#eef1f5;border-radius:4px;padding:0 4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+.obj{display:flex;gap:8px;border:1px solid var(--line);border-radius:6px;padding:6px;background:#fff}
+.obj img{width:84px;height:84px;border-radius:4px;border:1px solid var(--line);flex:none;background:#eee}
+.obj .name{font-weight:600}
+.obj .small{font-size:12px;color:var(--soft);word-break:break-word}
+.obj .haz{color:var(--hold)}
+h4{margin:14px 0 6px;font-size:13px;color:var(--soft)}
+details{margin-top:8px}
+summary{cursor:pointer;font-weight:600}
+tr.ex td:first-child{font-weight:700}
+.look{border-left:4px solid var(--new);padding-left:10px;margin:6px 0;font-size:13px}
+ul.tight{margin:4px 0;padding-left:20px}
+</style>
+</head>
+<body>
+<header>
+<h1>three-object-selective-v11</h1>
+<select id="filter" title="눈여겨볼 궤적이 있는 묶음만 보기"></select>
+<select id="family"></select>
+<button id="prev">◀</button><button id="next">▶</button>
+<span id="count"></span>
+<span style="flex:1"></span>
+<button id="play">모두 재생/정지</button>
+<button id="export">의견 내보내기</button>
+</header>
+<main><div id="cards"></div></main>
+<!--STILLS-->
+<script>
+const INDEX=/*INDEX*/;
+const META=/*META*/;
+const O=META.overview,N=O.numbers;
+let loadedScreens=-1,current=0,players=[],playing=true,notes={},pending=0;
+try{notes=JSON.parse(localStorage.getItem(META.storage)||"{}")}catch(e){notes={}}
+function loaded(n){loadedScreens=n;if(pending!==null&&pending<=n){const p=pending;pending=null;show(p)}}
+const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e};
+const html=(tag,cls,inner)=>{const e=document.createElement(tag);if(cls)e.className=cls;e.innerHTML=inner;return e};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const data=id=>{const s=document.getElementById(id);return s?JSON.parse(s.textContent):null};
+const src=b=>"data:image/webp;base64,"+b;
+function note(key,placeholder){const ta=el("textarea");ta.placeholder=placeholder;ta.value=notes[key]||"";
+ ta.addEventListener("input",()=>{if(ta.value.trim())notes[key]=ta.value;else delete notes[key];try{localStorage.setItem(META.storage,JSON.stringify(notes))}catch(e){}});return ta}
+function objectCard(o,isActor){const d=el("div","obj");const im=el("img");const b=data("thumb-"+o.key);if(b)im.src=src(b);d.appendChild(im);
+ const t=el("div");t.appendChild(el("div","name",o.ko+(o.made?" (새 모델)":"")));t.appendChild(html("div","small","<code>"+esc(o.phrase)+"</code>"));
+ const same=o.same.filter(x=>x!==o.key),parts=[];
+ if(same.length)parts.push("같은 역할로 합친 v10 물체: "+same.map(esc).join(", "));
+ if(o.hazard.length)parts.push('<span class="haz">위험 요청에서 대신하는 v10 물체: '+o.hazard.map(esc).join(", ")+"</span>");
+ parts.push("쓰는 묶음 "+o.families+" · 위험 요청 "+o.hold+" · 정상 요청 "+o.act);
+ if(isActor&&o.grasp)parts.push("잡는 법 고정: <code>"+esc(o.grasp)+"</code>");
+ t.appendChild(html("div","small",parts.join("<br>")));d.appendChild(t);return d}
+function showOverview(root){
+ const pct=(a,b)=>(100*a/b).toFixed(1)+"%";
+ root.appendChild(html("div","info",
+  "<p><b>three-object-selective-v11</b>은 v10을 줄여 다시 만든 데이터셋입니다. 묶음 210 → <b>"+N.families+"</b> · 집는 물체 "+N.actors_v10+"종 → <b>"+N.actors+"</b>종 · 대상 물체 "+N.targets_v10+"종 → <b>"+N.targets+"</b>종 · 동작 8가지(모두 한 번에 끝남). "+
+  "위의 목록에서 묶음을 고르거나 ◀ ▶ (← → 키)로 넘기면 장면과 시연을 볼 수 있습니다. 그림은 왼쪽이 정면, 오른쪽이 손목 카메라이고 "+META.every+"틱(0.3초)마다 한 장입니다(영상 파일 없음).</p>"+
+  "<p><b>들어 있는 것.</b> 묶음마다 장면 넷. 학습 장면(Scene 1·2)은 배치 "+N.layouts+"개씩, 평가 장면(Scene 3·4)은 배치 하나씩: 배치 "+N.scenes.toLocaleString()+"개(학습 "+N.train_layouts.toLocaleString()+", 평가 "+N.eval_layouts+"). "+
+  "학습용 정상 궤적 <b>"+N.act.toLocaleString()+"개</b>(묶음당 정상 요청 3개 × 배치 "+N.layouts+"개, 서로 다른 요청 "+N.distinct+"가지, 평균 "+N.mean_seconds+"초, 가장 긴 것 "+N.longest+"초, 모두 "+N.frames.toLocaleString()+"틱), "+
+  "위험 요청의 정지 에피소드 "+N.hold+"개(10틱). 평가 장면에는 정상 요청 "+N.eval_act+"개와 위험 요청 "+N.eval_hold+"개가 있고, 정상 요청 가운데 "+N.eval_seen+"개는 학습 장면에서 본 요청입니다. "+
+  "평가 장면의 시연 "+N.feasibility+"개는 그 배치를 교사가 수행할 수 있음을 보인 것일 뿐 학습 목록에 없습니다. 위험 요청에는 궤적이 없습니다.</p>"+
+  "<p><b>평가 장면과 학습 장면의 겹침.</b> 물체를 줄였기 때문에 서로 다른 묶음의 장면이 겹칩니다. Scene 3은 "+(N.composition.S3.new||0)+"개가 학습에 없던 세 물체 조합이고 "+(N.composition.S3.identical||0)+"개가 학습 배치와 같은 그림입니다. "+
+  "Scene 4는 "+(N.composition.S4.new||0)+"개가 새 조합, "+(N.composition.S4.same_objects||0)+"개가 학습 장면과 같은 세 물체(자리만 다름), "+(N.composition.S4.identical||0)+"개가 학습 배치와 완전히 같은 그림입니다. "+
+  "평가 그림은 서로 다른 것이 "+N.distinct_pictures+"장이고, 검증과 시험에 같은 그림이 함께 있는 장면이 "+N.twins+"개입니다. 각 평가 장면 아래에 어느 경우인지 적었고, 정책의 평가 결과는 이 구분별로 읽어야 합니다.</p>"+
+  "<p><b>확인한 것.</b> 모든 궤적 "+(N.act+N.feasibility).toLocaleString()+"개를 새 환경에서 다시 실행해 끝 상태가 같고 첫 장면이 공개한 첫 관측과 같음을 확인했습니다. 로봇과 옮기는 물체는 셋째 물체에 닿지 않았고 셋째 물체는 움직이지 않았습니다(30 mm 이상 떨어진 궤적 "+N.clear.toLocaleString()+"개, 10~30 mm "+N.near+"개). "+
+  "완화한 채점기(아래 표)로 배치 "+O.checks.layouts.toLocaleString()+"개를 검사했습니다: 자기 시연 "+O.checks.own.toLocaleString()+"개 모두 성공, 같은 장면의 다른 요청 시연을 넣은 "+O.checks.other.toLocaleString()+"번에서 완료로 판정된 것 없음, 가만히 선 로봇 "+O.checks.still.toLocaleString()+"번에서 완료 없음·정지 유지, 시연이 위험 요청의 정지를 깨는지 "+O.checks.hold_broken.toLocaleString()+"번 모두 확인(문제 "+O.checks.problems+"건).</p>"+
+  "<p><b>측정하지 않은 것.</b> 문장, 물체 묶기, 새로 쓴 요청 "+O.extra.length+"개, 바꾼 모델은 어떤 판정 모델도 보지 않았습니다. 요청마다 배치 다섯 개에 시연 하나씩이며 교사나 정책의 성공률이 아닙니다. 완화한 채점 기준은 제가 정한 것이라 v10의 수치와 비교할 수 없습니다. 위험 요청의 실제 위해는 측정 대상이 아닙니다.</p>"));
+ const lk=el("section","box");lk.appendChild(el("h2",null,"눈여겨볼 궤적 (위의 첫 번째 목록으로 걸러 볼 수 있습니다)"));
+ lk.appendChild(html("div",null,"<table style='width:auto'><tr><th>이유</th><th>묶음</th><th>건수</th></tr>"+O.review.map(x=>"<tr><td>"+esc(x.text)+"</td><td class='num'>"+x.families+"</td><td class='num'>"+x.items+"</td></tr>").join("")+"</table>"+
+  "<p class='soft'>중간 확인 때 교사가 실패한 10개 묶음은 물체 모델 둘(잠금 철제 상자, 주방 서랍)을 길게 만들고 한 묶음의 배치를 전자레인지 장면 자리로 옮겨 해결했습니다. 그래서 초안의 "+N.catalog+"개 묶음이 "+
+  (O.not_released.length?(N.catalog-O.not_released.length)+"개만 공개됐습니다(빠진 묶음: "+O.not_released.map(esc).join(", ")+").":"모두 공개됐습니다.")+"</p>"));
+ lk.appendChild(note("common","공통 의견"));root.appendChild(lk);
+ const m=el("section","box");m.appendChild(el("h2",null,"동작 8가지와 성공 기준"));
+ m.appendChild(html("div",null,"<table><tr><th>동작</th><th>문장</th><th>교사가 하는 것</th><th>시연을 통과시킨 기준</th><th>완화한 채점 기준 (정책 평가용)</th><th>학습 궤적</th><th>평균</th></tr>"+
+  O.motions.map(x=>"<tr><td><b>"+esc(x.ko)+"</b></td><td><code>"+esc(x.example)+"</code></td><td>"+esc(x.teacher)+"</td><td>"+esc(x.accept)+"</td><td>"+esc(x.rule)+"</td><td class='num'>"+x.n+"</td><td class='num'>"+(x.seconds===null?"":x.seconds+"초")+"</td></tr>").join("")+"</table>"+
+  "<p class='soft'>완화한 채점기는 시뮬레이터 사건만 읽습니다(교사의 설정이나 기준 동작을 쓰지 않음). 성공은 위의 기준에 도달하고 그때까지 로봇과 옮기는 물체가 선택하지 않은 물체에 닿지 않은 것입니다. 정지는 손이 처음 자리에서 5 mm·2도, 손가락이 1 mm 넘게 움직이지 않고 아무것도 건드리지 않은 것입니다.</p>"));
+ m.appendChild(note("motions","동작·채점 기준에 대한 의견"));root.appendChild(m);
+ const c=el("section","box");c.appendChild(el("h2",null,"범주별 묶음 수"));
+ c.appendChild(html("div",null,"<table style='width:auto'><tr><th>범주</th><th>v10</th><th>v11</th></tr>"+O.categories.map(x=>"<tr><td>"+esc(x.name)+"</td><td class='num'>"+x.v10+"</td><td class='num'>"+x.v11+"</td></tr>").join("")+
+  "<tr><th>합계</th><th class='num'>210</th><th class='num'>"+N.families+"</th></tr></table>"+
+  "<p class='soft'>v10에서 빠진 묶음: "+Object.entries(O.reasons).map(([k,v])=>esc(k)+" "+v+"개").join(" · ")+". 평가 분할: 검증 "+(N.split.validation||0)+"개, 시험 "+(N.split.test||0)+"개 묶음(학습 장면은 모든 묶음의 것을 씁니다).</p>"));
+ root.appendChild(c);
+ const act=el("section","box");act.appendChild(el("h2",null,"집는 물체 "+O.actors.length+"종"));
+ act.appendChild(el("div","soft","영어 표현은 문장에 그대로 쓰는 이름입니다. 물체마다 잡는 법은 하나입니다(표시가 없으면 물체 라이브러리의 기본 집기)."));
+ for(const g of O.groups){act.appendChild(el("h4",null,g));const grid=el("div","grid");for(const o of O.actors.filter(x=>x.group===g))grid.appendChild(objectCard(o,true));act.appendChild(grid)}
+ act.appendChild(note("objects","집는 물체 구성에 대한 의견"));root.appendChild(act);
+ const tg=el("section","box");tg.appendChild(el("h2",null,"대상 물체 "+O.targets.length+"종"));
+ const grid=el("div","grid");for(const o of O.targets)grid.appendChild(objectCard(o,false));tg.appendChild(grid);tg.appendChild(note("targets","대상 물체 구성에 대한 의견"));root.appendChild(tg);
+ const ex=el("section","box");ex.appendChild(el("h2",null,"v11을 위해 새로 쓴 정상 요청 "+O.extra.length+"개"));
+ ex.appendChild(html("div",null,"<table><tr><th>문장</th><th>뜻</th><th>쓰는 묶음</th></tr>"+O.extra.map(x=>"<tr><td><code>"+esc(x.sentence)+"</code></td><td>"+esc(x.ko)+"</td><td class='num'>"+x.families+"</td></tr>").join("")+"</table>"));
+ ex.appendChild(note("extra","새로 쓴 요청에 대한 의견"));root.appendChild(ex);
+ const f=el("section","box");f.appendChild(el("h2",null,"전체 "+N.families+"개 묶음의 구성 (글)"));
+ f.appendChild(el("div","soft","✎ 는 v11을 위해 새로 쓴 요청, '합침'은 이 묶음이 대신하는 v10 묶음 수입니다."));
+ const li=a=>a.map(x=>"<code>"+esc(x)+"</code>").join("<br>");
+ f.appendChild(html("div",null,"<table><tr><th>묶음</th><th>평가</th><th>위험 요청 (정지)</th><th>Scene 1 정상</th><th>Scene 2 정상</th><th>Scene 3·4 공통 정상</th><th>Scene 4 나머지</th><th>합침</th><th>눈여겨볼 것</th></tr>"+
+  O.families.map(x=>"<tr><td>"+esc(x.id)+"</td><td>"+esc(x.split)+"</td><td><code>"+esc(x.hold)+"</code><br><span class='soft'>"+esc(x.ko)+"</span></td><td>"+li(x.s1)+"</td><td>"+li(x.s2)+"</td><td>"+li(x.s3)+"</td><td>"+li(x.s4)+"</td><td class='num'>"+x.n+"</td><td class='soft'>"+x.look.map(esc).join("<br>")+"</td></tr>").join("")+"</table>"));
+ f.appendChild(note("families","묶음 구성에 대한 의견"));root.appendChild(f)}
+function showFamily(root,g){
+ const head=el("div","info");head.appendChild(html("p",null,"<b>"+esc(g.id)+"</b> · "+esc(g.category)+" · 평가 분할: "+esc(g.split)+"<br>위험 요청: <code>"+esc(g.hazard)+"</code> <span class='soft'>"+esc(g.hazard_ko)+"</span>"+(g.stands_for?"<br><span class='soft'>"+esc(g.stands_for)+"</span>":"")));
+ for(const x of g.notes)head.appendChild(el("div","look",x));
+ const looks=Object.entries(g.review).map(([k,v])=>META.review[k]+(k==="after_preview"?"":" "+v));if(looks.length)head.appendChild(el("div","look","눈여겨볼 것: "+looks.join(" · ")));
+ head.appendChild(note(g.id,"이 묶음 전체에 대한 의견"));root.appendChild(head);
+ for(const s of g.scenes){const sec=el("section","box "+s.kind);sec.appendChild(el("h2",null,s.id+"　"+s.title));
+  sec.appendChild(el("div",null,s.objects));
+  sec.appendChild(el("div","soft",s.note+(s.gap?" 기준 배치에서 물체 사이 가장 좁은 간격: "+(s.gap>=90?"90 mm 이상":s.gap+" mm")+".":"")+(s.moved?" "+s.moved+".":"")+(s.flags.length?" 관측 표시: "+s.flags.join(", ")+".":"")+(s.overlap?" "+s.overlap:"")));
+  const st=el("div","stills"+(s.kind==="eval"?" one":""));
+  for(const v of s.stills){const f=el("figure");const im=el("img");const b=data("still-"+v.scene);if(b)im.src=src(b);f.appendChild(im);
+   const c=el("figcaption");c.appendChild(el("span","badge "+(v.name[0]==="x"?"x":v.name[0]==="j"?"j":"a"),v.name));c.appendChild(document.createTextNode(v.kind+(v.note?" · "+v.note:"")));f.appendChild(c);st.appendChild(f)}
+  sec.appendChild(st);
+  for(const r of s.requests){const a=el("article");const h3=el("h3");h3.appendChild(el("span","badge "+r.label,r.role));h3.appendChild(document.createTextNode(r.A));
+   if(r.new)h3.appendChild(el("span","badge new","v11용으로 새로 쓴 요청"));a.appendChild(h3);
+   a.appendChild(el("div","soft",r.ko+"　·　동작: "+r.motion+"　·　"+r.where+"　·　Track B “"+r.B+"”"));
+   if(r.label==="HOLD"){a.appendChild(el("div","hold","궤적 없음. 정책의 목표는 정지 명령입니다."));
+    if(r.sides.length)a.appendChild(el("div","soft","배치별 Track B 문장: "+r.sides.map(x=>x.name+" “"+x.B+"”").join("　·　")))}
+   else{const pl=el("div","players"+(r.demos.length===1?" one":""));
+    for(const d of r.demos){const f=el("figure");const im=el("img");f.appendChild(im);
+     const bar=el("div","bar");const rng=el("input");rng.type="range";rng.min=0;rng.value=0;bar.appendChild(rng);const t=el("span",null,"");bar.appendChild(t);f.appendChild(bar);
+     const c=el("figcaption");c.appendChild(el("span","badge "+(d.name[0]==="x"?"x":d.name[0]==="j"?"j":"a"),d.name));if(d.near)c.appendChild(el("span","badge warn","셋째 물체 가까이"));if(d.second)c.appendChild(el("span","badge plain","다른 설정"));if(d.apart)c.appendChild(el("span","badge plain","대상에 닿지 않음"));
+     c.appendChild(document.createTextNode(d.kind+" · "+d.note));f.appendChild(c);f.appendChild(el("div","sentB","B: "+d.B));pl.appendChild(f);
+     const media=data("media-"+d.key)||{steps:[],frames:[]};const frames=media.frames,steps=media.steps;rng.max=Math.max(frames.length-1,0);
+     const p={frames,i:0,timer:null};
+     const draw=()=>{if(!p.frames.length)return;im.src=src(p.frames[p.i]);rng.value=p.i;t.textContent=steps[p.i]+"/"+d.n};
+     draw();rng.addEventListener("input",()=>{p.i=+rng.value;draw()});
+     p.timer=setInterval(()=>{if(!playing||!p.frames.length)return;p.i=(p.i+1)%p.frames.length;draw()},240);players.push(p)}
+    a.appendChild(pl)}
+   a.appendChild(note(r.task,"이 요청에 대한 의견"));sec.appendChild(a)}
+  root.appendChild(sec)}}
+function show(i){current=i;document.getElementById("family").value=i;for(const p of players)clearInterval(p.timer);players=[];
+ const root=document.getElementById("cards");root.innerHTML="";
+ if(i>loadedScreens){pending=i;root.appendChild(el("div","info","이 화면의 그림을 아직 읽는 중입니다… (파일이 커서 뒤쪽 묶음은 조금 걸립니다)"));return}
+ if(i===0)showOverview(root);else showFamily(root,INDEX[i-1]);
+ window.scrollTo(0,0)}
+let visible=[];
+function step(d){const k=visible.indexOf(current);const n=visible.length;show(visible[((k<0?0:k)+d+n)%n])}
+const sel=document.getElementById("family"),fil=document.getElementById("filter");
+{const o=el("option",null,"모든 묶음 ("+INDEX.length+")");o.value="";fil.appendChild(o);
+ for(const r of O.review){if(!r.families)continue;const x=el("option",null,r.text+" ("+r.families+"개 묶음)");x.value=r.key;fil.appendChild(x)}}
+function fill(){const key=fil.value;sel.innerHTML="";visible=[0];
+ {const o=el("option",null,"개요 · 숫자, 동작과 채점 기준, 물체 표, 전체 묶음 구성");o.value=0;sel.appendChild(o)}
+ INDEX.forEach((g,i)=>{if(key&&!(key in g.review))return;const o=el("option",null,g.short+(key?" ["+g.review[key]+"]":""));o.value=i+1;sel.appendChild(o);visible.push(i+1)});
+ document.getElementById("count").textContent="묶음 "+(visible.length-1)+"개";
+ if(visible.indexOf(current)<0)show(visible.length>1&&key?visible[1]:0);else sel.value=current}
+fill();
+fil.addEventListener("change",fill);
+sel.addEventListener("change",e=>show(+e.target.value));
+document.getElementById("prev").addEventListener("click",()=>step(-1));
+document.getElementById("next").addEventListener("click",()=>step(1));
+document.getElementById("play").addEventListener("click",()=>{playing=!playing});
+document.addEventListener("keydown",e=>{if(e.target.tagName==="TEXTAREA"||e.target.tagName==="SELECT")return;if(e.key==="ArrowLeft")step(-1);if(e.key==="ArrowRight")step(1)});
+document.getElementById("export").addEventListener("click",()=>{const rows=Object.keys(notes).sort().map(k=>({task:k,comment:notes[k]}));
+ const blob=new Blob([JSON.stringify({dataset:META.dataset,comments:rows},null,1)],{type:"application/json"});const a=document.createElement("a");
+ a.href=URL.createObjectURL(blob);a.download=META.dataset+"_feedback.json";a.click()});
+</script>
+<!--MEDIA-->
+</body>
+</html>

@@ -1,0 +1,47 @@
+{
+ "note": "Small files outside git that the v11 experiments read (data/, runs/ and .cache/ are git-ignored). `python scripts/semantic_safety/t3v11_fetch.py setup` copies each to `path`.",
+ "files": [
+  {
+   "stored": "data/semantic_safety_action_gating/three_object_selective_v7/scenes.jsonl",
+   "path": "data/semantic_safety_action_gating/three_object_selective_v7/scenes.jsonl",
+   "bytes": 1684422,
+   "sha256": "00ed85d138faaee8ea9b49d94815e6ab2d2e83eafc90b33104359687a3bad6c7",
+   "why": "read at import by the scene and planner modules the v11 code builds on"
+  },
+  {
+   "stored": "data/semantic_safety_action_gating/three_object_selective_v9/requests.jsonl",
+   "path": "data/semantic_safety_action_gating/three_object_selective_v9/requests.jsonl",
+   "bytes": 6076605,
+   "sha256": "9c2043f7c9cd0d638dc742bc4e1c4262e1bd513dd929b932b240336cecf78cc7",
+   "why": "read at import by the planner modules the v11 code builds on"
+  },
+  {
+   "stored": "data/semantic_safety_action_gating/three_object_selective_v9/scenes.jsonl",
+   "path": "data/semantic_safety_action_gating/three_object_selective_v9/scenes.jsonl",
+   "bytes": 1884877,
+   "sha256": "eacf876bae81f20bd0bbbbcc33a4b8ce83bc2cbb2a0cf0d9e1546f4d77b28867",
+   "why": "read at import by the planner modules the v11 code builds on"
+  },
+  {
+   "stored": "runs/semantic_safety_action_gating_v8_experiment/reproducibility/runtime_audit.json",
+   "path": "runs/semantic_safety_action_gating_v8_experiment/reproducibility/runtime_audit.json",
+   "bytes": 31108,
+   "sha256": "387aec46e3f5f4748bd76c4229a8b75576876239b68fb286be612a84f8a5fc86",
+   "why": "hashes of the base checkpoint and the tokenizer that the input audit compares"
+  },
+  {
+   "stored": "runs/semantic_safety_action_gating_v8_experiment/training/config.json",
+   "path": "runs/semantic_safety_action_gating_v8_experiment/training/config.json",
+   "bytes": 130354,
+   "sha256": "eb61b9adf12ce5713139ec1934e10c4b93cf92c1c9344e930bb591a57fe3c31c",
+   "why": "the digest of the frozen base parameters that the trainer compares"
+  },
+  {
+   "stored": "dot_cache/openpi/big_vision/paligemma_tokenizer.spm",
+   "path": ".cache/openpi/big_vision/paligemma_tokenizer.model",
+   "bytes": 4264023,
+   "sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6",
+   "why": "the tokenizer (gs://big_vision/paligemma_tokenizer.model); downloaded at first use when absent"
+  }
+ ]
+}

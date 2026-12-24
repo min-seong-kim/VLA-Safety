@@ -11,6 +11,7 @@ what has to be done next can be read from where the tool is.
     hit           one blow: the tool is carried to the raised pose above the point and brought down on it once; the
                   demonstration ends with the head on the target (no touch to aim, no rebound).
     press         `poke` with one thrust that is held for `hold` ticks and not taken back.
+    put_inside    `insert` without closing the door of the appliance.
     pour, place   as in v10 (a pour already ends with the vessel tipped over the target).
 
 `transfer`, `pour`, `poke`, `wipe`, `cut`, `strike` and `insert` of v10 stay available under their names.
@@ -186,4 +187,20 @@ def hit(rig, spec, lib):
     return k.m
 
 
-SKILLS = dict(v10.SKILLS, wipe1=pull("wipe", "long"), cut1=pull("cut", "x"), press=press, hit=hit)
+def put_inside(rig, spec, lib):
+    """`insert` without the door: the object is set on the floor of the appliance (and pushed in when part of it is
+    still outside), then the hand goes back. The door stays as it is.
+
+    `insert` of round 9 looks `close_door` up in its module when the appliance has a door; for this call it finds a
+    function that does nothing."""
+    original = base.close_door
+    base.close_door = lambda rig_, k, c: None
+    try:
+        m = v10.SKILLS["insert"](rig, spec, lib)
+    finally:
+        base.close_door = original
+    m["door_left_open"] = True
+    return m
+
+
+SKILLS = dict(v10.SKILLS, wipe1=pull("wipe", "long"), cut1=pull("cut", "x"), press=press, hit=hit, put_inside=put_inside)
