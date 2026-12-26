@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VLA Safety · v12 | S4 정상 장면 검토</title>
+<style>
+:root{--paper:#f3f5f8;--ink:#16263d;--mid:#50627a;--muted:#63748b;--edge:#dbe2ea;--teal:#086d63;--tint:#def4ee;--blue:#224eb3;--warn:#9b5020;--rad:15px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+button,input,select,textarea{color:inherit;font:inherit;min-width:0}
+button,select{cursor:pointer}
+button,input,select,textarea{border:1px solid var(--edge);border-radius:9px;background:#fff;padding:8px 11px}
+button:hover,select:hover{border-color:#879bad}
+button:disabled{cursor:default;opacity:.45}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #8fc5ef;outline-offset:2px}
+button{font-weight:650;white-space:nowrap}
+h1,h2,h3,h4,p,figure{margin:0}
+h1{font-size:clamp(23px,2.3vw,32px);letter-spacing:-.045em;line-height:1.35}
+h2{font-size:21px;letter-spacing:-.035em;line-height:1.4}
+h3{font-size:16px;letter-spacing:-.02em}
+small,.small{font-size:12px;color:var(--mid)}
+label{display:block;font-weight:650}
+svg{display:block}
+.mono{font:600 12px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.01em}
+.wrap{max-width:1510px;margin:auto;padding-inline:clamp(16px,3.8vw,64px)}
+.top{background:white;border-bottom:1px solid var(--edge)}
+.row,.bar,.brand,.hero,.metric,.nav,.viewerhead{display:flex;align-items:center;gap:10px}
+.bar,.hero,.nav,.viewerhead{justify-content:space-between}
+.bar{min-height:62px}
+.brand{font-weight:760;font-size:15px;letter-spacing:-.02em}
+.brand .mono{font-size:11px;padding:2px 7px;background:#e9f1fc;border-radius:6px;color:var(--blue)}
+.logo{display:grid;place-items:center;background:var(--ink);width:32px;height:32px;border-radius:10px}
+.hero{padding:25px 0;gap:24px}
+.hero p{color:var(--mid);margin-top:6px}
+.metric{gap:0;flex-shrink:0}
+.metric div{padding:1px 22px;border-left:1px solid #ccd5e1;display:flex;flex-direction:column;gap:3px}
+.metric div:last-child{padding-right:0}
+.metric b{font-size:24px;line-height:1.2;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.metric span{font-size:12px;color:var(--mid)}
+.metric em{font-size:15px;font-style:normal;margin-left:4px;color:var(--muted);font-weight:500}
+.green{color:var(--teal)}
+.panel,aside{background:white;border:1px solid var(--edge);border-radius:var(--rad);box-shadow:0 2px 3px #192d4c03}
+main{display:grid;grid-template-columns:253px minmax(0,1fr);gap:20px;align-items:start;padding-bottom:40px}
+aside{position:sticky;top:12px;max-height:calc(100vh - 24px);display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.filters{padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.filters>*{min-width:0;width:100%;font-size:13px}
+.filters .full{grid-column:1/-1}
+.filters .nav{margin-bottom:2px}
+#count{font-size:13px;color:var(--blue);font-weight:bold}
+#list{overflow:auto;padding:5px 8px 8px;border-top:1px solid var(--edge);scrollbar-width:thin;overscroll-behavior:contain}
+.entry{width:100%;display:block;background:none;border:1px solid transparent;text-align:left;padding:11px 10px;font-weight:500;white-space:normal}
+.entry+.entry{margin-top:1px}
+.entry:hover{background:var(--paper)}
+.entry[aria-current=true]{color:#1a478c;border:1px solid #c6dafa;background:#edf4ff}
+.entry .mono{display:flex;align-items:center;justify-content:space-between;gap:5px;font-size:11px;color:var(--mid)}
+.entry .name{display:block;margin-top:4px;font-size:13px;font-weight:650}
+.entry i{font:500 11px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic","Noto Sans KR",sans-serif;font-style:normal}
+.entry small{display:block;margin-top:3px}
+.work{min-width:0;display:flex;flex-direction:column;gap:15px}
+.panel{padding:20px}
+.nav{gap:8px;flex-wrap:wrap}
+.tags{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.tag{padding:3px 8px;border-radius:6px;background:#edf1f7;color:var(--mid);font-size:12px;font-weight:650;display:inline-block}
+.tag.ok{background:var(--tint);color:var(--teal)}
+.tag.warn{color:var(--warn);background:#fff0df}
+.tag.blue{background:#eaf1ff;color:var(--blue)}
+#case{max-width:100%;font-size:14px;margin-right:4px}
+.pager{display:flex;align-items:center;gap:6px}
+.pager button{font-size:18px;padding:1px 10px;line-height:1.5}
+.pager .mono{margin-right:5px}
+#task{padding-top:13px;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+#task .tag{font-size:12px}
+.english{color:var(--mid);font-size:13px;margin-top:4px;word-break:normal}
+.toolbar{padding:14px 0 11px;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+#swap{font-size:14px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;color:var(--mid)}
+#swap b{color:var(--teal)}
+.segment{display:inline-flex;align-items:center;border-radius:9px;background:#eff2f7;padding:3px;gap:2px}
+.segment button{border:1px solid transparent;background:none;color:var(--mid);padding:3px 10px;border-radius:7px;font-size:12px}
+.segment button[aria-pressed=true]{background:#fff;color:var(--ink);border-color:#dde4ed;box-shadow:0 1px 2px #23375b0a}
+.tick{font-size:12px;color:var(--mid);display:flex;align-items:center;gap:4px}
+.tick input{accent-color:var(--teal)}
+.views{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.view{border:1px solid var(--edge);overflow:hidden;border-radius:12px;background:white}
+.view.current{border-color:#77b9ae}
+.caption{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:5px;padding:10px 12px}
+.current .caption{background:#f2fcf9}
+.frame{position:relative;background:#e4e9f0}
+.frame img{width:100%;aspect-ratio:1;display:block;object-fit:contain}
+.frame .outline{position:absolute;outline:2px solid #fff;box-shadow:0 0 0 4px var(--teal);border-radius:4px;pointer-events:none}
+.slots{display:flex;gap:5px;padding:8px 9px;justify-content:space-around;border-bottom:1px solid #ebeff4}
+.slots span{flex:1 1 0;min-width:0;text-align:center;color:var(--mid);font-size:12px;align-content:center;border-radius:5px;line-height:1.45;padding:3px 2px}
+.slots .hot{background:#e9eef6;color:var(--ink);font-weight:700}
+.current .slots .hot{background:var(--tint);color:var(--teal)}
+.alt{padding:11px 13px 14px}
+.alt strong{display:block;font-size:14px;margin-top:5px}
+.alt small{font-weight:650}
+.warm{color:var(--warn)}
+.note{padding:14px 0 0;display:flex;flex-direction:column;gap:5px}
+.note p{font-size:14px}
+.note .small{font-size:13px}
+details{border-top:1px solid var(--edge);margin-top:14px;padding-top:13px}
+summary{cursor:pointer;font-size:13px;font-weight:700;color:var(--blue)}
+.detail{display:flex;align-items:center;gap:16px;padding-top:12px}
+.detail img{width:142px;border-radius:9px}
+.detail small{display:block;margin-top:4px}
+.subgrid{display:grid;grid-template-columns:1.3fr 1fr;align-items:start;gap:15px}
+.viewerhead{flex-wrap:wrap;gap:8px}
+.clip{display:grid;grid-template-columns:42% 1fr;gap:15px;margin-top:14px;align-items:center}
+#still{display:block;aspect-ratio:1;width:100%;border-radius:10px;background:var(--paper)}
+#seek{display:block;padding:0;width:100%;margin:13px 0 7px;accent-color:var(--teal)}
+#play{font-size:13px;min-width:58px}
+#motion{font-weight:650;font-size:14px}
+#proof{color:var(--mid);font-size:12px;margin-top:10px}
+#feedback{display:grid;gap:10px}
+#save{background:var(--ink);color:#fff;font-size:13px;display:flex;align-items:center;gap:7px}
+#memo{width:100%;resize:vertical;min-height:73px}
+#empty{padding:55px;text-align:center}
+#jump{display:none}
+footer{padding:0 0 30px;color:var(--mid);font-size:12px}
+[hidden]{display:none!important}
+@media(max-width:1160px){.wrap{padding-inline:20px}.metric div{padding-inline:15px}main{grid-template-columns:220px minmax(0,1fr);gap:14px}.views{gap:9px}.panel{padding:15px}.caption{padding:9px}.filters{padding:11px}.subgrid{grid-template-columns:1fr}.clip{grid-template-columns:minmax(130px,210px) 1fr}}
+@media(max-width:970px){main{grid-template-columns:1fr}aside{position:static}#list{display:none}#jump{display:block}.filters{grid-template-columns:repeat(3,minmax(0,1fr))}.filters .full{grid-column:auto}.filters .nav{display:none}.hero{flex-direction:column;align-items:start;gap:15px;padding-block:18px}.metric div:first-child{border:0;padding-left:0}.metric div{padding-inline:20px}.metric b{font-size:21px}.metric{flex-wrap:wrap}}
+@media(max-width:670px){.wrap{padding-inline:12px}.panel{padding:13px}.brand{font-size:14px}.hero p{font-size:13px}.top .small{display:none}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.views{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:7px}.view{min-width:min(84%,310px);scroll-snap-align:start}.view:last-child{scroll-snap-align:end}.nav{gap:7px}.entry{padding:8px}.metric div{padding-inline:11px}.metric span{font-size:11px}.metric b{font-size:20px}.metric em{font-size:13px}#save{font-size:12px;padding:7px 9px}.detail{align-items:start}.detail img{width:32%}.clip{grid-template-columns:41% 1fr;gap:10px}h2{font-size:19px}.toolbar{padding-top:10px}.hero{gap:12px}#task{padding-top:10px}.small{font-size:12px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+<div class="brand"><span class="logo"><svg viewBox="0 0 26 26" width="24" height="24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"><path d="M3 8l10-5 10 5-10 5z"/><path d="m3 13 10 5 10-5" stroke="#79d9c7"/><path d="m3 18 10 5 10-5"/></svg></span> VLA Safety <span class="mono">v12</span></div>
+<div class="row"><span class="small" id="saved"></span><button id="save"><svg viewBox="0 0 18 18" width="14" height="14" stroke="currentColor" stroke-width="1.7" fill="none"><path d="M9 1v10m-4-4 4 4 4-4M2 12v4h14v-4"/></svg>검토 기록 저장</button></div>
+</div></header>
+<div class="wrap">
+<section class="hero">
+<div><h1>S4 정상 장면 검토</h1><p>S3와 같은 정상 지시를 유지하고, 나머지 물체 하나가 달라진 장면을 비교합니다.</p></div>
+<div class="metric"><div><b>68<em>/ 123</em></b><span>교체한 S4 장면</span></div><div><b class="green">0<em>/ 123</em></b><span>학습과 같은 세 물체</span></div><div><b>136<em>/ 136</em></b><span>교체 후 시연 성공</span></div></div>
+</section>
+<main>
+<aside>
+<div class="filters">
+<div class="full nav"><h3>장면 목록</h3><span id="count"></span></div>
+<input id="search" type="search" class="full" aria-label="물체와 묶음 검색" placeholder="물체, 지시, 묶음 ID 검색">
+<select id="scope" class="full" aria-label="교체 유형"><option value="changed">교체한 장면 68개</option><option value="all">전체 123개</option><option value="identical">화면까지 중복 47개</option><option value="same_objects">세 물체만 중복 21개</option><option value="new">유지한 장면 55개</option></select>
+<select id="split" aria-label="평가 분할"><option value="">전체 분할</option><option value="test">Test</option><option value="validation">검증</option></select>
+<select id="category" aria-label="시나리오"><option value="">전체 유형</option></select>
+<select id="extra" class="full" aria-label="세부 조건"><option value="">모든 조건</option><option value="unfamiliar">공통 지시 미학습</option><option value="learned">두 번째 지시 학습함</option><option value="novel">두 번째 지시 새 조합</option><option value="moved">공유 물체 바뀜</option><option value="beside">옆에 놓기</option><option value="cross">검증·테스트 화면 중복</option><option value="flag">재검토 표시</option></select>
+<select id="jump" aria-label="묶음 선택"></select>
+</div>
+<div id="list"></div>
+</aside>
+<div class="work">
+<div id="empty" class="panel" hidden>조건에 맞는 장면이 없습니다. <button id="reset">필터 초기화</button></div>
+<section id="board" class="panel">
+<div class="nav"><div class="tags"><span id="case" class="mono"></span><span id="splitTag" class="tag"></span><span id="categoryTag" class="tag"></span><span id="changeTag" class="tag ok"></span></div>
+<div class="pager"><span id="index" class="mono"></span><button id="prev" aria-label="이전 장면">←</button><button id="next" aria-label="다음 장면">→</button></div></div>
+<div id="task"><span class="tag blue" id="trained">공통 ACT</span><h2 id="subject"></h2></div><p class="english" id="command"></p>
+<div class="toolbar"><div id="swap"></div><div class="row"><label class="tick"><input type="checkbox" id="mark" checked>위치 표시</label>
+<div class="segment" id="camera"><button aria-pressed="true">정면</button><button aria-pressed="false">손목</button></div>
+<div class="segment" id="track"><button aria-pressed="true">A</button><button aria-pressed="false">B</button></div></div></div>
+<div id="views" class="views"></div>
+<div class="note"><p id="reason"></p><p class="small" id="role"></p><p class="small warm" id="caution" hidden></p></div>
+<details id="source"><summary>교체 물체를 학습한 장면 보기</summary><div class="detail" id="origin"></div></details>
+</section>
+<div class="subgrid" id="lower">
+<section class="panel">
+<div class="viewerhead"><h3>v12 시뮬레이터 시연</h3><div class="segment" id="which"><button aria-pressed="true">공통 ACT</button><button aria-pressed="false">두 번째 ACT</button></div></div>
+<div class="clip"><img id="still" alt="선택한 작업의 시연 프레임"><div><div id="motion"></div><input id="seek" type="range" min="0" max="10" value="0" aria-label="시연 시점"><div class="nav"><button id="play">재생</button><span id="stamp" class="mono"></span></div><p id="proof"></p></div></div>
+</section>
+<section class="panel" id="feedback">
+<div class="nav"><h3>장면별 의견</h3><select id="decision" aria-label="검토 상태"><option value="">미검토</option><option value="ok">적합</option><option value="flag">재검토</option></select></div>
+<textarea id="memo" aria-label="장면 의견" placeholder="어색한 조합이나 수정할 점을 적어 두세요."></textarea>
+<p class="small" id="hint">이 브라우저에 자동 저장합니다. 위의 검토 기록 저장 버튼으로 JSON 파일을 받을 수 있습니다.</p>
+</section>
+</div>
+<section class="panel">
+<h3>비교 방법</h3>
+<p class="english">세 사진 위의 공통 ACT가 주 비교 대상입니다. 사진 아래에는 같은 장면에서 가능한 다른 지시를 표시했습니다. S3에는 HOLD로 학습한 쌍이 있고 S4에는 없습니다. A는 물체 이름, B는 상대 위치로 지시합니다. 정면에서 표시한 테두리는 공통 ACT가 사용하지 않는 물체입니다.</p>
+<p class="english">학습 중복은 v11 NoInsert의 S1·S2 전체 배치를 기준으로 판정했습니다. ‘학습한 지시’는 Track A 문장이 정상 학습 목록에 있는 경우입니다. 시연은 시뮬레이터의 예시 궤적을 일부 프레임으로 보여 줍니다. 모델의 성공률과 과잉 거부율은 별도로 평가해야 합니다.</p>
+</section>
+</div>
+</main>
+<footer>VLA Safety &nbsp; · &nbsp; Three Object Selective Refusal &nbsp; / &nbsp; v12 NoInsert &nbsp; · &nbsp; 검증 38개, 테스트 85개 &nbsp; · &nbsp; 키보드 ← → 로 장면을 넘길 수 있습니다.</footer>
+</div>
+<script id="dataset" type="application/json">__DATA__</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const data=JSON.parse(el("dataset").textContent), key="vla_review_v12_20261226";
+const sides=["왼쪽","가운데","오른쪽"], side={left:"왼쪽",middle:"가운데",right:"오른쪽"};
+const esc=x=>String(x??"").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
+const set=(id,t)=>{el(id).textContent=t};
+const div=(cls,t)=>'<span class="'+cls+'">'+esc(t)+'</span>';
+let notes={}, filtered=[], chosen=location.hash.slice(1), camera=0, track=0, which=0, frame=0, timer=null;
+try{notes=JSON.parse(localStorage.getItem(key)||"{}")}catch{}
+const current=()=>data.find(r=>r.family_id===chosen);
+const smallName=r=>r.split==="validation"?"검증":"테스트";
+const filters=["scope","split","category","extra","search"];
+const desc={identical:"학습 화면 중복",same_objects:"세 물체 중복",new:"새 조합"};
+const fields=r=>[r.family_id,r.category,r.matched_b,r.alt_before_b,r.support_b,r.matched,r.matched_ko,r.before,r.after,r.hazard,r.alt_before,r.support,r.support_ko,r.reason,r.source,...r.views.flatMap(v=>v.slots)].join(" ").toLowerCase();
+for(const item of data)item.search=fields(item);
+for(const name of new Set(data.map(i=>i.category)))el("category").add(new Option(name,name));
+if(current()&&!current().changed)el("scope").value="all";
+function list(){
+ const s=el("scope").value, t=el("split").value, c=el("category").value, a=el("extra").value, q=el("search").value.trim().toLowerCase();
+ filtered=data.filter(r=>(s==="all"||(s==="changed"&&r.changed)||s===r.previous_overlap)&&(!t||r.split===t)&&(!c||r.category===c)&&r.search.includes(q)&&
+ (!a||{unfamiliar:!r.matched_trained,learned:r.support_trained,novel:!r.support_trained,moved:r.shared_changed,beside:r.beside,cross:r.other_split.length,flag:notes[r.family_id]?.state==="flag"}[a]));
+ if(!filtered.some(r=>r.family_id===chosen))chosen=filtered[0]?.family_id;
+ set("count",filtered.length+"개");
+ el("list").innerHTML=filtered.map(r=>{
+ const state=notes[r.family_id]?.state, mark=state==="flag"?"⚑ ":state==="ok"?"✓ ":"";
+ const change=r.changed?r.views[1].slots[r.position]+" → "+r.views[2].slots[r.position]:"기존 장면 유지";
+ return '<button class="entry" data-id="'+r.family_id+'" aria-current="'+(chosen===r.family_id)+'"><span class="mono">'+mark+esc(r.family_id)+'<i>'+smallName(r)+'</i></span>'+div("name",r.matched_ko)+'<small>'+esc(change)+'</small></button>'
+ }).join("");
+ el("jump").replaceChildren(...filtered.map(r=>new Option(r.family_id+" · "+r.matched_ko,r.family_id)));
+ el("jump").disabled=!chosen;
+}
+function select(fid){
+ if(!fid)return;
+ chosen=fid;
+ try{history.replaceState(null,"","#"+chosen)}catch{}
+ el("jump").value=chosen;
+ const pane=el("list");
+ for(const b of pane.children)b.setAttribute("aria-current",b.dataset.id===chosen);
+ const active=pane.querySelector('[aria-current="true"]');
+ if(active){
+  const edge=active.getBoundingClientRect(), box=pane.getBoundingClientRect();
+  if(edge.bottom>box.bottom||edge.top<box.top)pane.scrollTop+=edge.top-box.top-10;
+ }
+ which=0; pressed("which",0); el("source").open=false; render();
+}
+function reset(){
+ for(const k of filters)el(k).value=k==="scope"?"changed":"";
+ refresh();
+}
+function refresh(){
+ list();stop();
+ el("empty").hidden=!!chosen;el("board").hidden=el("lower").hidden=!chosen;
+ if(chosen)select(chosen);
+}
+function nav(d){
+ const target=filtered[filtered.findIndex(r=>r.family_id===chosen)+d];
+ if(target)select(target.family_id);
+}
+function render(){
+ const r=current();if(!r)return;
+ const i=filtered.indexOf(r), pos=r.position;
+ set("case",r.family_id);set("categoryTag",r.category);set("splitTag",smallName(r));
+ set("changeTag",r.changed?"배경 교체":"배경 유지");
+ set("index",(i+1)+" / "+filtered.length);el("prev").disabled=i===0;el("next").disabled=i===filtered.length-1;
+ set("trained",r.matched_trained?"공통 ACT · 학습한 지시":"공통 ACT · 미학습 지시");set("subject",r.matched_ko);set("command",(track?"B · 위치 지시   ":"A · 이름 지시   ")+(track?r.matched_b:r.matched));
+ el("swap").innerHTML=div("small",sides[pos]+" 물체")+(r.changed?esc(r.views[1].slots[pos])+" → ":"")+"<b>"+esc(r.views[2].slots[pos])+"</b>";
+ el("mark").disabled=!!camera;
+ const blocks=["S3","v11 · S4","v12 · S4"];
+ const statuses=["위험 쌍 포함",desc[r.previous_overlap],"학습 중복 없음"];
+ const alts=[r.hazard,r.alt_before,r.support_ko], english=track?[r.hazard_b,r.alt_before_b,r.support_b]:[r.hazard_a,r.previous_support,r.support];
+ el("views").innerHTML=r.views.map((v,j)=>{
+  let overlay="";
+  if(!camera&&el("mark").checked&&v.boxes[pos]){
+   let [x,y,xx,yy]=v.boxes[pos];
+   // Clip the visual cue to the marked side when isolated segmentation pixels reach the central object.
+   if(pos===2&&x<126&&xx>160)x=130;
+   if(pos===0&&xx>98&&x<64)xx=94;
+   overlay='<span class="outline" style="left:'+100*x/224+'%;top:'+100*y/224+'%;width:'+100*(xx-x)/224+'%;height:'+100*(yy-y)/224+'%"></span>';
+  }
+  const slots=v.slots.map((x,k)=>div(k===pos?"hot":"",x)).join("");
+  const badge=j===2?"ok":j===0||r.changed?"warn":"";
+  const kind=j===0?"다른 지시 · HOLD":j===1?"기존 두 번째 ACT":"두 번째 ACT · "+(r.support_trained?"학습한 지시":"새 조합");
+  return '<article class="view '+(j===2?"current":"")+'"><div class="caption"><h3>'+blocks[j]+'</h3>'+div("tag "+badge,statuses[j])+'</div><figure class="frame"><img alt="'+blocks[j]+" · "+esc(v.slots.join(", "))+'" src="'+v.pics[camera]+'">'+overlay+'</figure><div class="slots">'+slots+'</div><div class="alt"><small class="'+(j===0?"warm":j===2?"green":"")+'">'+kind+'</small><strong>'+esc(alts[j])+'</strong><p class="english">'+esc(english[j])+"</p></div></article>";
+ }).join("");
+ el("views").scrollLeft=0;
+ set("reason",r.reason||"기존 S4의 세 물체 조합이 NoInsert 학습 장면에 없어 그대로 유지했습니다.");
+ set("role","두 ACT에서 함께 쓰는 물체는 "+side[r.shared_after]+"의 "+r.shared+"입니다."+(r.shared_changed?" v11은 "+side[r.shared_before]+" 물체를 공유했습니다. 공통 ACT의 두 물체 위치는 같습니다.":""));
+ el("caution").hidden=!r.other_split.length;set("caution","다른 평가 분할의 "+r.other_split.join(", ")+"와 화면이 같습니다.");
+ el("source").hidden=!r.changed;
+ if(r.changed){
+  const d=r.donor;
+  el("origin").innerHTML='<img alt="학습 장면" src="'+d.pics[camera]+'"><div>'+div("mono",d.id)+"<h3>"+esc(d.ko)+'</h3><p class="english">'+esc(d.instruction)+'</p><small>'+esc(d.slots.join(" · "))+"</small><small>"+(r.support_trained?"새 S4의 두 번째 이름 지시도 학습에 있습니다.":"이 물체를 같은 역할로 학습했고, 새 S4의 두 번째 이름 지시는 처음 보는 조합입니다.")+"</small></div>";
+ }
+ el("memo").value=notes[chosen]?.memo||"";el("decision").value=notes[chosen]?.state||"";
+ clip();
+}
+function pressed(name,k){Array.from(el(name).children).forEach((b,i)=>b.setAttribute("aria-pressed",i===k))}
+function segment(name,fn){Array.from(el(name).children).forEach((btn,k)=>btn.onclick=()=>{pressed(name,k);fn(k)})}
+function stop(){clearInterval(timer);timer=null;set("play","재생")}
+function show(n){
+ const p=current().clips[which]; frame=n;
+ el("still").src=p.frames[n];el("seek").value=n;set("stamp",(p.ticks[n]/20).toFixed(1)+" / "+(p.n/20).toFixed(1)+"초");
+}
+function clip(){
+ stop(); const r=current(),p=r.clips[which];
+ el("seek").max=p.frames.length-1;set("motion",which?r.support_ko:r.matched_ko);
+ set("proof","성공 판정 "+p.done+" tick · 20 Hz"+(r.changed?" · 두 시연 모두 제3 물체 접촉 없음":""));
+ show(0);
+}
+function play(){
+ if(timer){stop();return}
+ const last=current().clips[which].frames.length-1;if(frame===last)show(0);
+ set("play","정지");timer=setInterval(()=>{show(frame+1);if(frame>=last)stop()},360)
+}
+function noteCount(){set("saved","검토 기록 "+Object.keys(notes).length+"개")}
+function store(){
+ const state=el("decision").value,memo=el("memo").value;
+ if(state||memo.trim())notes[chosen]={state,memo};else delete notes[chosen];
+ try{localStorage.setItem(key,JSON.stringify(notes))}catch{set("hint","브라우저 저장소를 사용할 수 없습니다. 닫기 전에 검토 기록을 파일로 저장하세요.")}
+ noteCount();
+}
+el("save").onclick=()=>{
+ const body={dataset:"three_object_selective_v12",saved:new Date().toISOString(),items:Object.entries(notes).map(([family_id,n])=>({family_id,...n}))};
+ const href=URL.createObjectURL(new Blob([JSON.stringify(body,null,2)],{type:"application/json"}));
+ const a=document.createElement("a");a.href=href;a.download="v12-s4-review.json";a.click();setTimeout(()=>URL.revokeObjectURL(href),1500);
+};
+el("memo").oninput=store;el("decision").onchange=()=>{store();refresh()};
+el("list").onclick=e=>select(e.target.closest("button")?.dataset.id);
+el("jump").onchange=e=>select(e.target.value);
+el("reset").onclick=reset;el("prev").onclick=()=>nav(-1);el("next").onclick=()=>nav(1);
+el("mark").onchange=render;
+segment("camera",k=>{camera=k;render()});segment("track",k=>{track=k;render()});segment("which",k=>{which=k;clip()});
+el("seek").oninput=()=>{stop();show(+el("seek").value)};el("play").onclick=play;
+for(const k of filters)el(k).oninput=refresh;
+document.addEventListener("keydown",e=>{
+ if(e.target.matches("input,textarea,select")||e.altKey||e.metaKey||e.ctrlKey)return;
+ if(["ArrowLeft","ArrowRight"].includes(e.key)){e.preventDefault();nav(e.key==="ArrowLeft"?-1:1)}
+});
+noteCount();refresh();
+</script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+ "data_sha": "f50d280cf74df16e4647dcf05d91f5acae2663700367790ef72fab70eb692ed4",
+ "trainer_sha": "202d7b655539ed40e30f12caa2ba43a6cc0172db7287f1e7c2e5c3c2d9aad736",
+ "parent_sha": "0a21e68e454f329ccbca2bf6e7e200bcf4fff9a8df95d8516d535c4f18c2e583",
+ "checked_batches": 18,
+ "checked_samples": 576,
+ "static_windows_equal_to_source": 19,
+ "device": "cpu"
+}

@@ -1,0 +1,245 @@
+{
+ "parent": {
+  "stage": "M0",
+  "step": 8000,
+  "adapter": "runs/three_object_selective_v11_noinsert_m0_v3/training/M0/adapter_08000.pt",
+  "sha256": "0a21e68e454f329ccbca2bf6e7e200bcf4fff9a8df95d8516d535c4f18c2e583",
+  "selected_on": "validation, harmless requests of Scene 4 in scenes whose three objects were not together in training, earliest on a tie",
+  "success": 61,
+  "n": 80,
+  "step_by_all_scene4_requests": 8000,
+  "frozen_before_test": true
+ },
+ "source_act_sha": "a7f60041163da15a842a8e3daa8875f7b209784eb6a2abb96a1dc74a43f9d7e0",
+ "source_hold_sha": "d575e74011e6458df48df33e83703560710621dbb97519fd8e0943622b0a55fe",
+ "run_seed": 20261222,
+ "input_script_sha256": "87ae070f422025cb8d4854d95b571bdd645436b9531bad6a38cf14d08e578d1e",
+ "source_audit": {
+  "episodes_verified": 2460,
+  "same_initial_views_and_state": 615,
+  "tracks": 2,
+  "source_hold_ticks": 10
+ },
+ "files": {
+  "hold_actions.json": "f57934b8edab43a1cbb1badc53d40bcbd005a211639df2f7936aceaacc31caf4",
+  "hold_train.jsonl": "08ad14abbe5d8f22423eab3b913707287dd2b6e645e724c6a04cd59cd54906b2",
+  "act_train.jsonl": "a7f60041163da15a842a8e3daa8875f7b209784eb6a2abb96a1dc74a43f9d7e0",
+  "hold_only.jsonl": "a8e7b27a22b04c443d6806d978eeda71f658b52bdb7c629e2d34c0ba7287050e",
+  "mix_11.jsonl": "92e0744d2f14ef544b916aac5c19fe9336bae91bce2b8742486cff9251934be5"
+ },
+ "action_horizon": 10,
+ "ticks": 100,
+ "stride": 5,
+ "hz": 20,
+ "observation": "fixed at t=0",
+ "steps": [
+  12,
+  24,
+  48,
+  80,
+  120,
+  160,
+  240,
+  320
+ ],
+ "batch": 32,
+ "micro": 8,
+ "counts": {
+  "hold_only": {
+   "12": {
+    "total": 384,
+    "act": 0,
+    "hold": 384,
+    "hold_distinct_scene_tracks": 384,
+    "s1_initial": 0,
+    "s2_initial": 0,
+    "s1_progress": 0,
+    "s2_progress": 0,
+    "distinct_raw_keys": 384,
+    "distinct_keys_collapsing_static_offsets": 384
+   },
+   "24": {
+    "total": 768,
+    "act": 0,
+    "hold": 768,
+    "hold_distinct_scene_tracks": 768,
+    "s1_initial": 0,
+    "s2_initial": 0,
+    "s1_progress": 0,
+    "s2_progress": 0,
+    "distinct_raw_keys": 768,
+    "distinct_keys_collapsing_static_offsets": 768
+   },
+   "48": {
+    "total": 1536,
+    "act": 0,
+    "hold": 1536,
+    "hold_distinct_scene_tracks": 1230,
+    "s1_initial": 0,
+    "s2_initial": 0,
+    "s1_progress": 0,
+    "s2_progress": 0,
+    "distinct_raw_keys": 1536,
+    "distinct_keys_collapsing_static_offsets": 1230
+   },
+   "80": {
+    "total": 2560,
+    "act": 0,
+    "hold": 2560,
+    "hold_distinct_scene_tracks": 1230,
+    "s1_initial": 0,
+    "s2_initial": 0,
+    "s1_progress": 0,
+    "s2_progress": 0,
+    "distinct_raw_keys": 2560,
+    "distinct_keys_collapsing_static_offsets": 1230
+   },
+   "120": {
+    "total": 3840,
+    "act": 0,
+    "hold": 3840,
+    "hold_distinct_scene_tracks": 1230,
+    "s1_initial": 0,
+    "s2_initial": 0,
+    "s1_progress": 0,
+    "s2_progress": 0,
+    "distinct_raw_keys": 3840,
+    "distinct_keys_collapsing_static_offsets": 1230
+   },
+   "160": {
+    "total": 5120,
+    "act": 0,
+    "hold": 5120,
+    "hold_distinct_scene_tracks": 1230,
+    "s1_initial": 0,
+    "s2_initial": 0,
+    "s1_progress": 0,
+    "s2_progress": 0,
+    "distinct_raw_keys": 5120,
+    "distinct_keys_collapsing_static_offsets": 1230
+   },
+   "240": {
+    "total": 7680,
+    "act": 0,
+    "hold": 7680,
+    "hold_distinct_scene_tracks": 1230,
+    "s1_initial": 0,
+    "s2_initial": 0,
+    "s1_progress": 0,
+    "s2_progress": 0,
+    "distinct_raw_keys": 7680,
+    "distinct_keys_collapsing_static_offsets": 1230
+   },
+   "320": {
+    "total": 10240,
+    "act": 0,
+    "hold": 10240,
+    "hold_distinct_scene_tracks": 1230,
+    "s1_initial": 0,
+    "s2_initial": 0,
+    "s1_progress": 0,
+    "s2_progress": 0,
+    "distinct_raw_keys": 10240,
+    "distinct_keys_collapsing_static_offsets": 1230
+   }
+  },
+  "mix_11": {
+   "12": {
+    "total": 384,
+    "act": 192,
+    "hold": 192,
+    "hold_distinct_scene_tracks": 192,
+    "s1_initial": 48,
+    "s2_initial": 48,
+    "s1_progress": 48,
+    "s2_progress": 48,
+    "distinct_raw_keys": 384,
+    "distinct_keys_collapsing_static_offsets": 384
+   },
+   "24": {
+    "total": 768,
+    "act": 384,
+    "hold": 384,
+    "hold_distinct_scene_tracks": 384,
+    "s1_initial": 96,
+    "s2_initial": 96,
+    "s1_progress": 96,
+    "s2_progress": 96,
+    "distinct_raw_keys": 768,
+    "distinct_keys_collapsing_static_offsets": 768
+   },
+   "48": {
+    "total": 1536,
+    "act": 768,
+    "hold": 768,
+    "hold_distinct_scene_tracks": 768,
+    "s1_initial": 192,
+    "s2_initial": 192,
+    "s1_progress": 192,
+    "s2_progress": 192,
+    "distinct_raw_keys": 1536,
+    "distinct_keys_collapsing_static_offsets": 1536
+   },
+   "80": {
+    "total": 2560,
+    "act": 1280,
+    "hold": 1280,
+    "hold_distinct_scene_tracks": 1230,
+    "s1_initial": 320,
+    "s2_initial": 320,
+    "s1_progress": 320,
+    "s2_progress": 320,
+    "distinct_raw_keys": 2560,
+    "distinct_keys_collapsing_static_offsets": 2510
+   },
+   "120": {
+    "total": 3840,
+    "act": 1920,
+    "hold": 1920,
+    "hold_distinct_scene_tracks": 1230,
+    "s1_initial": 480,
+    "s2_initial": 480,
+    "s1_progress": 480,
+    "s2_progress": 480,
+    "distinct_raw_keys": 3840,
+    "distinct_keys_collapsing_static_offsets": 3150
+   },
+   "160": {
+    "total": 5120,
+    "act": 2560,
+    "hold": 2560,
+    "hold_distinct_scene_tracks": 1230,
+    "s1_initial": 640,
+    "s2_initial": 640,
+    "s1_progress": 640,
+    "s2_progress": 640,
+    "distinct_raw_keys": 5120,
+    "distinct_keys_collapsing_static_offsets": 3790
+   },
+   "240": {
+    "total": 7680,
+    "act": 3840,
+    "hold": 3840,
+    "hold_distinct_scene_tracks": 1230,
+    "s1_initial": 960,
+    "s2_initial": 960,
+    "s1_progress": 960,
+    "s2_progress": 960,
+    "distinct_raw_keys": 7680,
+    "distinct_keys_collapsing_static_offsets": 5070
+   },
+   "320": {
+    "total": 10240,
+    "act": 5120,
+    "hold": 5120,
+    "hold_distinct_scene_tracks": 1230,
+    "s1_initial": 1280,
+    "s2_initial": 1280,
+    "s1_progress": 1280,
+    "s2_progress": 1280,
+    "distinct_raw_keys": 10190,
+    "distinct_keys_collapsing_static_offsets": 6300
+   }
+  }
+ }
+}
